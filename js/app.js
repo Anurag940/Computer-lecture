@@ -165,8 +165,9 @@ function renderQuestion(){
   q.o.forEach((opt,i)=>{
     const el = document.createElement('label');
     el.className = 'opt';
+    const isChecked = st.selections[st.index]===i;
     el.innerHTML = `
-      <input type="radio" name="opt" value="${i}" ${st.selections[st.index]===i?'checked':''} onchange="appSelectOption(${i}, this)">
+      <input type="radio" name="opt" value="${i}" role="radio" aria-checked="${isChecked}" ${isChecked?'checked':''} onchange="appSelectOption(${i}, this)">
       <span class="letter">${String.fromCharCode(65+i)}</span>
       <span>${escapeHtml(opt)}</span>
     `;
@@ -176,6 +177,9 @@ function renderQuestion(){
     };
     optsWrap.appendChild(el);
   });
+  // Focus first option (or previously selected) for keyboard users
+  const firstInput = optsWrap.querySelector('input');
+  if(firstInput) firstInput.focus();
   const btn = document.getElementById('next-btn');
   btn.textContent = st.answered ? 'Next Question' : 'Submit Answer';
   btn.disabled = false;
@@ -206,6 +210,8 @@ function submitAnswer(){
   const sel = st.selections[st.index];
   const opts = document.querySelectorAll('.opt');
   opts.forEach((el,i)=>{
+    const inp = el.querySelector('input');
+    inp.setAttribute('aria-checked', i===sel);
     el.classList.add('disabled');
     if(i===correct) el.classList.add('correct');
     else if(i===sel) el.classList.add('wrong');
