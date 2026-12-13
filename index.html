@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Computer Lecturer — Quiz</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="header">
+    <h1>Computer Lecturer</h1>
+    <p>Quiz Sets — questions &amp; options reshuffled every time</p>
+  </header>
+
+  <!-- Home / Quiz Selector -->
+  <section id="home" class="section active fade-in">
+    <div class="card">
+      <div class="quiz-title">Choose a Quiz Set</div>
+      <p class="quiz-sub">Each set has its own questions. Pick one to begin.</p>
+      <div class="quiz-grid" id="quiz-list"></div>
+    </div>
+  </section>
+
+  <!-- Quiz Taking -->
+  <section id="quiz" class="section">
+    <div class="card">
+      <div class="q-bar">
+        <div class="quiz-title" id="q-title">Quiz</div>
+        <div class="q-progress" id="q-progress">Question 1 of 1</div>
+      </div>
+      <div id="q-img-wrap" style="display:none;"></div>
+      <div class="q-text" id="q-text">Question text</div>
+      <div class="options" id="options"></div>
+      <div class="explainer" id="explainer"></div>
+      <div class="btn-group">
+        <button class="btn outline" id="prev-btn" disabled onclick="prevQuestion()">Previous</button>
+        <button class="btn primary" id="next-btn" onclick="submitAnswer()">Submit Answer</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Result -->
+  <section id="result" class="section">
+    <div class="card">
+      <div class="score-card">
+        <div class="score-big" id="score-big">0 / 0</div>
+        <div class="score-pct" id="score-pct">0%</div>
+        <div class="score-msg" id="score-msg"></div>
+      </div>
+      <div class="btn-group" style="margin-top:26px;">
+        <button class="btn outline" onclick="renderHome()">Choose Another Quiz</button>
+        <button class="btn primary" id="btn-retry">Retry This Quiz</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

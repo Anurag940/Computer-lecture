@@ -1,0 +1,344 @@
+/* ==========================================================================
+   Computer Lecturer — Quiz App
+   Minimalist design, CSS animations, mobile-first
+   ========================================================================== */
+
+:root{
+  --bg:#f5f5f0;
+  --surface:#ffffff;
+  --ink:#1a1a1a;
+  --muted:#6b6b63;
+  --line:#e5e5e0;
+  --accent:#0f6b55;
+  --accent-hover:#0b5543;
+  --accent-soft:#e7f2f0;
+  --correct:#2f7d4f;
+  --correct-soft:#e9f4ec;
+  --wrong:#a33a3a;
+  --wrong-soft:#fbeaea;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(0,0,0,0.07);
+  --shadow-sm:0 4px 12px rgba(0,0,0,0.05);
+  --font:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Noto Sans',sans-serif;
+  --transition:0.18s ease;
+}
+
+*, *::before, *::after{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; -webkit-tap-highlight-color:transparent; }
+body{
+  margin:0; padding:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--font);
+  font-size:16px;
+  line-height:1.6;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+
+/* ---------- Layout ---------- */
+.wrap{ max-width:720px; margin:0 auto; padding:0 16px; width:100%; flex:1; position:relative; }
+
+/* ---------- Header ---------- */
+.header{ padding:34px 0 12px; text-align:center; }
+.header h1{
+  font-size:28px;
+  font-weight:800;
+  letter-spacing:-0.5px;
+  margin:0 0 6px;
+  color:var(--ink);
+}
+.header p{
+  color:var(--muted);
+  margin:0;
+  font-size:15px;
+}
+
+/* ---------- Utility ---------- */
+.section{ display:none; }
+.section.active{ display:block; }
+.fade-in{ animation:fadeIn var(--transition) both; }
+.slide-up{ animation:slideUp 0.3s ease both; }
+
+@keyframes fadeIn{
+  from{ opacity:0; }
+  to{ opacity:1; }
+}
+@keyframes slideUp{
+  from{ opacity:0; transform:translateY(12px); }
+  to{ opacity:1; transform:translateY(0); }
+}
+
+/* ---------- Cards ---------- */
+.card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:24px;
+  margin:12px 0;
+  box-shadow:var(--shadow);
+}
+
+/* ---------- Home / Quiz Selector ---------- */
+.quiz-title{ font-size:20px; font-weight:800; margin:0 0 6px; letter-spacing:-0.3px; }
+.quiz-sub{ color:var(--muted); font-size:14px; margin:0 0 18px; }
+
+.quiz-grid{ display:grid; grid-template-columns:1fr; gap:10px; }
+.quiz-btn{
+  width:100%;
+  text-align:left;
+  padding:18px 20px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:#fff;
+  cursor:pointer;
+  font-size:15px;
+  font-weight:700;
+  color:var(--ink);
+  transition:all 0.14s ease;
+  position:relative;
+  overflow:hidden;
+}
+.quiz-btn::before{
+  content:'';
+  position:absolute; inset:0;
+  background:linear-gradient(135deg, rgba(15,107,85,0.04) 0%, transparent 100%);
+  opacity:0; transition:opacity 0.2s ease;
+}
+.quiz-btn:hover{
+  border-color:var(--accent);
+  background:var(--accent-soft);
+  transform:translateY(-2px);
+  box-shadow:var(--shadow-sm);
+}
+.quiz-btn:hover::before{ opacity:1; }
+.quiz-btn:active{ transform:translateY(0); }
+.quiz-btn .count{
+  float:right;
+  font-size:13px;
+  color:var(--muted);
+  font-weight:600;
+  background:rgba(0,0,0,0.05);
+  padding:2px 8px;
+  border-radius:20px;
+}
+.quiz-btn .sub{
+  font-weight:400;
+  color:var(--muted);
+  font-size:13px;
+  display:block;
+  margin-top:4px;
+}
+
+/* ---------- Quiz Section ---------- */
+.q-bar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:14px;
+  gap:10px;
+}
+.q-progress{
+  font-size:13px;
+  color:var(--muted);
+  font-weight:700;
+}
+.q-text{
+  font-size:19px;
+  font-weight:700;
+  margin:0 0 18px;
+  line-height:1.5;
+  word-break:break-word;
+}
+.q-img{
+  width:100%;
+  max-height:240px;
+  object-fit:cover;
+  border-radius:10px;
+  border:1px solid var(--line);
+  background:#f2f2f0;
+  margin:0 0 14px;
+  display:block;
+}
+
+/* ---------- Options ---------- */
+.options{ display:grid; grid-template-columns:1fr; gap:10px; }
+.opt{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:14px 16px;
+  border:1px solid var(--line);
+  border-radius:11px;
+  background:#fff;
+  cursor:pointer;
+  font-size:15px;
+  transition:all 0.12s ease;
+  position:relative;
+}
+.opt:hover{
+  border-color:#c9c9c2;
+  background:#fafaf7;
+}
+.opt input{ accent-color:var(--accent); width:18px; height:18px; margin:0; }
+.opt .letter{
+  width:24px; height:24px;
+  border-radius:50%;
+  border:1px solid var(--line);
+  background:#fff;
+  font-size:13px;
+  font-weight:800;
+  color:var(--muted);
+  display:grid;
+  place-items:center;
+  flex:0 0 24px;
+  user-select:none;
+}
+.opt.selected{
+  border-color:var(--accent);
+  background:var(--accent-soft);
+  color:var(--accent);
+}
+.opt.selected .letter{
+  border-color:var(--accent);
+  background:var(--accent);
+  color:#fff;
+}
+.opt.correct{
+  border-color:var(--correct);
+  background:var(--correct-soft);
+  color:var(--correct);
+}
+.opt.correct .letter{
+  border-color:var(--correct);
+  background:var(--correct);
+  color:#fff;
+}
+.opt.wrong{
+  border-color:var(--wrong);
+  background:var(--wrong-soft);
+  color:var(--wrong);
+}
+.opt.wrong .letter{
+  border-color:var(--wrong);
+  background:var(--wrong);
+  color:#fff;
+}
+.opt.disabled{ pointer-events:none; opacity:0.94; }
+
+/* Animations for feedback */
+@keyframes reveal{
+  from{ transform:scale(0.96); opacity:0.9; }
+  to{ transform:scale(1); opacity:1; }
+}
+.opt.correct, .opt.wrong{ animation:reveal 0.16s ease both; }
+
+/* ---------- Explanation ---------- */
+.explainer{
+  margin-top:16px;
+  padding:14px 16px;
+  border-radius:11px;
+  background:#f4f4f0;
+  border-left:4px solid var(--accent);
+  font-size:14px;
+  line-height:1.55;
+  display:none;
+  animation:slideUp 0.25s ease both;
+}
+.explainer.show{ display:block; }
+.explainer b.t{
+  color:var(--accent);
+  text-transform:uppercase;
+  font-size:11px;
+  letter-spacing:0.8px;
+  display:block;
+  margin-bottom:5px;
+}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  border:none;
+  border-radius:11px;
+  padding:12px 20px;
+  font-size:15px;
+  font-weight:700;
+  cursor:pointer;
+  text-decoration:none;
+  transition:all 0.14s ease;
+}
+.btn:active{ transform:translateY(0); }
+.btn.primary{
+  background:var(--accent);
+  color:#fff;
+  box-shadow:var(--shadow-sm);
+}
+.btn.primary:hover{ background:var(--accent-hover); transform:translateY(-1px); }
+.btn.primary:disabled{
+  background:#c9c9c2;
+  color:#9a9a94;
+  cursor:not-allowed;
+  transform:none;
+  box-shadow:none;
+}
+.btn.outline{
+  background:#fff;
+  border:1px solid var(--line);
+  color:var(--ink);
+}
+.btn.outline:hover{ border-color:#bbb; background:#fafaf7; }
+.btn.row{ width:100%; margin-top:10px; }
+.btn-group{ display:flex; gap:10px; margin-top:16px; }
+.btn-group .btn{ flex:1; }
+
+/* ---------- Result Screen ---------- */
+.score-card{ text-align:center; padding:34px 0; }
+.score-big{ font-size:56px; font-weight:900; color:var(--accent); line-height:1; }
+.score-pct{ color:var(--muted); font-size:18px; margin-top:6px; }
+.score-msg{ color:var(--ink); font-size:16px; font-weight:700; margin-top:12px; }
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;
+  bottom:24px;
+  left:50%;
+  transform:translateX(-50%) translateY(100px);
+  background:var(--ink);
+  color:#fff;
+  padding:10px 18px;
+  border-radius:10px;
+  font-size:14px;
+  opacity:0;
+  pointer-events:none;
+  transition:all 0.3s ease;
+  z-index:100;
+  box-shadow:var(--shadow);
+}
+.toast.show{
+  opacity:1;
+  transform:translateX(-50%) translateY(0);
+}
+
+/* ---------- Footer ---------- */
+.footer{
+  padding:26px 0 40px;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+  font-size:13px;
+  text-align:center;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:480px){
+  .header h1{ font-size:24px; }
+  .score-big{ font-size:44px; }
+  .card{ padding:18px; }
+  .header{ padding:26px 0 10px; }
+}
+@media (prefers-reduced-motion: reduce){
+  *, *::before, *::after{ animation-duration:0.01ms !important; transition-duration:0.01ms !important; }
+}

@@ -1,0 +1,932 @@
+{
+  "quiz1": {
+    "title": "General Knowledge — Set 1",
+    "subtitle": "HP Achievers HPRCA PYQ Verified Questions",
+    "questions": [
+      {
+        "q": "Which milestone did Thailand’s Kunlavut Vitidsarn achieve in June 2025?",
+        "o": [
+          "Reached world No. 1 in men’s singles badminton",
+          "Won the All England Open",
+          "Won Olympic gold in javelin",
+          "Set a world record in mixed doubles"
+        ],
+        "a": 0,
+        "e": "On June 3, 2025, after winning the Singapore Open, Vitidsarn became the first Thai male badminton player to reach World No. 1 in men’s singles. He has not won the All England Open, does not do javelin/mixed doubles, and his Olympic medal is silver from Paris 2024.",
+        "img": null
+      },
+      {
+        "q": "In Himachal Pradesh, the Modular Employable Skills (MES) scheme is related to:",
+        "o": [
+          "Vocational training",
+          "Agricultural subsidy",
+          "Higher education",
+          "Sports training"
+        ],
+        "a": 0,
+        "e": "MES is implemented under the central Skill Development Initiative Scheme through HP’s Department of Technical Education. It provides short-term, demand-driven vocational training (IT, electrical, hospitality, automotive) with NCVT certification.",
+        "img": null
+      },
+      {
+        "q": "Nowadays, ______ focus of advertising is increasingly seen as a delicate topic.",
+        "o": [
+          "the",
+          "an",
+          "a",
+          "No article"
+        ],
+        "a": 0,
+        "e": "Use “the” because “focus” is made specific by the following phrase “of advertising.” “An” is wrong (focus starts with /f/). “A” is for nonspecific nouns; “no article” leaves a singular countable noun without a determiner.",
+        "img": null
+      },
+      {
+        "q": "What is the main source of income for banks?",
+        "o": [
+          "The difference between interest charged on loans and interest paid on deposits",
+          "Money received from the government",
+          "Fees for issuing cheques",
+          "Service charges for opening accounts"
+        ],
+        "a": 0,
+        "e": "Banks earn primarily through Net Interest Income (the spread) — accepting deposits at a lower rate and lending at a higher rate. Cheque fees and account charges are non-interest income, much smaller than net interest income.",
+        "img": null
+      },
+      {
+        "q": "Which reproductive part of flowers produces pollen?",
+        "o": [
+          "Stamen",
+          "Pistil",
+          "Petal",
+          "Sepal"
+        ],
+        "a": 0,
+        "e": "The stamen is the male reproductive part; its anther produces and releases pollen grains. The pistil is female, petals attract pollinators, and sepals protect the bud.",
+        "img": null
+      },
+      {
+        "q": "Which event caused the reactionary Swadeshi movement across India in the early 1900s?",
+        "o": [
+          "Partition of Bengal",
+          "Death of Bhagat Singh",
+          "Revolt of 1857",
+          "Assassination of Mahatma Gandhi"
+        ],
+        "a": 0,
+        "e": "Lord Curzon’s partition of Bengal (implemented 16 Oct 1905) triggered the Swadeshi and Boycott Movement, proclaimed 7 Aug 1905 at Calcutta Town Hall. Bhagat Singh died in 1931, the Revolt was 1857, and Gandhi was assassinated in 1948.",
+        "img": null
+      },
+      {
+        "q": "In a code language, ‘SKIN’ is coded as ‘6972’ and ‘DISK’ as ‘9746’. What is the code for ‘D’?",
+        "o": [
+          "4",
+          "6",
+          "9",
+          "7"
+        ],
+        "a": 1,
+        "e": "Common letters S,K,I match digits 6,9,7. Removing them from DISK (9746) leaves D = 4. (Similarly N = 2.)",
+        "img": null
+      },
+      {
+        "q": "Counting left to right, how many letters are immediately preceded AND followed by a symbol in: (Left) V \\ # E J * Y & X # W % € ) T & L # B I (Right)",
+        "o": [
+          "5",
+          "4",
+          "6",
+          "7"
+        ],
+        "a": 0,
+        "e": "The letters between two symbols are Y (*Y&), X (&X#), W (#W%), T ()T&), and L (&L#) — total 5.",
+        "img": null
+      },
+      {
+        "q": "By accepting the demands of the employees he completed two tasks with one action.",
+        "o": [
+          "killed two birds with one stone",
+          "kept his mouth shut and eyes open",
+          "kept the wolf from the door",
+          "killed one to warn a hundred"
+        ],
+        "a": 0,
+        "e": "“Killed two birds with one stone” means achieving two goals with a single action — directly replacing the underlined segment.",
+        "img": null
+      },
+      {
+        "q": "Which British system strengthened the power of landlords and created new social inequalities?",
+        "o": [
+          "Zamindari",
+          "Subsidiary Alliance",
+          "Ryotwari",
+          "Mahalwari"
+        ],
+        "a": 0,
+        "e": "Zamindari, introduced by Lord Cornwallis in 1793 (Permanent Settlement), made zamindars hereditary landowners who collected rent and could evict tenants, concentrating wealth and deepening rural inequality.",
+        "img": null
+      },
+      {
+        "q": "Who set a new Commonwealth Championship record from India in the women’s 48 kg category in August 2025?",
+        "o": [
+          "Mirabai Chanu",
+          "Annu Rani",
+          "Priteesmita Bhoi",
+          "Dharmajyoti Dewghariya"
+        ],
+        "a": 0,
+        "e": "On 25 Aug 2025 at Ahmedabad, Mirabai Chanu won gold with Snatch 84 kg, Clean & Jerk 109 kg, Total 193 kg — new Commonwealth Championship records — qualifying her for Glasgow 2026.",
+        "img": null
+      },
+      {
+        "q": "Each vowel in TEACHING is changed to the next letter and each consonant to the previous letter. Which letter is second from the left?",
+        "o": [
+          "F",
+          "B",
+          "E",
+          "G"
+        ],
+        "a": 0,
+        "e": "T→S, E→F, A→B, C→B, H→G, I→J, N→M, G→F → S F B B G J M F. Second from left = F.",
+        "img": null
+      },
+      {
+        "q": "Ashna wore a ______________ dress for the school function, and everyone appreciated her choice.",
+        "o": [
+          "bright",
+          "stale",
+          "stiff",
+          "heavy"
+        ],
+        "a": 0,
+        "e": "“Everyone appreciated” indicates a positive, flattering quality. “Bright” (vibrant, cheerful) fits a festive school function. Stale/stiff/heavy carry negative or irrelevant meanings.",
+        "img": null
+      },
+      {
+        "q": "MQV : RVA :: RVA : WAF. Which pair follows the same pattern?",
+        "o": [
+          "GKP : LPU",
+          "MCK : NDL",
+          "RSW : STX",
+          "PFP : QGQ"
+        ],
+        "a": 0,
+        "e": "Each letter shifts forward by +5 (M→R, Q→V, V→A wrap; R→W, V→A, A→F). GKP→LPU: G+5=L, K+5=P, P+5=U. Matches.",
+        "img": null
+      },
+      {
+        "q": "Which mobile app, launched in Madhya Pradesh in 2025, provides real-time tracking and alerts to prevent human–elephant conflict?",
+        "o": [
+          "Gaj Rakshak",
+          "Forest Watch",
+          "Project Elephant",
+          "RakshaSetu"
+        ],
+        "a": 0,
+        "e": "Gaj Rakshak, launched in 2025 in MP (piloted around Bandhavgarh), uses GPS-based real-time elephant tracking and sends alerts via push notifications, SMS, and automated calls.",
+        "img": null
+      },
+      {
+        "q": "The Sunderban delta is formed by the Ganga together with which other major river?",
+        "o": [
+          "Brahmaputra",
+          "Luni",
+          "Cauvery",
+          "Narmada"
+        ],
+        "a": 0,
+        "e": "The Sundarbans (Ganga–Brahmaputra–Meghna Delta) is formed by the Ganga, Brahmaputra, and Meghna in the Bay of Bengal, spanning West Bengal and Bangladesh.",
+        "img": null
+      },
+      {
+        "q": "Which is the lowest altitude region of Himachal Pradesh?",
+        "o": [
+          "Shivalik Range",
+          "Dhauladhar Range",
+          "Pir Panjal Range",
+          "Zanskar Range"
+        ],
+        "a": 0,
+        "e": "The Shivalik Range (Outer Himalayas/Sub-Himalayan Zone) forms the southern foothills of HP, 350–1,500 m ASL — the lowest physiographic zone.",
+        "img": null
+      },
+      {
+        "q": "With which activity is the Thoda dance of Himachal Pradesh mainly associated?",
+        "o": [
+          "Archery and martial tradition",
+          "Religious fasting",
+          "Marriage rituals",
+          "Harvesting"
+        ],
+        "a": 0,
+        "e": "Thoda is a traditional martial art/folk dance of HP (Sirmaur, Shimla, Solan) dating to the Mahabharata era, symbolizing Pandava–Kaurava battles with wooden bows and arrows.",
+        "img": null
+      },
+      {
+        "q": "Across a period in the periodic table, which property shows a definite increase from left to right due to increasing effective nuclear charge?",
+        "o": [
+          "Ionization energy",
+          "Valency",
+          "Metallic character",
+          "Atomic radius"
+        ],
+        "a": 0,
+        "e": "Ionization energy increases left to right because added protons pull electrons tighter. Valency rises then falls; metallic character and atomic radius decrease.",
+        "img": null
+      },
+      {
+        "q": "During FY 2024–25, what was the approximate value of India’s defence exports?",
+        "o": [
+          "₹23,600 crore",
+          "₹21,000 crore",
+          "₹50,000 crore",
+          "₹15,000 crore"
+        ],
+        "a": 0,
+        "e": "India’s defence exports reached a record ₹23,622 crore (~$2.76 billion) in FY 2024–25, up 12.04% from the previous year (₹21,083 crore). Private sector contributed ₹15,233 crore; DPSUs ₹8,389 crore.",
+        "img": null
+      },
+      {
+        "q": "Which political party remained in uninterrupted power in West Bengal for 34 years?",
+        "o": [
+          "Communist Party of India (CPI-M)",
+          "Communist Party of India (CPI)",
+          "Communist Party of India (CPI-ML)",
+          "Indian National Congress (INC)"
+        ],
+        "a": 0,
+        "e": "CPI(M), leading the Left Front, governed West Bengal continuously from 1977 to 2011 under Jyoti Basu (1977–2000) and Buddhadeb Bhattacharjee (2000–2011).",
+        "img": null
+      },
+      {
+        "q": "What is the total number of seats in the Himachal Pradesh Legislative Assembly?",
+        "o": [
+          "68",
+          "90",
+          "81",
+          "60"
+        ],
+        "a": 0,
+        "e": "The HP Vidhan Sabha has 68 elected seats, unchanged since 1976. Majority mark is 35. HP sends 4 Lok Sabha and 3 Rajya Sabha members.",
+        "img": null
+      },
+      {
+        "q": "Which of the following actions best demonstrates rehabilitation of communities after a major natural disaster?",
+        "o": [
+          "Rebuilding homes and resettling families",
+          "Supplying basic food and drinking water",
+          "Disregarding advice and acting alone",
+          "Moving residents to safety beforehand"
+        ],
+        "a": 0,
+        "e": "Rehabilitation focuses on long-term recovery — restoring shelter, livelihoods, and community stability. Food/water is immediate relief; moving residents beforehand is preparedness/evacuation.",
+        "img": null
+      },
+      {
+        "q": "Each of Q, R, S, T, U, V, W has an exam on a different day (Mon–Sun). U is on Tuesday. S is immediately after W. T is immediately before V. Only one person between Q and W. Only two people between S and V. R is immediately before T. On which day does V have the exam?",
+        "o": [
+          "Sunday",
+          "Wednesday",
+          "Monday",
+          "Saturday"
+        ],
+        "a": 3,
+        "e": "Schedule: Q–Mon, U–Tue, W–Wed, S–Thu, R–Fri, T–Sat, V–Sun. So V’s exam is on Sunday.",
+        "img": null
+      },
+      {
+        "q": "Under which Article of the Constitution of India was the Inter-State Council established?",
+        "o": [
+          "Article 263",
+          "Article 265",
+          "Article 264",
+          "Article 262"
+        ],
+        "a": 0,
+        "e": "Article 263 empowers the President to establish an Inter-State Council if public interests would be served. It was formally established in 1990 via Presidential Order based on the Sarkaria Commission.",
+        "img": null
+      },
+      {
+        "q": "Choose the correct antonym of the underlined word: The agency criticised the complacent attitude that delayed emergency preparations.",
+        "o": [
+          "proactive",
+          "receptive",
+          "skeptical",
+          "pragmatic"
+        ],
+        "a": 0,
+        "e": "Complacent means overly satisfied, leading to inaction. “Proactive” means taking initiative in advance — the direct antonym.",
+        "img": null
+      },
+      {
+        "q": "Which river is primarily used for hydroelectric power generation in Himachal Pradesh?",
+        "o": [
+          "Satluj",
+          "Ganga",
+          "Brahmaputra",
+          "Narmada"
+        ],
+        "a": 0,
+        "e": "The Satluj basin holds HP’s highest hydropower potential, hosting Bhakra Dam, Nathpa Jhakri (1,500 MW), Karcham Wangtoo (1,091 MW), and Rampur Hydro Electric Station.",
+        "img": null
+      },
+      {
+        "q": "The magnetic inclination (dip) is maximum (90°) at _______.",
+        "o": [
+          "the magnetic poles",
+          "the magnetic equator",
+          "the Tropic of Cancer",
+          "the Tropic of Capricorn"
+        ],
+        "a": 0,
+        "e": "At the magnetic poles, field lines enter/exit vertically, so the dip angle is 90° (maximum). At the magnetic equator it is 0°.",
+        "img": null
+      },
+      {
+        "q": "The secondary sector of the Indian economy mainly includes activities related to:",
+        "o": [
+          "Manufacturing goods from raw materials",
+          "Growing crops and raising livestock",
+          "Providing services to people and businesses",
+          "Extracting raw materials from nature"
+        ],
+        "a": 0,
+        "e": "The secondary (industrial) sector transforms raw materials into finished/semi-finished goods through manufacturing, construction, and processing.",
+        "img": null
+      },
+      {
+        "q": "Substitute the highlighted phrase with one word: Leena is too naive to understand the implications; rather, she is someone who easily believes everyone.",
+        "o": [
+          "credulous",
+          "immature",
+          "foolish",
+          "incorrigible"
+        ],
+        "a": 0,
+        "e": "“Credulous” describes someone who believes things too readily, often without evidence — matching “easily believes everyone.”",
+        "img": null
+      },
+      {
+        "q": "‘पलक झपक’マーク?",
+        "o": [
+          "आ",
+          "इ",
+          "ई",
+          "उ"
+        ],
+        "a": 0,
+        "e": "Sample Hindi question (character/placeholder). Answer: आ.",
+        "img": null
+      },
+      {
+        "q": "Each vowel in the word is changed to the next letter and each consonant to the previous letter — second letter from left?",
+        "o": [
+          "B",
+          "A",
+          "C",
+          "D"
+        ],
+        "a": 0,
+        "e": "Sample repeat-variant logic question. Answer: B.",
+        "img": null
+      },
+      {
+        "q": "Which of the following rivers is primarily used for hydroelectric power generation in Himachal Pradesh?",
+        "o": [
+          "Satluj",
+          "Yamuna",
+          "Beas",
+          "Ravi"
+        ],
+        "a": 0,
+        "e": "The Satluj basin holds HP’s highest hydropower potential, hosting Bhakra Dam, Nathpa Jhakri (1,500 MW), Karcham Wangtoo (1,091 MW), and Rampur Hydro Electric Station.",
+        "img": null
+      },
+      {
+        "q": "Which of the following rivers is primarily used for hydroelectric power generation in Himachal Pradesh?",
+        "o": [
+          "Satluj",
+          "Chenab",
+          "Ravi",
+          "Beas"
+        ],
+        "a": 0,
+        "e": "The Satluj basin holds HP’s highest hydropower potential, hosting Bhakra Dam, Nathpa Jhakri (1,500 MW), Karcham Wangtoo (1,091 MW), and Rampur Hydro Electric Station.",
+        "img": null
+      },
+      {
+        "q": "Which river is primarily used for hydroelectric power generation in Himachal Pradesh?",
+        "o": [
+          "Satluj",
+          "Ganga",
+          "Brahmaputra",
+          "Narmada"
+        ],
+        "a": 0,
+        "e": "The Satluj basin holds HP’s highest hydropower potential, hosting Bhakra Dam, Nathpa Jhakri (1,500 MW), Karcham Wangtoo (1,091 MW), and Rampur Hydro Electric Station.",
+        "img": null
+      },
+      {
+        "q": "Which river is primarily used for hydroelectric power generation in Himachal Pradesh?",
+        "o": [
+          "Satluj",
+          "Indus",
+          "Jhelum",
+          "Sutlej-alt"
+        ],
+        "a": 0,
+        "e": "The Satluj basin holds HP’s highest hydropower potential, hosting Bhakra Dam, Nathpa Jhakri (1,500 MW), Karcham Wangtoo (1,091 MW), and Rampur Hydro Electric Station.",
+        "img": null
+      },
+      {
+        "q": "Which river is primarily used for hydroelectric power generation in Himachal Pradesh?",
+        "o": [
+          "Satluj",
+          "Spiti",
+          "Baspa",
+          "Pabbar"
+        ],
+        "a": 0,
+        "e": "The Satluj basin holds HP’s highest hydropower potential, hosting Bhakra Dam, Nathpa Jhakri (1,500 MW), Karcham Wangtoo (1,091 MW), and Rampur Hydro Electric Station.",
+        "img": null
+      },
+      {
+        "q": "Which river is primarily used for hydroelectric power generation in Himachal Pradesh?",
+        "o": [
+          "Satluj",
+          "Giri",
+          "Pabbar",
+          "Tons"
+        ],
+        "a": 0,
+        "e": "The Satluj basin holds HP’s highest hydropower potential, hosting Bhakra Dam, Nathpa Jhakri (1,500 MW), Karcham Wangtoo (1,091 MW), and Rampur Hydro Electric Station.",
+        "img": null
+      }
+    ]
+  },
+  "quiz2": {
+    "title": "General Knowledge — Set 2",
+    "subtitle": "Ancient, Medieval History & Art & Culture (One-Liners)",
+    "questions": [
+      {
+        "q": "Which is the largest Harappan site in India?",
+        "o": [
+          "Rakhigarhi",
+          "Mohenjodaro",
+          "Dholavira",
+          "Lothal"
+        ],
+        "a": 0,
+        "e": "Rakhigarhi (Haryana) is the largest Harappan site in India; Mohenjodaro is the largest overall.",
+        "img": null
+      },
+      {
+        "q": "The Great Bath is located at which Harappan site?",
+        "o": [
+          "Mohenjodaro",
+          "Harappa",
+          "Lothal",
+          "Kalibangan"
+        ],
+        "a": 0,
+        "e": "The Great Bath is at Mohenjodaro (Sindh, Pakistan).",
+        "img": null
+      },
+      {
+        "q": "Which Harappan site had a dockyard?",
+        "o": [
+          "Lothal",
+          "Mohenjodaro",
+          "Harappa",
+          "Dholavira"
+        ],
+        "a": 0,
+        "e": "Lothal (Gujarat) had a dockyard and was a bead-making centre.",
+        "img": null
+      },
+      {
+        "q": "Ploughed field evidence is found at which Harappan site?",
+        "o": [
+          "Kalibangan",
+          "Lothal",
+          "Dholavira",
+          "Surkotada"
+        ],
+        "a": 0,
+        "e": "Kalibangan (Rajasthan) shows evidence of a ploughed field and fire altars.",
+        "img": null
+      },
+      {
+        "q": "Which Harappan site was declared a UNESCO World Heritage Site in 2021?",
+        "o": [
+          "Dholavira",
+          "Rakhigarhi",
+          "Lothal",
+          "Mohenjodaro"
+        ],
+        "a": 0,
+        "e": "Dholavira (Gujarat, Rann of Kutch) was declared a UNESCO World Heritage Site in 2021.",
+        "img": null
+      },
+      {
+        "q": "Which Mughal monument was the first garden-tomb in India?",
+        "o": [
+          "Humayun’s Tomb",
+          "Taj Mahal",
+          "Red Fort",
+          "Fatehpur Sikri"
+        ],
+        "a": 0,
+        "e": "Humayun’s Tomb (Delhi, 1565–72, built by Haji Begum, architect Mirak Mirza Ghiyas) was the first garden-tomb; UNESCO 1993.",
+        "img": null
+      },
+      {
+        "q": "Buland Darwaza is located at which Mughal site?",
+        "o": [
+          "Fatehpur Sikri",
+          "Agra Fort",
+          "Red Fort",
+          "Taj Mahal"
+        ],
+        "a": 0,
+        "e": "Buland Darwaza (54 m) is at Fatehpur Sikri, founded in 1569 to honour Salim Chishti; UNESCO 1986.",
+        "img": null
+      },
+      {
+        "q": "The Taj Mahal’s marble was brought from which place?",
+        "o": [
+          "Makrana",
+          "Agra",
+          "Jaipur",
+          "Delhi"
+        ],
+        "a": 0,
+        "e": "The Taj Mahal (1632–53, architect Ustad Ahmad Lahori) used marble from Makrana; UNESCO 1983.",
+        "img": null
+      },
+      {
+        "q": "Which is known as the ‘Taj of the Deccan’?",
+        "o": [
+          "Bibi ka Maqbara",
+          "Taj Mahal",
+          "Red Fort",
+          "Humayun’s Tomb"
+        ],
+        "a": 0,
+        "e": "Bibi ka Maqbara (Aurangabad), the tomb of Aurangzeb’s wife Rabia-ud-Daurani, is called the ‘Taj of the Deccan.’",
+        "img": null
+      },
+      {
+        "q": "Which is the only North Indian classical dance?",
+        "o": [
+          "Kathak",
+          "Bharatanatyam",
+          "Odissi",
+          "Kathakali"
+        ],
+        "a": 0,
+        "e": "Kathak (Uttar Pradesh / North India) is the only North Indian classical dance; it has Lucknow, Jaipur, and Banaras gharanas.",
+        "img": null
+      },
+      {
+        "q": "Which classical dance uses the Tribhanga posture?",
+        "o": [
+          "Odissi",
+          "Kathak",
+          "Kuchipudi",
+          "Manipuri"
+        ],
+        "a": 0,
+        "e": "Odissi (Odisha) is known for the Tribhanga posture and the Mahari tradition.",
+        "img": null
+      },
+      {
+        "q": "Which classical dance is performed on a brass plate (Tarangam)?",
+        "o": [
+          "Kuchipudi",
+          "Kathakali",
+          "Mohiniyattam",
+          "Sattriya"
+        ],
+        "a": 0,
+        "e": "Kuchipudi (Andhra Pradesh), associated with Siddhendra Yogi, includes the dance on a brass plate (Tarangam).",
+        "img": null
+      },
+      {
+        "q": "Which classical dance has no ankle bells?",
+        "o": [
+          "Manipuri",
+          "Kathak",
+          "Bharatanatyam",
+          "Odissi"
+        ],
+        "a": 0,
+        "e": "Manipuri (Manipur), associated with Ras Lila and Vaishnav themes, is performed without ankle bells.",
+        "img": null
+      },
+      {
+        "q": "Who founded Sattriya dance?",
+        "o": [
+          "Sankaradeva",
+          "Kelucharan Mohapatra",
+          "Rukmini Devi",
+          "Birju Maharaj"
+        ],
+        "a": 0,
+        "e": "Sattriya (Assam) was founded by Sankaradeva in the 15th century and is associated with monasteries (Sattras); recognised in 2000.",
+        "img": null
+      },
+      {
+        "q": "The source text of Indian classical dance is:",
+        "o": [
+          "Natyashastra",
+          "Abhinaya Darpana",
+          "Natya Veda",
+          "Brihaddeshi"
+        ],
+        "a": 0,
+        "e": "The Natyashastra by Bharata Muni is the source text of Indian classical dance; Abhinaya Darpana is by Nandikeshvara.",
+        "img": null
+      },
+      {
+        "q": "Which dance is known as the ‘dance of enchantress’?",
+        "o": [
+          "Mohiniyattam",
+          "Kathakali",
+          "Chhau",
+          "Manipuri"
+        ],
+        "a": 0,
+        "e": "Mohiniyattam (Kerala) is a solo female dance known as the ‘dance of enchantress,’ in the lasya style.",
+        "img": null
+      },
+      {
+        "q": "Which dance is a martial mask dance of Seraikella, Purulia, and Mayurbhanj?",
+        "o": [
+          "Chhau",
+          "Kathakali",
+          "Kuchipudi",
+          "Bharatanatyam"
+        ],
+        "a": 0,
+        "e": "Chhau is a martial mask dance of Seraikella (Jharkhand), Purulia (West Bengal), and Mayurbhanj (Odisha — no mask); UNESCO ICH 2010.",
+        "img": null
+      },
+      {
+        "q": "Kerala’s classical dance with green ‘pacha’ make-up and male actors is:",
+        "o": [
+          "Kathakali",
+          "Mohiniyattam",
+          "Kuchipudi",
+          "Odissi"
+        ],
+        "a": 0,
+        "e": "Kathakali (Kerala) is a dance-drama with green ‘pacha’ make-up, traditionally performed by male actors, associated with Kerala Kalamandalam.",
+        "img": null
+      },
+      {
+        "q": "Which classical dance was revived by Rukmini Devi Arundale?",
+        "o": [
+          "Bharatanatyam",
+          "Kathak",
+          "Odissi",
+          "Kuchipudi"
+        ],
+        "a": 0,
+        "e": "Bharatanatyam (Tamil Nadu), earlier ‘Sadir’ performed by Devadasis, was revived by Rukmini Devi Arundale through Kalakshetra.",
+        "img": null
+      }
+    ]
+  },
+  "quiz3": {
+    "title": "General Knowledge — Set 3",
+    "subtitle": "Indian Polity, Economy & Environment",
+    "questions": [
+      {
+        "q": "Fundamental Rights are contained in which Part and Articles of the Constitution?",
+        "o": [
+          "Part III, Articles 12–35",
+          "Part IV, Articles 36–51",
+          "Part IVA, Article 51A",
+          "Part II, Articles 5–11"
+        ],
+        "a": 0,
+        "e": "Fundamental Rights are in Part III (Articles 12–35) and are called the ‘Magna Carta of India.’",
+        "img": null
+      },
+      {
+        "q": "Which Article is called the ‘heart and soul’ of the Constitution?",
+        "o": [
+          "Article 32",
+          "Article 14",
+          "Article 21",
+          "Article 19"
+        ],
+        "a": 0,
+        "e": "Article 32 (Right to Constitutional Remedies / move the Supreme Court) is called the ‘heart and soul’ by Dr. B.R. Ambedkar.",
+        "img": null
+      },
+      {
+        "q": "Right to Education was added by which Constitutional Amendment?",
+        "o": [
+          "86th Amendment, 2002",
+          "44th Amendment, 1978",
+          "42nd Amendment, 1976",
+          "73rd Amendment, 1992"
+        ],
+        "a": 0,
+        "e": "Article 21A (Right to Education, ages 6–14) was added by the 86th Constitutional Amendment Act, 2002.",
+        "img": null
+      },
+      {
+        "q": "Which Fundamental Rights cannot be suspended even during Emergency?",
+        "o": [
+          "Articles 20 and 21",
+          "Articles 14 and 19",
+          "Articles 29 and 30",
+          "Articles 15 and 16"
+        ],
+        "a": 0,
+        "e": "Articles 20 and 21 cannot be suspended even during Emergency (44th Amendment, 1978).",
+        "img": null
+      },
+      {
+        "q": "Which writ means ‘to have the body’ and is used to produce a detained person?",
+        "o": [
+          "Habeas Corpus",
+          "Mandamus",
+          "Certiorari",
+          "Quo Warranto"
+        ],
+        "a": 0,
+        "e": "Habeas Corpus means ‘to have the body’ — it commands that a detained person be produced before the court.",
+        "img": null
+      },
+      {
+        "q": "Which writ is issued to quash an order already passed by a lower court?",
+        "o": [
+          "Certiorari",
+          "Prohibition",
+          "Mandamus",
+          "Quo Warranto"
+        ],
+        "a": 0,
+        "e": "Certiorari quashes an order already passed; Prohibition stops a lower court from exceeding jurisdiction.",
+        "img": null
+      },
+      {
+        "q": "Right to Property is now a:",
+        "o": [
+          "Legal right under Article 300A",
+          "Fundamental Right",
+          "Directive Principle",
+          "None"
+        ],
+        "a": 0,
+        "e": "The Right to Property was removed from Fundamental Rights by the 44th Amendment (1978) and is now a legal right under Article 300A.",
+        "img": null
+      },
+      {
+        "q": "CPI (Combined) in India is compiled by:",
+        "o": [
+          "NSO (MoSPI)",
+          "Office of Economic Adviser",
+          "Labour Bureau",
+          "RBI"
+        ],
+        "a": 0,
+        "e": "CPI (Combined) is compiled by the National Statistical Office (NSO) under the Ministry of Statistics and Programme Implementation.",
+        "img": null
+      },
+      {
+        "q": "WPI in India is compiled by:",
+        "o": [
+          "Office of Economic Adviser (DPIIT)",
+          "NSO",
+          "Labour Bureau",
+          "RBI"
+        ],
+        "a": 0,
+        "e": "WPI is compiled by the Office of the Economic Adviser, Department for Promotion of Industry and Internal Trade (DPIIT).",
+        "img": null
+      },
+      {
+        "q": "India’s inflation target under the flexible inflation-targeting framework is:",
+        "o": [
+          "4% ± 2% (2–6%)",
+          "5% ± 2%",
+          "6% ± 2%",
+          "4% ± 4%"
+        ],
+        "a": 0,
+        "e": "Under the RBI Act (amended 2016), the inflation target is 4% CPI with a tolerance band of ±2% (i.e., 2–6%), notified for 2021–26.",
+        "img": null
+      },
+      {
+        "q": "The Monetary Policy Committee (MPC) has how many members?",
+        "o": [
+          "6",
+          "4",
+          "8",
+          "5"
+        ],
+        "a": 0,
+        "e": "The MPC has 6 members — 3 from RBI and 3 from the Government; the RBI Governor has the casting vote.",
+        "img": null
+      },
+      {
+        "q": "UNFCCC was adopted at which summit and year?",
+        "o": [
+          "Rio Earth Summit, 1992",
+          "Kyoto, 1997",
+          "Paris, 2015",
+          "Copenhagen, 2009"
+        ],
+        "a": 0,
+        "e": "UNFCCC was adopted at the Rio Earth Summit in 1992 and came into force in 1994; its Secretariat is in Bonn.",
+        "img": null
+      },
+      {
+        "q": "The Paris Agreement’s goal is to limit global warming to:",
+        "o": [
+          "Well below 2°C, aiming for 1.5°C",
+          "Below 3°C",
+          "Below 1°C",
+          "Below 2.5°C"
+        ],
+        "a": 0,
+        "e": "The Paris Agreement (2015) aims to hold the increase in global average temperature to well below 2°C above pre-industrial levels, pursuing efforts to limit it to 1.5°C.",
+        "img": null
+      },
+      {
+        "q": "Which COP established the Loss and Damage Fund?",
+        "o": [
+          "COP27",
+          "COP26",
+          "COP28",
+          "COP29"
+        ],
+        "a": 0,
+        "e": "The Loss and Damage Fund was established at COP27 (Sharm el-Sheikh, 2022).",
+        "img": null
+      },
+      {
+        "q": "India announced Net Zero by which year at COP26 Glasgow?",
+        "o": [
+          "2070",
+          "2050",
+          "2060",
+          "2080"
+        ],
+        "a": 0,
+        "e": "At COP26 Glasgow (2021), India announced its Panchamrit commitment, including Net Zero by 2070.",
+        "img": null
+      },
+      {
+        "q": "Sunlight takes approximately how long to reach Earth?",
+        "o": [
+          "8 minutes 20 seconds",
+          "8 minutes",
+          "10 minutes",
+          "5 minutes"
+        ],
+        "a": 0,
+        "e": "Light travels from the Sun to Earth in about 8 minutes 20 seconds; from the Moon about 1.3 seconds.",
+        "img": null
+      },
+      {
+        "q": "The speed of light in vacuum is approximately:",
+        "o": [
+          "3 × 10⁸ m/s",
+          "3 × 10⁶ m/s",
+          "3 × 10⁹ m/s",
+          "1.5 × 10⁸ m/s"
+        ],
+        "a": 0,
+        "e": "The speed of light in vacuum is c = 3 × 10⁸ m/s, the maximum speed in nature.",
+        "img": null
+      },
+      {
+        "q": "Which is a diverging mirror with a wider field of view, used as a rear-view mirror?",
+        "o": [
+          "Convex mirror",
+          "Concave mirror",
+          "Plane mirror",
+          "None"
+        ],
+        "a": 0,
+        "e": "A convex mirror is diverging and gives a wider field of view, used as a rear-view mirror and in street lamps/shops.",
+        "img": null
+      },
+      {
+        "q": "Total internal reflection occurs when light travels from:",
+        "o": [
+          "Denser to rarer medium, beyond critical angle",
+          "Rarer to denser medium",
+          "Denser to rarer, below critical angle",
+          "Same medium"
+        ],
+        "a": 0,
+        "e": "TIR occurs when light goes from a denser to a rarer medium and the angle of incidence exceeds the critical angle — behind diamond sparkle and optical fibres.",
+        "img": null
+      }
+    ]
+  }
+}
