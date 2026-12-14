@@ -11,7 +11,13 @@
 
   <div class="wrap">
     <header class="header">
-      <h1>Computer Lecturer</h1>
+      <div class="header-top">
+        <h1>Computer Lecturer</h1>
+        <div class="header-controls">
+          <button class="btn outline" id="toggle-theme" aria-label="Toggle dark theme">🌙 Dark</button>
+          <button class="btn outline" id="btn-back-home" style="display:none;" onclick="renderHome()">Back to Menu</button>
+        </div>
+      </div>
       <p>Quiz Sets — questions &amp; options reshuffled every time</p>
     </header>
 
@@ -39,6 +45,7 @@
         <div class="explainer" id="explainer" role="alert" aria-live="polite"></div>
         <div class="btn-group">
           <button class="btn outline" id="prev-btn" disabled onclick="prevQuestion()">Previous</button>
+          <button class="btn outline" onclick="renderHome()">Back to Menu</button>
           <button class="btn primary" id="next-btn" onclick="submitAnswer()">Submit Answer</button>
         </div>
       </div>

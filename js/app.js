@@ -3,6 +3,7 @@
    - Shuffles questions & options every start
    - Web Audio API sound effects (offline, no external files)
    - Vibration feedback
+   - Dark theme toggle (pitch black)
    - Minimalist, accessible
    ========================================================================== */
 
@@ -15,7 +16,8 @@ let state = {
   answered: false,
   selections: [],
   soundEnabled: true,
-  vibrateEnabled: true
+  vibrateEnabled: true,
+  darkMode: false
 };
 
 // ---------- Audio (Web Audio API, generated offline) ----------
@@ -52,6 +54,23 @@ const Audio = (function(){
   };
 })();
 
+// ---------- Theme ----------
+function applyTheme(){
+  if(state.darkMode){
+    document.documentElement.setAttribute('data-theme', 'dark');
+    document.getElementById('toggle-theme').textContent = '☀️ Light';
+  } else {
+    document.documentElement.removeAttribute('data-theme');
+    document.getElementById('toggle-theme').textContent = '🌙 Dark';
+  }
+}
+function toggleTheme(){
+  state.darkMode = !state.darkMode;
+  localStorage.setItem('cl_darkMode', String(state.darkMode));
+  applyTheme();
+  Audio.click();
+}
+
 // ---------- Helpers ----------
 function shuffle(array){
   const a = array.slice();
@@ -73,7 +92,8 @@ function vibrate(pattern){
 function initAudioControls(){
   const soundBtn = document.getElementById('toggle-sound');
   const vibBtn   = document.getElementById('toggle-vibrate');
-  if(!soundBtn || !vibBtn) return;
+  const themeBtn = document.getElementById('toggle-theme');
+  if(!soundBtn || !vibBtn || !themeBtn) return;
   function update(){
     soundBtn.textContent = state.soundEnabled ? '🔊 Sound: ON' : '🔇 Sound: OFF';
     soundBtn.className = 'btn outline ' + (state.soundEnabled?'':'off');
@@ -82,6 +102,7 @@ function initAudioControls(){
   }
   soundBtn.addEventListener('click',()=>{ state.soundEnabled=!state.soundEnabled; Audio.click(); update(); });
   vibBtn.addEventListener('click',()=>{ state.vibrateEnabled=!state.vibrateEnabled; Audio.click(); update(); });
+  themeBtn.addEventListener('click', toggleTheme);
   update();
 }
 
@@ -109,7 +130,6 @@ function showSection(id){
   const s = document.getElementById(id);
   if(s){
     s.classList.add('active');
-    // small entrance animation
     s.style.opacity = 0;
     requestAnimationFrame(()=>{
       s.style.transition = 'opacity 0.3s ease';
@@ -121,7 +141,6 @@ function showSection(id){
 // ---------- Start quiz ----------
 function startQuiz(id){
   const q = QUIZZES[id];
-  // shuffle questions AND options every time
   let qs = shuffle(q.questions).map(x=>{
     const opts = x.o.map((o,i)=>({text:o, idx:i}));
     const shuffledOpts = shuffle(opts);
@@ -177,9 +196,6 @@ function renderQuestion(){
     };
     optsWrap.appendChild(el);
   });
-  // Focus first option (or previously selected) for keyboard users
-  const firstInput = optsWrap.querySelector('input');
-  if(firstInput) firstInput.focus();
   const btn = document.getElementById('next-btn');
   btn.textContent = st.answered ? 'Next Question' : 'Submit Answer';
   btn.disabled = false;
@@ -265,7 +281,6 @@ function showResult(){
   else if(pct >= 60) msg.textContent = 'Good job — keep it up!';
   else if(pct >= 40) msg.textContent = 'Not bad, review and retry.';
   else msg.textContent = 'Keep studying — you will get there.';
-  // bind retry to current quiz
   document.getElementById('btn-retry').onclick = ()=>startQuiz(st.currentQuizId);
   window.scrollTo(0,0);
 }
@@ -279,6 +294,13 @@ function showToast(m){
 
 // ---------- Init ----------
 window.addEventListener('DOMContentLoaded', ()=>{
+  // Restore theme preference
+  const saved = localStorage.getItem('cl_darkMode');
+  if(saved !== null){
+    state.darkMode = saved === 'true';
+  }
+  applyTheme();
+
   // Load quizzes.json
   fetch('quizzes.json')
     .then(r=>r.json())
