@@ -130,7 +130,7 @@ function updateSoundVib(){
 
 // ---------- Render home (section selector) ----------
 function renderHome(){
-  const list = document.getElementById('quiz-list');
+  const list = document.getElementById('section-list');
   list.innerHTML = '';
 
   // Group quizzes by section
