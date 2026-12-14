@@ -130,7 +130,7 @@ function updateSoundVib(){
 
 // ---------- Render home (section selector) ----------
 function renderHome(){
-  const list = document.getElementById('section-list');
+  const list = document.getElementById('quiz-list');
   list.innerHTML = '';
 
   // Group quizzes by section
@@ -152,6 +152,7 @@ function renderHome(){
   });
 
   showSection('home');
+  document.getElementById('btn-back-home').style.display = 'none';
   window.scrollTo(0,0);
 }
 
@@ -181,6 +182,7 @@ function renderSection(sectionKey){
   });
 
   showSection('section');
+  document.getElementById('btn-back-home').style.display = 'inline-flex';
   window.scrollTo(0,0);
 }
 
@@ -220,6 +222,7 @@ function startQuiz(id){
   state.selections = qs.map(()=>null);
   vibrate([10]);
   showSection('quiz');
+  document.getElementById('btn-back-home').style.display = 'inline-flex';
   renderQuestion();
 }
 
