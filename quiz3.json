@@ -1,0 +1,440 @@
+{
+  "title": "Indian Polity, Economy & Environment",
+  "subtitle": "Polity, Economy, Environment & Physics",
+  "questions": [
+    {
+      "q": "Fundamental Rights are contained in which part of the Indian Constitution?",
+      "o": ["Part I", "Part II", "Part III", "Part IV"],
+      "a": 2,
+      "e": "Fundamental Rights are in Part III (Articles 12-35).",
+      "img": null
+    },
+    {
+      "q": "The Fundamental Rights of the Indian Constitution were inspired by:",
+      "o": ["US Bill of Rights", "Canadian Constitution", "Irish Constitution", "Australian Constitution"],
+      "a": 0,
+      "e": "FR were inspired by the US Bill of Rights.",
+      "img": null
+    },
+    {
+      "q": "The Right to Property is currently protected under which Article?",
+      "o": ["Article 19", "Article 21", "Article 32", "Article 300A"],
+      "a": 3,
+      "e": "Right to Property is now a legal right under Article 300A.",
+      "img": null
+    },
+    {
+      "q": "Article 21A was inserted by which Constitutional Amendment?",
+      "o": ["42nd Amendment", "86th Amendment", "44th Amendment", "73rd Amendment"],
+      "a": 1,
+      "e": "Article 21A (Right to Education) was added by the 86th Amendment, 2002.",
+      "img": null
+    },
+    {
+      "q": "Which Article was described by Dr. B.R. Ambedkar as the heart and soul of the Constitution?",
+      "o": ["Article 14", "Article 21", "Article 32", "Article 19"],
+      "a": 2,
+      "e": "Article 32 is called the 'heart and soul' by Ambedkar.",
+      "img": null
+    },
+    {
+      "q": "Which Article abolishes untouchability?",
+      "o": ["Article 17", "Article 18", "Article 16", "Article 15"],
+      "a": 0,
+      "e": "Article 17 abolishes untouchability.",
+      "img": null
+    },
+    {
+      "q": "Which case established the Basic Structure Doctrine?",
+      "o": ["Golaknath case", "Minerva Mills case", "Maneka Gandhi case", "Kesavananda Bharati case"],
+      "a": 3,
+      "e": "Kesavananda Bharati case (1973) established the Basic Structure Doctrine.",
+      "img": null
+    },
+    {
+      "q": "How many types of constitutional writs are there?",
+      "o": ["Three", "Five", "Six", "Seven"],
+      "a": 1,
+      "e": "There are 5 types of writs: Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto.",
+      "img": null
+    },
+    {
+      "q": "Which Article empowers High Courts to issue writs?",
+      "o": ["Article 32", "Article 124", "Article 226", "Article 356"],
+      "a": 2,
+      "e": "Article 226 empowers High Courts to issue writs.",
+      "img": null
+    },
+    {
+      "q": "Which case recognized the Right to Privacy as a Fundamental Right?",
+      "o": ["K.S. Puttaswamy case", "Vishaka case", "Golaknath case", "Shah Bano case"],
+      "a": 0,
+      "e": "K.S. Puttaswamy case (2017) recognized privacy as a FR.",
+      "img": null
+    },
+    {
+      "q": "Which Fundamental Rights cannot be suspended even during an Emergency?",
+      "o": ["Articles 14 and 15", "Articles 19 and 22", "Articles 25 and 26", "Articles 20 and 21"],
+      "a": 3,
+      "e": "Articles 20 and 21 cannot be suspended even during Emergency.",
+      "img": null
+    },
+    {
+      "q": "Which Articles provide Fundamental Rights exclusively to citizens?",
+      "o": ["Articles 14, 20, 21, 22", "Articles 15, 16, 19, 29, 30", "Articles 23, 24, 25, 26", "Articles 32, 33, 34, 35"],
+      "a": 1,
+      "e": "Articles 15, 16, 19, 29, 30 are available only to citizens.",
+      "img": null
+    },
+    {
+      "q": "Which landmark judgment recognized the Right to Privacy as a Fundamental Right?",
+      "o": ["Golaknath", "K.S. Puttaswamy", "S.R. Bommai", "Minerva Mills"],
+      "a": 1,
+      "e": "K.S. Puttaswamy case (2017) recognized privacy as a FR.",
+      "img": null
+    },
+    {
+      "q": "The concept of the creamy layer in OBC reservation is associated with which case?",
+      "o": ["Vishaka case", "Shah Bano case", "Indra Sawhney case", "Maneka Gandhi case"],
+      "a": 2,
+      "e": "Indra Sawhney case (1992) introduced the creamy layer concept.",
+      "img": null
+    },
+    {
+      "q": "Which judgment imposed limitations on the use of Article 356?",
+      "o": ["Kesavananda Bharati", "Golaknath", "Shankari Prasad", "S.R. Bommai"],
+      "a": 3,
+      "e": "S.R. Bommai case (1994) imposed limitations on Article 356.",
+      "img": null
+    },
+    {
+      "q": "Which case established that the procedure under Article 21 must be just, fair and reasonable?",
+      "o": ["Maneka Gandhi case", "Shah Bano case", "Vishaka case", "Joseph Shine case"],
+      "a": 0,
+      "e": "Maneka Gandhi case (1978) established that procedure under Art 21 must be just, fair and reasonable.",
+      "img": null
+    },
+    {
+      "q": "In which year was the Golaknath judgment delivered?",
+      "o": ["1951", "1967", "1973", "1980"],
+      "a": 1,
+      "e": "Golaknath judgment was delivered in 1967.",
+      "img": null
+    },
+    {
+      "q": "In which year were the Vishaka guidelines issued?",
+      "o": ["1992", "1994", "1997", "2002"],
+      "a": 2,
+      "e": "Vishaka guidelines were issued in 1997.",
+      "img": null
+    },
+    {
+      "q": "In which year was the Electoral Bonds Scheme struck down?",
+      "o": ["2017", "2018", "2023", "2024"],
+      "a": 3,
+      "e": "Electoral Bonds Scheme was struck down in 2024.",
+      "img": null
+    },
+    {
+      "q": "In which year did the Supreme Court permit sub-classification within Scheduled Castes?",
+      "o": ["2024", "2020", "2017", "2015"],
+      "a": 0,
+      "e": "SC permitted sub-classification within SCs in 2024.",
+      "img": null
+    },
+    {
+      "q": "Which landmark judgment declared instant triple talaq invalid?",
+      "o": ["Shah Bano", "Shayara Bano", "Vishaka", "Navtej Johar"],
+      "a": 1,
+      "e": "Shayara Bano case (2017) declared instant triple talaq invalid.",
+      "img": null
+    },
+    {
+      "q": "Which judgment decriminalized consensual same-sex relations under Section 377?",
+      "o": ["Joseph Shine", "Puttaswamy", "Navtej Singh Johar", "S.R. Bommai"],
+      "a": 2,
+      "e": "Navtej Singh Johar case (2018) decriminalized consensual same-sex relations.",
+      "img": null
+    },
+    {
+      "q": "When did the Supreme Court uphold the abrogation of Article 370?",
+      "o": ["August 2019", "January 2020", "December 2022", "December 2023"],
+      "a": 3,
+      "e": "SC upheld abrogation of Article 370 in December 2023.",
+      "img": null
+    },
+    {
+      "q": "In which year was the Shankari Prasad judgment delivered?",
+      "o": ["1951", "1967", "1973", "1978"],
+      "a": 0,
+      "e": "Shankari Prasad judgment was delivered in 1951.",
+      "img": null
+    },
+    {
+      "q": "Which organization compiles India's Consumer Price Index (Combined)?",
+      "o": ["RBI", "National Statistical Office (NSO)", "NITI Aayog", "SEBI"],
+      "a": 1,
+      "e": "CPI (Combined) is compiled by NSO (MoSPI).",
+      "img": null
+    },
+    {
+      "q": "Which authority compiles the Wholesale Price Index (WPI)?",
+      "o": ["Reserve Bank of India", "Labour Bureau", "Office of Economic Adviser", "Finance Commission"],
+      "a": 2,
+      "e": "WPI is compiled by the Office of Economic Adviser (DPIIT).",
+      "img": null
+    },
+    {
+      "q": "What was India's inflation target for the 2021-26 framework?",
+      "o": ["2% ± 1%", "6% ± 2%", "5% ± 1%", "4% ± 2%"],
+      "a": 3,
+      "e": "India's inflation target is 4% ± 2% (2-6%).",
+      "img": null
+    },
+    {
+      "q": "How many members are there in the Monetary Policy Committee (MPC)?",
+      "o": ["Six", "Four", "Eight", "Ten"],
+      "a": 0,
+      "e": "MPC has 6 members.",
+      "img": null
+    },
+    {
+      "q": "Who has the casting vote in the Monetary Policy Committee?",
+      "o": ["Finance Minister", "RBI Governor", "Prime Minister", "Finance Secretary"],
+      "a": 1,
+      "e": "RBI Governor has the casting vote in MPC.",
+      "img": null
+    },
+    {
+      "q": "Core inflation excludes which components?",
+      "o": ["Clothing and housing", "Transport and education", "Food and fuel", "Healthcare and housing"],
+      "a": 2,
+      "e": "Core inflation excludes food and fuel.",
+      "img": null
+    },
+    {
+      "q": "Inflation accompanied by stagnant economic growth and unemployment is known as:",
+      "o": ["Deflation", "Reflation", "Disinflation", "Stagflation"],
+      "a": 3,
+      "e": "Stagflation = inflation + stagnation + unemployment.",
+      "img": null
+    },
+    {
+      "q": "Which group generally benefits from inflation?",
+      "o": ["Debtors", "Lenders", "Fixed-income earners", "Savers"],
+      "a": 0,
+      "e": "Debtors benefit from inflation as they repay with cheaper money.",
+      "img": null
+    },
+    {
+      "q": "Which organization compiles CPI for Industrial Workers (CPI-IW)?",
+      "o": ["NSO", "Labour Bureau", "RBI", "SEBI"],
+      "a": 1,
+      "e": "CPI-IW is compiled by Labour Bureau.",
+      "img": null
+    },
+    {
+      "q": "The Phillips Curve represents an inverse relationship between:",
+      "o": ["Inflation and GDP", "Income and savings", "Inflation and unemployment", "Taxation and investment"],
+      "a": 2,
+      "e": "Phillips Curve shows inverse relationship between inflation and unemployment.",
+      "img": null
+    },
+    {
+      "q": "Which category is excluded from the Wholesale Price Index?",
+      "o": ["Manufactured goods", "Primary articles", "Fuel and power", "Services"],
+      "a": 3,
+      "e": "WPI excludes services.",
+      "img": null
+    },
+    {
+      "q": "In which year was the RBI Act amended to introduce the inflation-targeting framework?",
+      "o": ["2016", "2014", "2018", "2020"],
+      "a": 0,
+      "e": "RBI Act was amended in 2016 to introduce inflation targeting.",
+      "img": null
+    },
+    {
+      "q": "Where is the UNFCCC Secretariat located?",
+      "o": ["Geneva", "Bonn", "Paris", "New York"],
+      "a": 1,
+      "e": "UNFCCC Secretariat is in Bonn, Germany.",
+      "img": null
+    },
+    {
+      "q": "The principle of Common But Differentiated Responsibilities (CBDR) is associated with which summit?",
+      "o": ["Kyoto Summit, 1997", "Paris Summit, 2015", "Rio Earth Summit, 1992", "Glasgow Summit, 2021"],
+      "a": 2,
+      "e": "CBDR principle is associated with Rio Earth Summit, 1992.",
+      "img": null
+    },
+    {
+      "q": "In which year did the Kyoto Protocol enter into force?",
+      "o": ["1997", "2000", "2010", "2005"],
+      "a": 3,
+      "e": "Kyoto Protocol entered into force in 2005.",
+      "img": null
+    },
+    {
+      "q": "What is the temperature goal of the Paris Agreement?",
+      "o": ["Well below 2°C, pursuing efforts to limit warming to 1.5°C", "Below 4°C", "Below 5°C", "Below 3°C only"],
+      "a": 0,
+      "e": "Paris Agreement aims to hold warming well below 2°C, pursuing 1.5°C.",
+      "img": null
+    },
+    {
+      "q": "At which climate conference was the Loss and Damage Fund established?",
+      "o": ["COP26", "COP27", "COP28", "COP29"],
+      "a": 1,
+      "e": "Loss and Damage Fund was established at COP27.",
+      "img": null
+    },
+    {
+      "q": "The first Global Stocktake was concluded at which COP?",
+      "o": ["COP26, Glasgow", "COP27, Sharm el-Sheikh", "COP28, Dubai", "COP29, Baku"],
+      "a": 2,
+      "e": "First Global Stocktake was concluded at COP28, Dubai.",
+      "img": null
+    },
+    {
+      "q": "At which climate conference was the $300 billion annual climate finance goal adopted?",
+      "o": ["COP26", "COP27", "COP28", "COP29"],
+      "a": 3,
+      "e": "NCQG of $300 billion/yr was adopted at COP29, Baku.",
+      "img": null
+    },
+    {
+      "q": "Where was COP30 held in 2025?",
+      "o": ["Belém, Brazil", "Dubai, UAE", "Baku, Azerbaijan", "Paris, France"],
+      "a": 0,
+      "e": "COP30 was held in Belém, Brazil.",
+      "img": null
+    },
+    {
+      "q": "At which COP did India announce its Panchamrit climate commitments?",
+      "o": ["COP21", "COP26", "COP27", "COP30"],
+      "a": 1,
+      "e": "India announced Panchamrit at COP26, Glasgow.",
+      "img": null
+    },
+    {
+      "q": "In which year was the Intergovernmental Panel on Climate Change (IPCC) established?",
+      "o": ["1992", "1997", "1988", "2005"],
+      "a": 2,
+      "e": "IPCC was established in 1988.",
+      "img": null
+    },
+    {
+      "q": "When did India ratify the Paris Agreement?",
+      "o": ["5 June 2015", "15 August 2016", "26 January 2017", "2 October 2016"],
+      "a": 3,
+      "e": "India ratified Paris Agreement on 2 October 2016.",
+      "img": null
+    },
+    {
+      "q": "The Clean Development Mechanism (CDM) is associated with which agreement?",
+      "o": ["Kyoto Protocol", "Montreal Protocol", "Ramsar Convention", "Vienna Convention"],
+      "a": 0,
+      "e": "CDM is associated with Kyoto Protocol.",
+      "img": null
+    },
+    {
+      "q": "What is the speed of light in a vacuum?",
+      "o": ["3 × 10⁶ m/s", "3 × 10⁸ m/s", "3 × 10⁴ m/s", "3 × 10¹⁰ m/s"],
+      "a": 1,
+      "e": "Speed of light in vacuum is c = 3 × 10⁸ m/s.",
+      "img": null
+    },
+    {
+      "q": "Approximately how much time does sunlight take to reach Earth?",
+      "o": ["5 minutes", "10 minutes", "8 minutes 20 seconds", "1 minute 30 seconds"],
+      "a": 2,
+      "e": "Sunlight takes about 8 minutes 20 seconds to reach Earth.",
+      "img": null
+    },
+    {
+      "q": "Which type of mirror is used as a shaving mirror?",
+      "o": ["Plane mirror", "Convex mirror", "Cylindrical mirror", "Concave mirror"],
+      "a": 3,
+      "e": "Concave mirror is used as a shaving mirror.",
+      "img": null
+    },
+    {
+      "q": "Which mirror is generally used as a vehicle's rear-view mirror?",
+      "o": ["Convex mirror", "Concave mirror", "Cylindrical mirror", "Parabolic mirror"],
+      "a": 0,
+      "e": "Convex mirror is used as a rear-view mirror.",
+      "img": null
+    },
+    {
+      "q": "Optical fibres work on which principle?",
+      "o": ["Dispersion", "Total internal reflection", "Diffraction", "Interference"],
+      "a": 1,
+      "e": "Optical fibres work on total internal reflection.",
+      "img": null
+    },
+    {
+      "q": "What is the unit of power of a lens?",
+      "o": ["Watt", "Joule", "Dioptre", "Newton"],
+      "a": 2,
+      "e": "Power of a lens is measured in dioptre.",
+      "img": null
+    },
+    {
+      "q": "Which type of lens is used to correct myopia?",
+      "o": ["Convex lens", "Bifocal lens", "Cylindrical lens", "Concave lens"],
+      "a": 3,
+      "e": "Concave lens is used to correct myopia.",
+      "img": null
+    },
+    {
+      "q": "Which type of lens is used to correct hypermetropia?",
+      "o": ["Convex lens", "Concave lens", "Plane lens", "Cylindrical lens"],
+      "a": 0,
+      "e": "Convex lens is used to correct hypermetropia.",
+      "img": null
+    },
+    {
+      "q": "Why is the blind spot of the human eye insensitive to light?",
+      "o": ["It contains only rods", "It has no photoreceptors", "It contains only cones", "It is covered by the iris"],
+      "a": 1,
+      "e": "Blind spot has no photoreceptors.",
+      "img": null
+    },
+    {
+      "q": "Which retinal cells are responsible for vision in dim light?",
+      "o": ["Cones", "Corneal cells", "Rods", "Iris cells"],
+      "a": 2,
+      "e": "Rods are responsible for vision in dim light.",
+      "img": null
+    },
+    {
+      "q": "Which colour of visible light is scattered the least?",
+      "o": ["Blue", "Violet", "Green", "Red"],
+      "a": 3,
+      "e": "Red light is scattered the least.",
+      "img": null
+    },
+    {
+      "q": "Why does the sky appear blue?",
+      "o": ["Scattering of light", "Total internal reflection", "Dispersion of light", "Polarization of light"],
+      "a": 0,
+      "e": "Sky appears blue due to Rayleigh scattering.",
+      "img": null
+    },
+    {
+      "q": "Polarization of light demonstrates which property of light waves?",
+      "o": ["Longitudinal nature", "Transverse nature", "Mechanical nature", "Stationary nature"],
+      "a": 1,
+      "e": "Polarization demonstrates transverse nature of light waves.",
+      "img": null
+    },
+    {
+      "q": "Who developed the first working laser in 1960?",
+      "o": ["Isaac Newton", "Albert Einstein", "Theodore Maiman", "Galileo Galilei"],
+      "a": 2,
+      "e": "Theodore Maiman developed the first working laser in 1960.",
+      "img": null
+    }
+  ]
+}

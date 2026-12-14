@@ -1,0 +1,258 @@
+{
+  "title": "Ancient/Medieval History & Art & Culture",
+  "subtitle": "Harappan, Mughal & Classical Dance",
+  "questions": [
+    {
+      "q": "Which is the largest Harappan civilization site in India?",
+      "o": ["Lothal", "Rakhigarhi", "Kalibangan", "Surkotada"],
+      "a": 1,
+      "e": "Rakhigarhi (Haryana) is the largest Harappan site in India.",
+      "img": null
+    },
+    {
+      "q": "At which Indus Valley Civilization site was a dockyard discovered?",
+      "o": ["Harappa", "Dholavira", "Lothal", "Mohenjodaro"],
+      "a": 2,
+      "e": "Lothal (Gujarat) had a dockyard.",
+      "img": null
+    },
+    {
+      "q": "The Great Bath was discovered at which site?",
+      "o": ["Mohenjodaro", "Harappa", "Kalibangan", "Rakhigarhi"],
+      "a": 0,
+      "e": "The Great Bath is at Mohenjodaro.",
+      "img": null
+    },
+    {
+      "q": "Which Harappan site is famous for its granary?",
+      "o": ["Lothal", "Surkotada", "Dholavira", "Harappa"],
+      "a": 3,
+      "e": "Harappa is famous for its granary.",
+      "img": null
+    },
+    {
+      "q": "Evidence of a ploughed field was discovered at:",
+      "o": ["Kalibangan", "Lothal", "Harappa", "Chanhudaro"],
+      "a": 0,
+      "e": "Kalibangan shows evidence of a ploughed field.",
+      "img": null
+    },
+    {
+      "q": "Which Harappan site became a UNESCO World Heritage Site in 2021?",
+      "o": ["Rakhigarhi", "Dholavira", "Lothal", "Surkotada"],
+      "a": 1,
+      "e": "Dholavira (Gujarat) was declared UNESCO WHS in 2021.",
+      "img": null
+    },
+    {
+      "q": "Which was the easternmost site of the Harappan Civilization?",
+      "o": ["Manda", "Daimabad", "Alamgirpur", "Sutkagendor"],
+      "a": 2,
+      "e": "Alamgirpur (Uttar Pradesh) was the easternmost site.",
+      "img": null
+    },
+    {
+      "q": "Which was the westernmost site of the Harappan Civilization?",
+      "o": ["Lothal", "Manda", "Alamgirpur", "Sutkagendor"],
+      "a": 3,
+      "e": "Sutkagendor (Balochistan) was the westernmost site.",
+      "img": null
+    },
+    {
+      "q": "Which was the northernmost site of the Harappan Civilization?",
+      "o": ["Manda", "Daimabad", "Kalibangan", "Harappa"],
+      "a": 0,
+      "e": "Manda (Jammu & Kashmir) was the northernmost site.",
+      "img": null
+    },
+    {
+      "q": "Which was the southernmost site of the Harappan Civilization?",
+      "o": ["Rakhigarhi", "Daimabad", "Manda", "Harappa"],
+      "a": 1,
+      "e": "Daimabad (Maharashtra) was the southernmost site.",
+      "img": null
+    },
+    {
+      "q": "The famous Dancing Girl statue of Mohenjodaro was made of:",
+      "o": ["Iron", "Stone", "Bronze", "Silver"],
+      "a": 2,
+      "e": "The Dancing Girl statue was made of bronze.",
+      "img": null
+    },
+    {
+      "q": "The Pashupati seal was discovered at:",
+      "o": ["Lothal", "Kalibangan", "Harappa", "Mohenjodaro"],
+      "a": 3,
+      "e": "The Pashupati seal was found at Mohenjodaro.",
+      "img": null
+    },
+    {
+      "q": "Evidence of horse bones was found at:",
+      "o": ["Surkotada", "Lothal", "Harappa", "Dholavira"],
+      "a": 0,
+      "e": "Horse bones were found at Surkotada.",
+      "img": null
+    },
+    {
+      "q": "Fire altars were discovered at which Harappan sites?",
+      "o": ["Harappa and Mohenjodaro", "Kalibangan and Lothal", "Rakhigarhi and Manda", "Daimabad and Surkotada"],
+      "a": 1,
+      "e": "Fire altars were found at Kalibangan and Lothal.",
+      "img": null
+    },
+    {
+      "q": "Which Harappan site was famous for its bead factory?",
+      "o": ["Manda", "Harappa", "Chanhudaro", "Kalibangan"],
+      "a": 2,
+      "e": "Chanhudaro was famous for its bead factory.",
+      "img": null
+    },
+    {
+      "q": "Which monument is considered the first garden tomb in Mughal architecture?",
+      "o": ["Taj Mahal", "Humayun's Tomb", "Akbar's Tomb", "Bibi ka Maqbara"],
+      "a": 1,
+      "e": "Humayun's Tomb (Delhi, 1565-72) was the first garden tomb.",
+      "img": null
+    },
+    {
+      "q": "The marble used in the construction of the Taj Mahal was brought from:",
+      "o": ["Jaipur", "Agra", "Makrana", "Delhi"],
+      "a": 2,
+      "e": "Taj Mahal used marble from Makrana, Rajasthan.",
+      "img": null
+    },
+    {
+      "q": "Which monument at Fatehpur Sikri is famous for its single-pillar hall?",
+      "o": ["Panch Mahal", "Buland Darwaza", "Diwan-i-Am", "Diwan-i-Khas"],
+      "a": 3,
+      "e": "Diwan-i-Khas at Fatehpur Sikri has a single central pillar.",
+      "img": null
+    },
+    {
+      "q": "Which monument is known as the 'Taj of the Deccan'?",
+      "o": ["Bibi ka Maqbara", "Humayun's Tomb", "Red Fort", "Itimad-ud-Daula"],
+      "a": 0,
+      "e": "Bibi ka Maqbara (Aurangabad) is called the 'Taj of the Deccan'.",
+      "img": null
+    },
+    {
+      "q": "In which year was the Red Fort declared a UNESCO World Heritage Site?",
+      "o": ["1983", "2007", "1986", "1993"],
+      "a": 1,
+      "e": "Red Fort was declared UNESCO WHS in 2007.",
+      "img": null
+    },
+    {
+      "q": "In which year was Fatehpur Sikri declared a UNESCO World Heritage Site?",
+      "o": ["1993", "1983", "1986", "2007"],
+      "a": 2,
+      "e": "Fatehpur Sikri was declared UNESCO WHS in 1986.",
+      "img": null
+    },
+    {
+      "q": "Under which Mughal ruler did Pietra Dura architecture reach its peak?",
+      "o": ["Babur", "Akbar", "Aurangzeb", "Shah Jahan"],
+      "a": 3,
+      "e": "Pietra Dura reached its peak under Shah Jahan.",
+      "img": null
+    },
+    {
+      "q": "According to the notes, Buland Darwaza was built in which year?",
+      "o": ["1601", "1569", "1632", "1653"],
+      "a": 0,
+      "e": "Buland Darwaza was built in 1601.",
+      "img": null
+    },
+    {
+      "q": "Where is the Badshahi Mosque located?",
+      "o": ["Delhi", "Lahore", "Agra", "Panipat"],
+      "a": 1,
+      "e": "Badshahi Mosque is located in Lahore, Pakistan.",
+      "img": null
+    },
+    {
+      "q": "How many classical dances are recognized by the Sangeet Natak Akademi?",
+      "o": ["Six", "Seven", "Eight", "Nine"],
+      "a": 2,
+      "e": "SNA recognizes 8 classical dances.",
+      "img": null
+    },
+    {
+      "q": "Who wrote the Natyashastra?",
+      "o": ["Kalidasa", "Bharata Muni", "Panini", "Patanjali"],
+      "a": 1,
+      "e": "Natyashastra was written by Bharata Muni.",
+      "img": null
+    },
+    {
+      "q": "Which is the only North Indian classical dance form listed in the notes?",
+      "o": ["Odissi", "Kathakali", "Kuchipudi", "Kathak"],
+      "a": 3,
+      "e": "Kathak is the only North Indian classical dance.",
+      "img": null
+    },
+    {
+      "q": "The Tribhanga posture is associated with which classical dance?",
+      "o": ["Odissi", "Manipuri", "Kathak", "Sattriya"],
+      "a": 0,
+      "e": "Tribhanga posture is associated with Odissi.",
+      "img": null
+    },
+    {
+      "q": "Dancing on a brass plate is associated with which dance form?",
+      "o": ["Bharatanatyam", "Kuchipudi", "Kathakali", "Manipuri"],
+      "a": 1,
+      "e": "Kuchipudi includes dancing on a brass plate (Tarangam).",
+      "img": null
+    },
+    {
+      "q": "Who founded the Sattriya dance tradition?",
+      "o": ["Siddhendra Yogi", "Bharata Muni", "Sankaradeva", "Birju Maharaj"],
+      "a": 2,
+      "e": "Sankaradeva founded Sattriya in the 15th century.",
+      "img": null
+    },
+    {
+      "q": "Which classical dance is known for not using ankle bells?",
+      "o": ["Kathak", "Odissi", "Bharatanatyam", "Manipuri"],
+      "a": 3,
+      "e": "Manipuri is performed without ankle bells.",
+      "img": null
+    },
+    {
+      "q": "Who is associated with the establishment of Kalakshetra?",
+      "o": ["Rukmini Devi Arundale", "Sonal Mansingh", "Sitara Devi", "Yamini Krishnamurthy"],
+      "a": 0,
+      "e": "Rukmini Devi Arundale established Kalakshetra.",
+      "img": null
+    },
+    {
+      "q": "In which year was Chhau dance included in UNESCO's Intangible Cultural Heritage list?",
+      "o": ["2000", "2010", "2015", "2021"],
+      "a": 1,
+      "e": "Chhau was included in UNESCO ICH in 2010.",
+      "img": null
+    },
+    {
+      "q": "What is the green makeup used in Kathakali called?",
+      "o": ["Lasya", "Tandava", "Pacha", "Tarangam"],
+      "a": 2,
+      "e": "Green makeup in Kathakali is called Pacha.",
+      "img": null
+    },
+    {
+      "q": "Which classical dance is known as the 'Dance of the Enchantress'?",
+      "o": ["Kathak", "Sattriya", "Odissi", "Mohiniyattam"],
+      "a": 3,
+      "e": "Mohiniyattam is known as the 'dance of the enchantress'.",
+      "img": null
+    },
+    {
+      "q": "Which classical dance was recognized in 2000?",
+      "o": ["Sattriya", "Kathak", "Odissi", "Kuchipudi"],
+      "a": 0,
+      "e": "Sattriya was recognized in 2000.",
+      "img": null
+    }
+  ]
+}

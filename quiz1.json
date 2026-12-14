@@ -1,0 +1,251 @@
+{
+  "title": "General Knowledge — Set 1",
+  "subtitle": "TEST GK 12.pdf — HP Achievers HPRCA PYQ",
+  "questions": [
+    {
+      "q": "Which milestone did Thailand's Kunlavut Vitidsarn achieve in June 2025?",
+      "o": ["Reached world No. 1 in men's singles badminton", "Won the All England Open", "Won Olympic gold in javelin", "Set a world record in mixed doubles"],
+      "a": 0,
+      "e": "On June 3, 2025, after winning the Singapore Open, Vitidsarn became the first Thai male badminton player to reach World No. 1 in men's singles.",
+      "img": null
+    },
+    {
+      "q": "In Himachal Pradesh, the Modular Employable Skills (MES) scheme is related to:",
+      "o": ["Vocational training", "Agricultural subsidy", "Higher education", "Sports training"],
+      "a": 0,
+      "e": "MES is implemented under the central Skill Development Initiative Scheme through HP's Department of Technical Education.",
+      "img": null
+    },
+    {
+      "q": "Nowadays, ______ focus of advertising is increasingly seen as a delicate topic.",
+      "o": ["the", "an", "a", "No article"],
+      "a": 0,
+      "e": "Use 'the' because 'focus' is made specific by 'of advertising'.",
+      "img": null
+    },
+    {
+      "q": "What is the main source of income for banks?",
+      "o": ["The difference between interest charged on loans and interest paid on deposits", "Money received from the government", "Fees for issuing cheques", "Service charges for opening accounts"],
+      "a": 0,
+      "e": "Banks earn primarily through Net Interest Income (the spread).",
+      "img": null
+    },
+    {
+      "q": "'पलक लगना' मुहावरे का क्या अर्थ है?",
+      "o": ["नींद आ जाना", "बहुत तंग करना", "सहारा लेना", "शर्मिंदा होना"],
+      "a": 0,
+      "e": "इस मुहावरे का अर्थ है नींद आ जाना।",
+      "img": null
+    },
+    {
+      "q": "Which reproductive part of flowers produces pollen?",
+      "o": ["Petal", "Pistil", "Sepal", "Stamen"],
+      "a": 3,
+      "e": "Stamen produces pollen.",
+      "img": null
+    },
+    {
+      "q": "Which caused the Swadeshi movement across India in early 1900s?",
+      "o": ["Death of Bhagat Singh", "Revolt of 1857", "Assassination of Mahatma Gandhi", "Partition of Bengal"],
+      "a": 3,
+      "e": "Partition of Bengal (1905) caused the Swadeshi movement.",
+      "img": null
+    },
+    {
+      "q": "In a code language, 'SKIN' is coded as '6972' and 'DISK' as '9746'. What is the code for 'D'?",
+      "o": ["7", "4", "9", "6"],
+      "a": 1,
+      "e": "Common letters S,K,I match digits 6,9,7. Removing them from DISK (9746) leaves D = 4.",
+      "img": null
+    },
+    {
+      "q": "Letter-symbol series: (Left) V \\ # E J * Y & X # W % € ) T & L # B I (Right). How many letters are immediately preceded by symbol and followed by symbol?",
+      "o": ["5", "4", "7", "6"],
+      "a": 0,
+      "e": "Letters between two symbols: Y (*Y&), X (&X#), W (#W%), T ()T&), L (&L#) — total 5.",
+      "img": null
+    },
+    {
+      "q": "By accepting demands of employees he completed two tasks with one action.",
+      "o": ["kept his mouth shut and eyes open", "killed two birds with one stone", "kept the wolf from the door", "killed one to warn a hundred"],
+      "a": 1,
+      "e": "“Killed two birds with one stone” means achieving two goals with single action.",
+      "img": null
+    },
+    {
+      "q": "Which British system strengthened landlords' power and created social inequalities?",
+      "o": ["Subsidiary Alliance", "Ryotwari", "Zamindari", "Mahalwari"],
+      "a": 2,
+      "e": "Zamindari system strengthened landlords' power.",
+      "img": null
+    },
+    {
+      "q": "Who set a new Commonwealth Championship record from India in women's 48 kg in August 2025?",
+      "o": ["Mirabai Chanu", "Annu Rani", "Priteesmita Bhoi", "Dharmajyoti Dewghariya"],
+      "a": 0,
+      "e": "Mirabai Chanu set records in August 2025.",
+      "img": null
+    },
+    {
+      "q": "अपने स्वास्थ्य का ध्यान रखने के लिए मैं ............... ताजे फल खाता हूँ।",
+      "o": ["कदाचित्", "प्रतिदिन", "अलबत्ता", "इसलिए"],
+      "a": 1,
+      "e": "सही उत्तर है 'प्रतिदिन'।",
+      "img": null
+    },
+    {
+      "q": "Each vowel in TEACHING changed to next letter, each consonant to previous. Second letter from left?",
+      "o": ["F", "E", "G", "B"],
+      "a": 0,
+      "e": "T→S, E→F, A→B, C→B, H→G, I→J, N→M, G→F → S F B B G J M F. Second = F.",
+      "img": null
+    },
+    {
+      "q": "'खोदा पहाड़ निकली चुहिया' लोकोक्ति का सही अर्थ?",
+      "o": ["परिश्रम बहुत, लाभ बहुत ही थोड़ा", "अपनी सामर्थ्य से बढ़कर चाहना", "शत्रु का उपकार करना", "धीरज से काम करो"],
+      "a": 0,
+      "e": "इस लोकोक्ति का अर्थ है परिश्रम बहुत और लाभ बहुत ही थोड़ा।",
+      "img": null
+    },
+    {
+      "q": "Ashna wore a __________ dress for school function, everyone appreciated.",
+      "o": ["stale", "stiff", "bright", "heavy"],
+      "a": 2,
+      "e": "“Bright” fits festive school function.",
+      "img": null
+    },
+    {
+      "q": "MQV : RVA :: RVA : WAF. Same pattern pair?",
+      "o": ["MCK : NDL", "RSW : STX", "GKP : LPU", "PFP : QGQ"],
+      "a": 2,
+      "e": "Each letter shifts +5. GKP→LPU matches.",
+      "img": null
+    },
+    {
+      "q": "Which mobile app launched in MP in 2025 for human-elephant conflict?",
+      "o": ["Forest Watch", "Gaj Rakshak", "Project Elephant", "RakshaSetu"],
+      "a": 1,
+      "e": "Gaj Rakshak, launched in 2025 in MP.",
+      "img": null
+    },
+    {
+      "q": "Sunderban delta formed by Ganga together with which river?",
+      "o": ["Luni", "Cauvery", "Brahmaputra", "Narmada"],
+      "a": 2,
+      "e": "Sundarbans formed by Ganga, Brahmaputra, Meghna.",
+      "img": null
+    },
+    {
+      "q": "Lowest altitude region of Himachal Pradesh?",
+      "o": ["Dhauladhar Range", "Shivalik Range", "Pir Panjal Range", "Zanskar Range"],
+      "a": 1,
+      "e": "Shivalik Range is lowest physiographic zone of HP.",
+      "img": null
+    },
+    {
+      "q": "Thoda dance of Himachal Pradesh mainly associated with?",
+      "o": ["Religious fasting", "Marriage rituals", "Harvesting", "Archery and martial tradition"],
+      "a": 3,
+      "e": "Thoda is martial art with wooden bows and arrows.",
+      "img": null
+    },
+    {
+      "q": "Property showing definite increase left to right across period?",
+      "o": ["Valency", "Metallic character", "Ionization energy", "Atomic radius"],
+      "a": 2,
+      "e": "Ionization energy increases left to right.",
+      "img": null
+    },
+    {
+      "q": "India's defence exports FY 2024-25 approximate value?",
+      "o": ["₹21,000 crore", "₹23,600 crore", "₹50,000 crore", "₹15,000 crore"],
+      "a": 1,
+      "e": "₹23,622 crore in FY 2024-25.",
+      "img": null
+    },
+    {
+      "q": "Party in uninterrupted power in West Bengal for 34 years?",
+      "o": ["CPI", "CPI-M", "CPI-ML", "INC"],
+      "a": 1,
+      "e": "CPI-M governed West Bengal 1977-2011.",
+      "img": null
+    },
+    {
+      "q": "Total seats in HP Legislative Assembly as of Feb 12, 2026?",
+      "o": ["90", "81", "60", "68"],
+      "a": 3,
+      "e": "HP Vidhan Sabha has 68 seats.",
+      "img": null
+    },
+    {
+      "q": "'मोहन ... कलम ... बहुत सुंदर पत्र लिखा।' रिक्त स्थानों की पूर्ति उचित कारक से करें।",
+      "o": ["ने, से", "ने, को", "से, ने", "में, ने"],
+      "a": 0,
+      "e": "सही कारक हैं 'ने' और 'से'।",
+      "img": null
+    },
+    {
+      "q": "Action best demonstrating rehabilitation after major natural disaster?",
+      "o": ["Supplying basic food and drinking water", "Disregarding advice and acting alone", "Rebuilding homes and resettling families", "Moving residents to safety beforehand"],
+      "a": 2,
+      "e": "Rehabilitation = rebuilding homes and resettling families.",
+      "img": null
+    },
+    {
+      "q": "Exam scheduling Q,R,S,T,U,V,W Mon-Sun. U-Tuesday, S after W, T before V, one between Q&W, two between S&V, R before T. V's day?",
+      "o": ["Saturday", "Wednesday", "Monday", "Sunday"],
+      "a": 3,
+      "e": "Schedule: Q-Mon, U-Tue, W-Wed, S-Thu, R-Fri, T-Sat, V-Sun. V = Sunday.",
+      "img": null
+    },
+    {
+      "q": "'कोयले की दलाली में मुँह काला' लोकोक्ति का अर्थ?",
+      "o": ["गरज पर सबको झुकना पड़ता है।", "बिना बल प्रयोग के काम हो गया।", "अपना कर्म ही फल देता है।", "बुरों के संग से कलंक लगता है।"],
+      "a": 3,
+      "e": "इस लोकोक्ति का अर्थ है बुरों के संग से कलंक लगता है।",
+      "img": null
+    },
+    {
+      "q": "Secondary sector of Indian economy mainly includes?",
+      "o": ["Growing crops and raising livestock", "Providing services", "Manufacturing goods from raw materials", "Extracting raw materials"],
+      "a": 2,
+      "e": "Secondary sector = manufacturing goods from raw materials.",
+      "img": null
+    },
+    {
+      "q": "Leena is too naive; believes everyone. One word substitute:",
+      "o": ["immature", "foolish", "incorrigible", "credulous"],
+      "a": 3,
+      "e": "“Credulous” = believes too readily.",
+      "img": null
+    },
+    {
+      "q": "Inter-State Council established under which Article?",
+      "o": ["Article 263", "Article 265", "Article 264", "Article 262"],
+      "a": 0,
+      "e": "Article 263 empowers President to establish Inter-State Council.",
+      "img": null
+    },
+    {
+      "q": "Antonym of 'complacent' that delayed emergency preparations:",
+      "o": ["receptive", "skeptical", "proactive", "pragmatic"],
+      "a": 2,
+      "e": "“Proactive” = taking initiative in advance = antonym of complacent.",
+      "img": null
+    },
+    {
+      "q": "River primarily used for hydroelectric power in Himachal Pradesh?",
+      "o": ["Ganga", "Brahmaputra", "Narmada", "Satluj"],
+      "a": 3,
+      "e": "Satluj basin holds HP's highest hydropower potential.",
+      "img": null
+    },
+    {
+      "q": "Magnetic inclination (dip) maximum (90°) at?",
+      "o": ["magnetic poles", "magnetic equator", "Tropic of Cancer", "Tropic of Capricorn"],
+      "a": 0,
+      "e": "At magnetic poles dip is 90° (maximum).",
+      "img": null
+    }
+  ]
+}
