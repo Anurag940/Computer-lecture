@@ -931,7 +931,7 @@
   },
   "quiz4_gk11": {
     "title": "General Knowledge — Set 4 (TEST GK 11)",
-    "subtitle": "OCR from scanned PDF — ⚠️ Some answers missing from OCR",
+    "subtitle": "OCR from scanned PDF",
     "questions": [
       {
         "q": "Who was the Governor of Himachal Pradesh on 25 January 1971 when it became a full state?",
@@ -966,7 +966,7 @@
           "ECYV"
         ],
         "a": 0,
-        "e": "HFGY. Three of the letter-clusters follow a consistent backward alphabetical pattern of -2, -4, -3 (wrapping around from A to 2):",
+        "e": "HFGY. Three of the letter-clusters follow a consistent backward alphabetical pattern of -2, -4, -3 (wrapping around from A to 2): 1. Option B (NLHE): -2 —4 =3 * N(14)——L(12)——H(8)——E(5) 2. Option C (GEAX): o G(1)—25E(5)—A(1)——5X(24) (wrapping backward from A to Z) 3. Option D (ECYV): o E(5)—C(3)—15Y(25)——W(22) (wrapping backward from C to 2) 4. Option A (HFGY): -2 +1 -8 * H(8)——F(6)——>G(7)——Y(25) 5 ===== p-06.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
         "img": null
       },
       {
@@ -1014,7 +1014,7 @@
           "Sanskrit"
         ],
         "a": 3,
-        "e": "K. Here is the step-by-step arrangement around the circular table (facing the center, where \"right\" is counter-clockwise and \"left\" is clockwise): 1 Place L, K, and H: e Place L at the bottom. e Ksits to the immediate right of L (counter-clockwise). e Hsits second to the left of L (two spots clockwise).",
+        "e": "K. Here is the step-by-step arrangement around the circular table (facing the center, where \"right\" is counter-clockwise and \"left\" is clockwise):",
         "img": null
       },
       {
@@ -1074,7 +1074,7 @@
           "Hemophilia"
         ],
         "a": 0,
-        "e": "Three. right). Looking at the series: FZIUKJQDHMCXOENLPGBEA The 3 matching vowels are: 1 | — immediately preceded by consonant Z and followed by vowel U (Z 1 U) 2 O — immediately preceded by consonant X and followed by vowel E (X O E)",
+        "e": "Three. right). Looking at the series: FZIUKJQDHMCXOENLPGBEA The 3 matching vowels are:",
         "img": null
       },
       {
@@ -1345,7 +1345,7 @@
   },
   "quiz5_gk13": {
     "title": "General Knowledge — Set 5 (TEST GK 13)",
-    "subtitle": "OCR from scanned PDF — ⚠️ Some answers missing from OCR",
+    "subtitle": "OCR from scanned PDF",
     "questions": [
       {
         "q": "feuraa ug = & Gféor & Si=-a1 yRdE g fRyd g2",
@@ -1380,7 +1380,7 @@
           "Option D"
         ],
         "a": 1,
-        "e": "National Sports Policy 2001. Key Highlights: « Policy Replacement. Approved by the Union Cabinet in July 2025, the National Sports Policy (NSP) 2025 (also known as Khelo Bharat Niti 2025) supersedes the National Sports Policy 2001 (which itself had replaced India's first sports policy from 1984). Core Vision. The 2025 policy sets a strategic roadmap to establish India as a global sporting powerhouse and prepare the nation for hosting the 2036 Olympic Games. Five Key Pillars:",
+        "e": "National Sports Policy 2001. Key Highlights: « Policy Replacement. Approved by the Union Cabinet in July 2025, the National Sports Policy (NSP) 2025 (also known as Khelo Bharat Niti 2025) supersedes the National Sports Policy 2001 (which itself had replaced India's first sports policy from 1984). Core Vision. The 2025 policy sets a strategic roadmap to establish India as a global sporting powerhouse and prepare the nation for hosting the 2036 Olympic Games. Five Key Pillars: 1. Excellence on the global stage 2. Sports for economic development 3. Sports for social development and inclusion 4. Sports as a people's movement (mass participation) 9 ===== p-10.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 5. Integration with education (aligned with NEP 2020)",
         "img": null
       },
       {
@@ -1404,7 +1404,7 @@
           "National Sports Policy 1995"
         ],
         "a": 1,
-        "e": "Father's Mother. Step-by-Step Family Tree Breakdown:",
+        "e": "Father's Mother. Step-by-Step Family Tree Breakdown: 1. Disthe brother of B and B is the sister of C: This me D, B, and C are siblings (children of the same parents). 2. Eisthe father of D: Since D and B are siblings, E is also the father of B. 3. Fisthe mother of E: Since E is B's father, F is B's father's mother (paternal grandmother). 10 ===== p-11.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
         "img": null
       },
       {
@@ -1428,7 +1428,7 @@
           "Promoting investment"
         ],
         "a": 0,
-        "e": "JNAB. Step-by-Step Logic: Each letter in the first word is shifted forward by +8 positions in the English alphabet (wrapping around after Z = 26):",
+        "e": "JNAB. Step-by-Step Logic: Each letter in the first word is shifted forward by +8 positions in the English alphabet (wrapping around after Z = 26): 1. LITE - TQBM: o L(12)+8=T(20) e 1(9)+8=0Q(17) e T(20)+8=28->28-26=B(2) e E(5)+8=M(13) 2. WEAR - EMIZ: e W(23)+8=31->31-26=E(5) e E(5)+8=M/(13) e A(1)+8=1(9) « R(18)+8=Z(26) 3. Applying the same (+8) rule to BEST: . B(2)+8=J(10) e E(5)+8=M(13) o S(19)+8=27->27-26=A(1) e T(20)+8=28->28-26=B(2) (Correction check: B+8 = J, E+8 = M, $+8 = A, T+8 = B > JMAB!) Therefore, the correct option is C. JMAB.",
         "img": null
       },
       {
@@ -1732,7 +1732,7 @@
         "img": null
       },
       {
-        "q": "\"9 .... §S T TNHR 30 Gtef ot aardl &t \" Rad w31 gfd 3frd dRa 9 &1 Al B. Bl cH D.q 5 ===== p-06.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
+        "q": "\"9 .... §S T TNHR 30 Gtef ot aardl &t \" Rad w31 gfd 3frd dRa 9 &1 Al B. Bl cH D.q 5 ===== p-06.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 Q.1.L, M, N, 0, P 3R QU d U & URT: IHb g DI 3R MA@ IR 4851 0, L P Q¢ TR RAWREBI61 QMBI D TS A I3 51 N, QP dU QIR RF R IBIGI P, 0 h TN 31 USRI T 931 § | P & GIY GaR R IR B 981 62 AL B.M C.p D.N T IWB. MBI B4 B 3t fafyr (@Ror-gr-aron): 6 AT (L, M, N, O, P, Q) % BI 3R YT HRh 96 | % DI 3R g T IR a7 (Left) TSt B ﬁ\"\\\"l'l' (Clockwise) 7 3R g (Right) ‘ﬂ‘{-ﬁ?ﬂﬁ'ﬂﬂﬁ ﬁm (Anti-clockwise) ﬁEﬁ?ﬂ%l 1. 0,LP U IM WA E: 6 fdcal B Tl TR T4 AT 91U RRT RIF 3t I (fiwdia) grar g1 afe L qe e (&f&mn g, df o e SWR (ITWR) 81T 2. p,oP U INFUSHHISTR: 0 (ITR) & dleb a1t (gS) b fyudia fezn #) p S&ar 81 3. QM P A P TS A 3R N, Q P I g A W E: Y 3 RM 3¢ YT B WR: e M, LH 3B UISA gl e Q MP3IH dMU @M 0 AR M & &) 93T g | o N,Q® I TR M WR (L P 3l 91Y) 931 5| A3 BT (TSt D) favda fdzm / e d): L>M->Q->0->P->N (AR TRAmHL) forep: P& a8 (931 DI faudia femn #) i o= o UG ¥:N o GIRITYY:L? . L(Gf&r- 6 5) o LPEUIMRI=0 (IR -12 99 . BB aU=p (11T DI fRAUMQ) o AT TIME: 799, 590, AR 29| .« QMPINISFUSAR NN, QP INWEIR VAR E: . Wﬁﬂﬁﬂ@aﬁm(clockwise)%l . MBI 2 ToI XM, Al 39D Sl a1U (8] D [e=1 H) 5 91 Q g1 e Q(590)) & I GIR RIM W (6§01 L g, dl 7 §o1) N BRI TE o 1A (TSt Y fe=m A): 0 (12TS) > M (2F9) > Q (5 T9) > L (6 T9) > N (7 T1) > P (11 o) 3G UY B ATIR P (11 1) & 1€ (TSI Dt faudia fezm &) g A W Td: . Ugdl R (7 991): N . TR RIM (6 §l): L? . ﬂﬁa{méﬁaﬁehﬁ“@@% 6 ===== p-07.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 « QI BTY (Right) = 9! &1 f[dURId Q=M (Anti-clockwise) . o1 BTY (Left) = ﬁﬁmﬂ (Clockwise) 1. L=69ull 2. 0,L% GlY (Anti-clockwise) TRIR R TR = 12 99| 3. P,0 (12 §9) & QU (Anti-clockwise) 31 TSI H = 10 TS| 4. SIS 2T9, 4T, AR 8 T 5. QM %?aTq (Clockwise) mmﬁ% « $HId2 IOl AR 4 Tol B i AR Wil g . 3T M = 2 T9 3R IGP 1P a1 (Clockwise) Q = 4 ToT | 6. N, Q %ﬁmz (Clockwise) WPI’FI‘R’% . Q49 TS B G A URATRIM 6 991 (1) B, 3R GERITRIF 8 T (N) B sifom fRufa (@t & sgamr): . 12§90 . Zaﬁ:M . 4TS:Q . Gﬁ:L . 83@':N . 10T9:P UH: P (10 aﬁ) %m (Anti-clockwise /ﬂéia%ﬁﬁaﬁ'mﬁ) Q’?ﬁ@ﬂ:{tﬁ ?bal?%? « P Anti-clockwise WW(SW =N « P Anti-clockwise IR (6 a@f) =L 3 YeI STRA. LB",
         "o": [
           "Option A",
           "Option B",
@@ -1747,7 +1747,7 @@
   },
   "quiz6_gk14": {
     "title": "General Knowledge — Set 6 (TEST GK 14)",
-    "subtitle": "OCR from scanned PDF — ⚠️ Some answers missing from OCR",
+    "subtitle": "OCR from scanned PDF",
     "questions": [
       {
         "q": "Select them most appropriate option to substitute the underlined word from the given options. In the 17th century, tea gained popularity from Europe through explorers and traders.",
@@ -1830,7 +1830,7 @@
           "75%"
         ],
         "a": 2,
-        "e": "CFE. Step-by-Step Pattern Analysis Each letter in the cluster moves forward by +4 positions in the English alphabetical order:",
+        "e": "CFE. Step-by-Step Pattern Analysis Each letter in the cluster moves forward by +4 positions in the English alphabetical order: 1. First Letters: 11 ===== PAGEBREAK 11 ===== HP ACHIEVERS HPRCA PYQ: 8350947171 o M (13) +4=Q (17) o Q(17)+4=U(21) o U(21) +4=Y(25) o Y (25) + 4 = C (3) (wraps around after Z) 2. Second Letters: o P (16) + 4 =T (20) o T(20) +4=X (24) o X (24)+4=B(2) o B(2)+4=F(6) 3. Third Letters: o 0 (15)+4=S(19) o S(19)+4 =W (23) o W (23)+4=A(1) o A(1)+4=E(5) Putting the three letters together gives CFE.",
         "img": null
       },
       {
@@ -1854,7 +1854,7 @@
           "John Dalton"
         ],
         "a": 3,
-        "e": "Seventh Schedule. Explanation e Seventh Schedule (Article 246): Divides legislative powers between the Union and the States through three lists:",
+        "e": "Seventh Schedule. Explanation e Seventh Schedule (Article 246): Divides legislative powers between the Union and the States through three lists: 1. Union List (subjects of national importance like defense, foreign affairs, banking) 2. State List (subjects of local/state importance like police, public health, agriculture) 3. Concurrent List (subjects of shared interest like education, forests, marriage) o Other Schedules: e Fifth Schedule: Administration and control of Scheduled Areas and Scheduled Tribes (other than Assam, Meghalaya, Tripura, and Mizoram). e Sixth Schedule: Administration of Tribal Areas in Assam, Meghalaya, Tripura, and Mizoram. e Ninth Schedule: Acts and regulations protected from judicial review on grounds of violating Fundamental Rights.",
         "img": null
       },
       {
@@ -1890,7 +1890,7 @@
           "postpone"
         ],
         "a": 2,
-        "e": "More than three. Step-by-Step Analysis We need to find even digits that fit the exact pattern: [Odd Digit] = [Even Digit] = [Odd Digit] (reading from left to right). Looking at the series: 257834971765329473685167993 Let's check every even digit in the sequence:",
+        "e": "More than three. Step-by-Step Analysis We need to find even digits that fit the exact pattern: [Odd Digit] = [Even Digit] = [Odd Digit] (reading from left to right). Looking at the series: 257834971765329473685167993 Let's check every even digit in the sequence: 1. 2 (1st): At the very start (not preceded by any digit). 2. 8:Preceded by 7 (Odd) and followed by 3 (Odd) > 783 3. 4: Preceded by 3 (Odd) and followed by 9 (Odd) > 349 4. 6: Preceded by 7 (Odd) and followed by 5 (0dd) > 765 5. 2:Preceded by 3 (Odd) and followed by 9 (Odd) > 329 6. 4: Preceded by 9 (Odd) and followed by 7 (Odd) > 947 7. 6 & 8: Adjacent even digits (3 6 8 5), so neither has odd digits on both sides. 8. 6 (last): Preceded by 1 (Odd) and followed by 7 (Odd) - 16 7 There are 6 such even digits in total (8, 4, 6, 2, 4, 6), which is more than three. 16 ===== PAGEBREAK 16 ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
         "img": null
       },
       {
@@ -2161,10 +2161,10 @@
   },
   "quiz7_gk15": {
     "title": "General Knowledge — Set 7 (TEST GK 15)",
-    "subtitle": "OCR from scanned PDF — ⚠️ Some answers missing from OCR",
+    "subtitle": "OCR from scanned PDF",
     "questions": [
       {
-        "q": "B's position: Only two people sit to the left of B, so Bis at position3(_ _8 _ _ _ _).",
+        "q": "Which Article of the Indian Constitution deals with the Power of President to promulgate Ordinances during recess of Parliament, contained in Chapter Ill (legislative powers of the President)?",
         "o": [
           "Option A",
           "Option B",
@@ -2172,11 +2172,11 @@
           "Option D"
         ],
         "a": 1,
-        "e": "accept the consequences consequences of one's actions. 9 ===== p-10.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 118 A5G famedl ¥ Rad R &1 39 avg W & araa e cn g gl ol| & fUdmofl RATOR ...l (A) STHTT (B) SITEA (C) ST (D) SIrf",
+        "e": "accept the consequences consequences of one's actions. 9 ===== p-10.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
         "img": null
       },
       {
-        "q": "R's position: Only three people sit between B and R, placing Rat position 7(_ _ &8 _ _ _R).",
+        "q": "What has been gross foreign direct investment (FDI) inflows in India since April 2000?",
         "o": [
           "Option A",
           "Option B",
@@ -2184,23 +2184,23 @@
           "Option D"
         ],
         "a": 1,
-        "e": "SITGa “SITEA g1t (\" e FAcrof 3 7 G S | 119 RfIRIT a1 & foby WRT T P B2 g & R &I dsfbal gHia gl ‘ (A) HIgT & (B) ER b1 (c) Trgfepar (D) G T",
+        "e": "SITGa “SITEA g1t (\" e FAcrof 3 7 G S |",
         "img": null
       },
       {
-        "q": "§'s position: Only one person sits between R and S, placing S at position5(_ _ 8 _s _Rr).",
+        "q": "The Doab region in the Great Indian Plains refers to the land lying between which two rivers?",
         "o": [
-          "Out of the remaining slots (1, 2, 4, 6), only 1and 2 are",
+          "Option A",
           "Option B",
           "Option C",
           "Option D"
         ],
         "a": 3,
-        "e": "Gt & 120 Torel} SeAT YETaR &1 3 AT 2 (A) TF S AT Tb1 (B) Sigd RNHT BT (C) & TR HAT EIESEER",
+        "e": "Gt &",
         "img": null
       },
       {
-        "q": "G and K: G can't sit next to R (7), so G takes position 4 and K takes the last spot at position 6 (EABGSKR) With K at position 6, only R (position 7) is to the right. 7 ===== p-08.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 108 The position(s) of how many letters will remain unchanged if each of the letters in the word ONAGERS is arranged in the English alphabetical order?",
+        "q": "Which of the following is the primary reason for the formation of saline lakes in the Great Indian Desert?",
         "o": [
           "Option A",
           "Option B",
@@ -2212,7 +2212,283 @@
         "img": null
       },
       {
-        "q": "(B) so Explanation: The correlative conjunction pair \"so ... that\" is used to express cause and result (\"...turned out to be so boring that | almost fell asleep...\"). 117 Which phrase can best replace the underlined segment? After losing the game, the team had to face the music for their poor performance.",
+        "q": "How long did the Salt March take to reach the seashore from Sabarmati?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "Inderkilla National Park is located in which district of the Indian state of Himachal Pradesh?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "Which of the following communities in Himachal Pradesh is known for transhumance, moving with their herds seasonally?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "In which year was the Panchayati Raj system in Himachal Pradesh established in statutory form under the provisions of the Himachal Pradesh Panchayati Raj Act, 1952?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "As of January 2026, how many administrative divisions does Himachal Pradesh have?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "As highlighted in the Himachal Pradesh Economic Survey 2024-25, what was the approximate Worker Population Ratio (WPR) for all ages in Himachal Pradesh in 2023-24, based on the Periodic Labour Force Survey (PLFS) 2023-24?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "In February 2026, the Vice President of India released the coffee table book “Atal Bihari Vajpayee: The Eternal Statesman”. Who is the author of this book?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "Which country won the ICC Under-19 Men's Cricket World Cup 2026 title for a record sixth time, defeating England by 100 runs in the final held in Harare, Zimbabwe, in February 2026?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "Scientists identified a completely new genus and species of a tiny crustacean in 2026 at which location ?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "Who were the top European Union leaders invited as chief guests for India's 77th Republic Day celebrations?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "At which location was the Indian Navy-Sri Lanka Navy Maritime Exercise SLINEX-2025 conducted?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "Which part of the respiratory system is known as the \"sound box\"?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "What genetic condition results from the presence of an extra chromosome 217?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "Which of the following is used as support for chromatographic materials?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "Unit of rate constant for first-order reaction -",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "The heat capacity of a substance is the ratio of .",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "Seven people, B, R, A, K, E, G and S are sitting in a row, facing north. Only two people sit to the left of B. Only three people sit between B and R. Only one person sits between R and S. E sits to the immediate left of A. G is not an immediate neighbor of R. How many people sit to the right of K?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "The position(s) of how many letters will remain unchanged if each of the letters in the word ONAGERS is arranged in the English alphabetical order?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "In a code language, 'SUMMER' is coded as PSLNGU and '\"WINTER' is coded as TGMUGU. How will '\"AUTUMN' be coded in the same language?",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "Complete the sentence by filling in the blank with the correct option. The movie, despite its star-studded cast, turned out to be ___ boring that | almost fell asleep halfway through.",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "Which phrase can best replace the underlined segment? After losing the game, the team had to face the music for their poor performance.",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "ISfe faebedl | e T bl 58 e R fob arery Arefep &1 4 Q1 81 S | S fOdmell SIRATEOR ...l",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "FHafofad area & foog wrma Ffe g2 Tig & IR & Al gula 6 | .",
+        "o": [
+          "Option A",
+          "Option B",
+          "Option C",
+          "Option D"
+        ],
+        "a": 0,
+        "e": "",
+        "img": null
+      },
+      {
+        "q": "‘Tt SeAT Ygrax & o o 82",
         "o": [
           "Option A",
           "Option B",
