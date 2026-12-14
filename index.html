@@ -13,22 +13,32 @@
     <header class="header">
       <div class="header-top">
         <div class="header-left">
-          <button class="btn outline" onclick="renderHome()" style="padding:6px 12px; font-size:13px;">← Back to Menu</button>
-          <h1>Computer Lecturer</h1>
+          <button class="btn outline" id="btn-back-home" style="display:none;" onclick="renderHome()">← Back</button>
+          <h1 id="page-title">Computer Lecturer</h1>
         </div>
         <div class="header-controls">
           <button class="btn outline" id="toggle-theme" aria-label="Toggle dark theme">🌙 Dark</button>
         </div>
       </div>
-      <p>Quiz Sets — questions &amp; options reshuffled every time</p>
+      <p id="page-subtitle">Quiz Sets — questions &amp; options reshuffled every time</p>
     </header>
 
-    <!-- Home / Quiz Selector -->
+    <!-- Home / Section Selector -->
     <section id="home" class="section active fade-in" aria-labelledby="home-heading">
-      <h2 id="home-heading" class="visually-hidden">Choose a Quiz Set</h2>
+      <h2 id="home-heading" class="visually-hidden">Choose a Section</h2>
       <div class="card">
-        <div class="quiz-title">Choose a Quiz Set</div>
-        <p class="quiz-sub">Each set has its own questions. Pick one to begin.</p>
+        <div class="quiz-title">Choose a Section</div>
+        <p class="quiz-sub">Pick a subject area to see its quiz sets.</p>
+        <div class="section-grid" id="section-list" role="list" aria-label="Sections"></div>
+      </div>
+    </section>
+
+    <!-- Section / Quiz Selector -->
+    <section id="section" class="section" aria-labelledby="section-heading">
+      <h2 id="section-heading" class="visually-hidden">Choose a Quiz</h2>
+      <div class="card">
+        <div class="quiz-title" id="section-title">Quiz Sets</div>
+        <p class="quiz-sub" id="section-subtitle">Each set has its own questions. Pick one to begin.</p>
         <div class="quiz-grid" id="quiz-list" role="list" aria-label="Quiz sets"></div>
       </div>
     </section>
@@ -47,6 +57,7 @@
         <div class="explainer" id="explainer" role="alert" aria-live="polite"></div>
         <div class="btn-group">
           <button class="btn outline" id="prev-btn" disabled onclick="prevQuestion()">Previous</button>
+          <button class="btn outline" onclick="renderHome()">Back to Menu</button>
           <button class="btn primary" id="next-btn" onclick="submitAnswer()">Submit Answer</button>
         </div>
       </div>

@@ -4,6 +4,7 @@
    - Web Audio API sound effects (offline, no external files)
    - Vibration feedback
    - Dark theme toggle (pitch black)
+   - Section-based navigation: Home → Section → Quiz
    - Minimalist, accessible
    ========================================================================== */
 
@@ -127,9 +128,9 @@ function updateSoundVib(){
   }
 }
 
-// ---------- Render home ----------
+// ---------- Render home (section selector) ----------
 function renderHome(){
-  const list = document.getElementById('quiz-list');
+  const list = document.getElementById('section-list');
   list.innerHTML = '';
 
   // Group quizzes by section
@@ -141,26 +142,45 @@ function renderHome(){
   });
 
   Object.entries(sections).forEach(([secKey, secData]) => {
-    // Section header
-    const sectionHeader = document.createElement('div');
-    sectionHeader.className = 'section-header';
-    sectionHeader.textContent = secData.title;
-    list.appendChild(sectionHeader);
-
-    // Quiz buttons for this section
-    secData.quizzes.forEach(([id, q]) => {
-      const el = document.createElement('button');
-      el.className = 'quiz-btn';
-      el.innerHTML = `
-        <span class="count">${q.questions.length} Q</span>
-        <div class="quiz-title">${escapeHtml(q.title)}</div>
-        <span class="sub">${escapeHtml(q.subtitle||'')}</span>
-      `;
-      el.onclick = ()=>startQuiz(id);
-      list.appendChild(el);
-    });
+    const btn = document.createElement('button');
+    btn.className = 'btn primary';
+    btn.style.width = '100%';
+    btn.style.marginBottom = '12px';
+    btn.textContent = `${secData.title} (${secData.quizzes.length} sets)`;
+    btn.onclick = ()=>renderSection(secKey);
+    list.appendChild(btn);
   });
+
   showSection('home');
+  window.scrollTo(0,0);
+}
+
+function renderSection(sectionKey){
+  const sectionQuizzes = Object.entries(QUIZZES).filter(([id, q])=>(q.section||'General')===sectionKey);
+
+  const titleEl = document.getElementById('section-title');
+  const subEl   = document.getElementById('section-subtitle');
+  const list    = document.getElementById('quiz-list');
+
+  // Find section title from first quiz
+  const firstQuiz = sectionQuizzes[0][1];
+  titleEl.textContent = sectionKey;
+  subEl.textContent = `${sectionQuizzes.length} quiz set${sectionQuizzes.length!==1?'s':''}`;
+
+  list.innerHTML = '';
+  sectionQuizzes.forEach(([id, q]) => {
+    const el = document.createElement('button');
+    el.className = 'quiz-btn';
+    el.innerHTML = `
+      <span class="count">${q.questions.length} Q</span>
+      <div class="quiz-title">${escapeHtml(q.title)}</div>
+      <span class="sub">${escapeHtml(q.subtitle||'')}</span>
+    `;
+    el.onclick = ()=>startQuiz(id);
+    list.appendChild(el);
+  });
+
+  showSection('section');
   window.scrollTo(0,0);
 }
 
