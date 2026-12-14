@@ -219,7 +219,7 @@
       "img": null
     },
     {
-      "q": "Read the sentence carefully. Replace the underlined expression with the most appropriate one-word substitution. In philosophy and literature, a statement that appears to contradict itself but may actually be true is often used to provoke deeper reflection rather than an immediate conclusion.",
+      "q": "Read the sentence carefully. Replace the underlined expression with the most appropriate one-word substitution. In philosophy and literature, <u>a statement that appears to contradict itself but may actually be true</u> is often used to provoke deeper reflection rather than an immediate conclusion.",
       "o": [
         "irony",
         "paradox",
@@ -243,7 +243,7 @@
       "img": null
     },
     {
-      "q": "Choose the correct antonym of the underlined word. The leader's speech adopted a/an conciliatory tone to ease tensions between opposing groups.",
+      "q": "Choose the correct antonym of the underlined word. The leader's speech adopted a/an <u>conciliatory</u> tone to ease tensions between opposing groups.",
       "o": [
         "dissenting",
         "accusatory",
@@ -315,7 +315,7 @@
       "img": null
     },
     {
-      "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence. He tried hard to maintain a relationship with her.",
+      "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence. He <u>tried hard</u> to maintain a relationship with her.",
       "o": [
         "threw a fit",
         "took to task",

@@ -363,6 +363,7 @@ body{
   color:var(--ink);
 }
 .btn.outline:hover{ border-color:var(--accent); background:var(--accent-soft); color:var(--accent); }
+u{ text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 2px; text-decoration-skip-ink: auto; color: inherit; }
 .btn.row{ width:100%; margin-top:10px; }
 .btn-group{ display:flex; gap:10px; margin-top:16px; }
 .btn-group .btn{ flex:1; }

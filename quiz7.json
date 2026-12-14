@@ -291,7 +291,7 @@
       "img": null
     },
     {
-      "q": "Which phrase can best replace the underlined segment? After losing the game, the team had to face the music for their poor performance.",
+      "q": "Which phrase can best replace the underlined segment? After losing the game, the team had to <u>face the music</u> for their poor performance.",
       "o": [
         "make excuses",
         "accept the consequences",

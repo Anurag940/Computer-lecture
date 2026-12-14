@@ -111,7 +111,7 @@
       "img": null
     },
     {
-      "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence. By accepting the demands of the employees he completed two tasks with one action.",
+      "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence. By accepting the demands of the employees he <u>completed two tasks with one action</u>.",
       "o": [
         "kept his mouth shut and eyes open",
         "killed two birds with one stone",
@@ -363,7 +363,7 @@
       "img": null
     },
     {
-      "q": "Substitute the highlighted phrase with one word. Leena is too naive to understand the implications of what was being said; rather, she is someone who easily believes everyone.",
+      "q": "Substitute the highlighted phrase with one word. Leena is too naive to understand the implications of what was being said; rather, she is <u>someone who easily believes everyone</u>.",
       "o": [
         "immature",
         "foolish",
@@ -387,7 +387,7 @@
       "img": null
     },
     {
-      "q": "Choose the correct antonym of the underlined word. The agency criticised the complacent attitude that delayed emergency preparations.",
+      "q": "Choose the correct antonym of the underlined word. The agency criticised the <u>complacent</u> attitude that delayed emergency preparations.",
       "o": [
         "receptive",
         "skeptical",

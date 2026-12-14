@@ -15,7 +15,7 @@
       "img": null
     },
     {
-      "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence. Her sister arrived at the crime scene completely unexpectedly.",
+      "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence. Her sister arrived at the crime scene <u>completely unexpectedly</u>.",
       "o": [
         "once and for all",
         "off and on",
@@ -195,7 +195,7 @@
       "img": null
     },
     {
-      "q": "Identify the antonym of 'generous' in the sentence. Although Tom was undeniably affluent, his deeply entrenched parsimonious nature rendered him utterly incapable of substantial charity.",
+      "q": "Identify the antonym of '<u>generous</u>' in the sentence. Although Tom was undeniably affluent, his deeply entrenched parsimonious nature rendered him utterly incapable of substantial charity.",
       "o": [
         "substantial",
         "parsimonious",
@@ -291,7 +291,7 @@
       "img": null
     },
     {
-      "q": "Choose the correct one-word substitute for the underlined segment. The committee dismissed the proposal as based on assumptions rather than verified evidence.",
+      "q": "Choose the correct one-word substitute for the underlined segment. The committee dismissed the proposal as <u>based on assumptions rather than verified evidence</u>.",
       "o": [
         "conclusiveness",
         "empiricism",

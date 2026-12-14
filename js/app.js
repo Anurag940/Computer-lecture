@@ -85,6 +85,9 @@ function shuffle(array){
 function escapeHtml(t){
   return String(t).replace(/[&<>"']/g,c=>({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":"&#39;"}[c]));
 }
+function renderHtml(t){
+  return escapeHtml(t).replace(/&lt;u&gt;/g,'<u>').replace(/&lt;\/u&gt;/g,'</u>');
+}
 function vibrate(pattern){
   if(!state.vibrateEnabled || !navigator.vibrate) return;
   navigator.vibrate(pattern);
@@ -188,7 +191,7 @@ function renderQuestion(){
   const st = state;
   const q = st.questions[st.index];
   document.getElementById('q-progress').textContent = `Question ${st.index+1} of ${st.questions.length}`;
-  document.getElementById('q-text').innerHTML = escapeHtml(q.q);
+  document.getElementById('q-text').innerHTML = renderHtml(q.q);
   const imgWrap = document.getElementById('q-img-wrap');
   if(q.img){
     imgWrap.innerHTML = `<img src="${escapeHtml(q.img)}" class="q-img" alt="question image">`;
