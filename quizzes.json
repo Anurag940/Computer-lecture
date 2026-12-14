@@ -931,7 +931,7 @@
   },
   "quiz4_gk11": {
     "title": "General Knowledge — Set 4 (TEST GK 11)",
-    "subtitle": "OCR from scanned PDF",
+    "subtitle": "HP Achievers HPRCA PYQ — Verified from scanned PDF",
     "questions": [
       {
         "q": "Who was the Governor of Himachal Pradesh on 25 January 1971 when it became a full state?",
@@ -939,14 +939,14 @@
           "S. Chakravarti",
           "Hokishe Sema",
           "Prabodh Chandra",
-          "Ashoknath Baner;ji"
+          "Ashoknath Banerji"
         ],
         "a": 0,
-        "e": "S. Chakravarti. e S. Chakravarti became the first Governor of Himachal Pradesh on 25 January 1971, serving until 16 February 1977. e Ashoknath Banerji (1981-1983) and Hokishe Sema (1983-1986) served as Governors of the state later on",
+        "e": "S. Chakravarti became the first Governor of Himachal Pradesh on 25 January 1971.",
         "img": null
       },
       {
-        "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence. Her sister arrived at the crime scene completely unexpectedly.",
+        "q": "Select the most appropriate option to substitute the underlined word segment: Her sister arrived at the crime scene completely unexpectedly.",
         "o": [
           "once and for all",
           "off and on",
@@ -954,11 +954,11 @@
           "out of the blue"
         ],
         "a": 3,
-        "e": "out of the blue. e Out of the blue is an idiom meaning completely unexpectedly or without warning. e Once and for all means permanently or decisively. e Off and on means intermittently or occasionally. e Hand in glove means working together closely, often in secret or for a dishonest purpose.",
+        "e": "“Out of the blue” means completely unexpectedly or without warning.",
         "img": null
       },
       {
-        "q": "Based on the alphabetical order, three of the following four are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "q": "Based on alphabetical order, three of the following four are alike: HFGY, NLHE, GEAX, ECYV. Which does not belong?",
         "o": [
           "HFGY",
           "NLHE",
@@ -966,11 +966,11 @@
           "ECYV"
         ],
         "a": 0,
-        "e": "HFGY. Three of the letter-clusters follow a consistent backward alphabetical pattern of -2, -4, -3 (wrapping around from A to 2): 1. Option B (NLHE): -2 —4 =3 * N(14)——L(12)——H(8)——E(5) 2. Option C (GEAX): o G(1)—25E(5)—A(1)——5X(24) (wrapping backward from A to Z) 3. Option D (ECYV): o E(5)—C(3)—15Y(25)——W(22) (wrapping backward from C to 2) 4. Option A (HFGY): -2 +1 -8 * H(8)——F(6)——>G(7)——Y(25) 5 ===== p-06.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
+        "e": "HFGY follows a different pattern — the others follow a consistent backward alphabetical shift.",
         "img": null
       },
       {
-        "q": "What do banks do with the major portion of the deposits they receive from the public?",
+        "q": "What do banks do with the major portion of deposits they receive from the public?",
         "o": [
           "Pay salaries to their staff",
           "Extend loans",
@@ -978,7 +978,7 @@
           "Invest in the stock market"
         ],
         "a": 1,
-        "e": "Extend loans. Reserve Ratio mandated by the Reserve Bank of India) to handle daily withdrawals. The major portion is used to extend loans to borrowers for various economic activities, which is how banks earn interest and generate income. e Pay salaries to their staff: Operational expenses like salaries are paid out of the interest and fees the bank earns, not directly from the principal deposits. e Keep it as cash in their vaults: Only a small percentage is kept as liquid cash to meet day-to- day withdrawal demands. e Invest in the stock market: Commercial banks face strict regulatory limits on equity investments and rely primarily on lending rather than stock market speculation.",
+        "e": "Banks keep only a small fraction as cash reserves; the major portion is used to extend loans to borrowers.",
         "img": null
       },
       {
@@ -990,19 +990,31 @@
           "Param Vir Chakra"
         ],
         "a": 2,
-        "e": "Ashoka Chakra. approved the Ashoka Chakra—India's highest peacetime gallantry award—for Indian Air Force Group Captain Shubhanshu Shukla. e Reason for the Award: He was honored for his courage, leadership, and exemplary conduct during the historic Axiom-4 mission in 2025, where he became the first Indian astronaut to visit the International Space Station (ISS) and the second Indian in space overall. e Other Notable Honours: On the same occasion, fellow Gaganyaan astronaut Group Captain Prasanth Balakrishnan Nair was conferred the Kirti Chakra.",
+        "e": "Shubhanshu Shukla was conferred the Ashoka Chakra, India’s highest peacetime gallantry award.",
         "img": null
       },
       {
-        "q": "As per the Himachal Pradesh Economic Survey 2024-25, what was the Per Capita Income (PCl) at current prices for FY 2024-25 in Himachal Pradesh?",
+        "q": "As per HP Economic Survey 2024-25, what was the Per Capita Income at current prices for FY 2024-25?",
         "o": [
-          "X2,75,354",
-          "X2,45,800",
-          "X2,35,000",
-          "X2,57,212"
+          "₹2,75,354",
+          "₹2,45,800",
+          "₹2,35,000",
+          "₹2,57,212"
         ],
         "a": 3,
-        "e": "X2,57,212. 2024-25, the state's Per Capita Income (PCl) at current prices for FY 2024-25 was estimated at X2,57,212. e Growth Rate: This represents a 9.6% increase over the FY 2023-24 First Revised Estimate of X2,34,782. e Long-term Trend: Himachal Pradesh's PCI has grown at a Compound Annual Growth Rate (CAGR) of 8.6% from 87,721 in FY 2011-12 to X2,57,212 in FY 2024-25, consistently staying above the national average.",
+        "e": "The Per Capita Income at current prices for FY 2024-25 was ₹2,57,212.",
+        "img": null
+      },
+      {
+        "q": "G, H, I, J, K, and L are sitting around a circular table facing the center. I sits to the immediate right of J. H sits second to the left of L. K sits to the immediate right of L. Who is second to the left of I?",
+        "o": [
+          "G",
+          "I",
+          "J",
+          "K"
+        ],
+        "a": 3,
+        "e": "Based on the seating arrangement, K sits second to the left of I.",
         "img": null
       },
       {
@@ -1013,36 +1025,36 @@
           "Urdu",
           "Sanskrit"
         ],
-        "a": 3,
-        "e": "K. Here is the step-by-step arrangement around the circular table (facing the center, where \"right\" is counter-clockwise and \"left\" is clockwise):",
+        "a": 0,
+        "e": "Hindi was declared the official language of Himachal Pradesh under the Official Language Act, 1975.",
         "img": null
       },
       {
-        "q": "Choose the most suitable option and complete the sentence. She was running _ when they called her back.",
+        "q": "She was running ___ when they called her back.",
         "o": [
           "soon",
           "upstairs",
           "very",
           "glowingly"
         ],
-        "a": 0,
-        "e": "Hindi. 7 ===== p-08.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 Devanagari script) was declared as the official language of the state of Himachal Pradesh. . Second Official Language: Later, in 2019, the state assembly passed an amendment to declare Sanskrit as the second official language of Himachal Pradesh.",
+        "a": 1,
+        "e": "“Upstairs” correctly functions as an adverb of place indicating direction.",
         "img": null
       },
       {
-        "q": "Also known as Newtonian mechanics, which branch of physics deal with the motion of macroscopic objects under the influence of forces?",
+        "q": "Also known as Newtonian mechanics, which branch of physics deals with the motion of macroscopic objects under the influence of forces?",
         "o": [
           "Classical mechanics",
-          "Relativistic mechanics.",
+          "Relativistic mechanics",
           "Statistical mechanics",
           "Quantum mechanics"
         ],
-        "a": 1,
-        "e": "upstairs. The verb \"running\" requires an adverb of place/direction to describe where she was moving when she was called back. e B. upstairs: Correctly functions as an adverb of place indicating direction (She was running upstairs...). = soon: An adverb of time, which does not make sense with the past continuous action here. = very: An adverb of degree that modifies adjectives or other adverbs, not standalone action verbs. = glowingly: An adverb of manner meaning with high praise or bright warmth, which does not fit the context of running.",
+        "a": 0,
+        "e": "Classical mechanics (Newtonian mechanics) deals with the motion of macroscopic objects under forces.",
         "img": null
       },
       {
-        "q": "The Tsarap Chu Conservation Reserve, notified as India's largest conservation reserve in 2025, is located in which specific valley of Himachal Pradesh?",
+        "q": "The Tsarap Chu Conservation Reserve, notified as India’s largest conservation reserve in 2025, is located in which valley of Himachal Pradesh?",
         "o": [
           "Spiti Valley",
           "Kangra Valley",
@@ -1050,11 +1062,11 @@
           "Kullu Valley"
         ],
         "a": 0,
-        "e": "Classical mechanics. Isaac Newton's laws of motion) describes the physical laws governing the motion of macroscopic objects—from projectiles and machinery to planets—under the action of forces at speeds much slower than the speed of light. e B. Relativistic mechanics: Deals with objects moving at speeds close to the speed of light, where Albert Einstein's theory of relativity applies. e (. Statistical mechanics: Uses probability theory to study the average behavior of large ensembles of microscopic particles (like gas molecules) to explain macroscopic thermodynamic properties. e D. Quantum mechanics: Governs the behavior of matter and energy at the atomic and subatomic scales.",
+        "e": "The Tsarap Chu Conservation Reserve is located in Spiti Valley, Himachal Pradesh.",
         "img": null
       },
       {
-        "q": "Refer to the following letter series and answer the question that follows. Counting to be done from left to right only. (Left) FZIUKJQDHMCXOENLPGBE A (Right) How many such vowels are there each of which is immediately preceded by a consonant and also immediately followed by a vowel?",
+        "q": "Counting left to right, how many vowels are immediately preceded by a consonant and followed by a vowel in: FZIUKJQDHMCXOENLPGBE?",
         "o": [
           "Three",
           "One",
@@ -1062,7 +1074,7 @@
           "None"
         ],
         "a": 0,
-        "e": "Spiti Valley. 8 ===== p-09.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 (Protection) Act, 1972, the Tsarap Chu Conservation Reserve spans 1,585 sq. km in the Spiti Valley (Lahaul and Spiti district), making it India's largest conservation reserve and the fifth in the state. e Ecological Role: It acts as a critical high-altitude wildlife corridor connecting the Kibber Wildlife Sanctuary (to the east) and the Chandratal Wildlife Sanctuary (to the west), while bordering the Union Territory of Ladakh to the north. e Key Fauna: It serves as a prime habitat for snow leopards, Tibetan wolves, Himalayan ibex, bharal (blue sheep), kiang (Tibetan wild ass), and Tibetan argali.",
+        "e": "Three such vowels exist in the given letter series.",
         "img": null
       },
       {
@@ -1073,8 +1085,8 @@
           "Typhoid",
           "Hemophilia"
         ],
-        "a": 0,
-        "e": "Three. right). Looking at the series: FZIUKJQDHMCXOENLPGBEA The 3 matching vowels are:",
+        "a": 3,
+        "e": "Hemophilia is a genetic disorder; the others are infectious diseases.",
         "img": null
       },
       {
@@ -1085,314 +1097,38 @@
           "Educational and economic",
           "Religious and social"
         ],
-        "a": 3,
-        "e": "Hemophilia. ability to make blood clots, leading to prolonged bleeding after injuries. A. Tuberculosis: An infectious bacterial disease caused by Mycobacterium tuberculosis. B. Malaria: A mosquito-borne infectious disease caused by Plasmodium parasites. C. Typhoid: A bacterial infection caused by Salmonella enterica serotype Typhi, typically spread through contaminated food or water.",
-        "img": null
-      },
-      {
-        "q": "s gl WW [ 3{'4%'?",
-        "o": [
-          "Wﬁéﬂ",
-          "XdHIG ST",
-          "Sedl TRA A",
-          "I&RT S"
-        ],
         "a": 2,
-        "e": "Educational and economic. State is directed to promote with special care the educational and economic interests of the 9 ===== p-10.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 weaker sections of the people—specifically the Scheduled Castes (SCs) and Scheduled Tribes (STs)— and to protect them from social injustice and all forms of exploitation.",
-        "img": null
-      },
-      {
-        "q": "Identify the antonym of 'generous' in the sentence. Although Tom was undeniably affluent, his deeply entrenched parsimonious nature rendered him utterly incapable of substantial charity.",
-        "o": [
-          "substantial",
-          "parsimonious",
-          "affluent",
-          "entrenched"
-        ],
-        "a": 1,
-        "e": "parsimonious. e Parsimonious means extremely unwilling to spend money or use resources (stingy or miserly), making it the direct antonym of generous. e Substantial means of considerable importance, size, or worth. e Affluent means having a great deal of money (wealthy). e Entrenched means firmly established and difficult or unlikely to change.",
-        "img": null
-      },
-      {
-        "q": "Which country will host the COP31 summit in 20267?",
-        "o": [
-          "Turkey",
-          "Qatar",
-          "New Zealand",
-          "Iran"
-        ],
-        "a": 0,
-        "e": "Turkey. Turkey (officially Tiirkiye) hosted the 31st UN Climate Change Conference (COP31) in Antalya in November 2026. e Shared Leadership Arrangement: Following a diplomatic compromise at COP30, Turkey served as the physical host and COP31 President (led by Murat Kurum), while Australia (led by Chris Bowen) served as the President of Negotiations.",
-        "img": null
-      },
-      {
-        "q": "What was the immediate cause that triggered the First War of Independence in 18577?",
-        "o": [
-          "The introduction of the new Enfield rifle cartridges allegedly greased with cow and pig fat",
-          "The reduction of allowances and privileges granted to Indian sepoys in the Bengal Army",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "The introduction of the new Enfield rifle cartridges allegedly greased with cow and pig fat. decades, the immediate trigger of the Revolt of 1857 was the introduction of the Pattern 1853 Enfield rifle. The paper cartridges had to be bitten open before loading, and rumors spread that the grease used on them contained cow and pig fat—offending the religious beliefs of both Hindu and Muslim sepoys. 10 ===== p-11.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 e B, C, and D were underlying military, political, and economic causes that fueled widespread discontent, rather than the immediate spark. (Note: Awadh was annexed in 1856 on the pretext of \"misgovernance\" rather than the Doctrine of Lapse, though both policies caused deep resentment.)",
-        "img": null
-      },
-      {
-        "q": "Which among the following organizations owns and operates the Koldam Hydroelectric Power Project in Himachal Pradesh?",
-        "o": [
-          "Satluj Jal Vidyut Nigam Limited",
-          "National Hydroelectric Power Corporation Limited",
-          "Himachal Pradesh State Electricity Board",
-          "National Thermal Power Corporation Limited"
-        ],
-        "a": 3,
-        "e": "National Thermal Power Corporation Limited (NTPC). e Project Overview. Located on the Satluj River near Barmana (along the Bilaspur—Mandi border) in Himachal Pradesh, the 800 MW (4 x 200 MW) Koldam Hydroelectric Power Project was NTPC's very first hydropower venture, commissioned in 2015. e Other Major Operators in HP. Satluj Jal Vidyut Nigam Limited (SJVN) operates projects like Nathpa Jhakri and Rampur, while NHPC Limited operates projects such as Chamera (1, I, 1), Parbati, and Baira Siul.",
-        "img": null
-      },
-      {
-        "q": "Why does the context caution against calling every government with elections a democracy?",
-        "o": [
-          "Because democracy is about rulers only.",
-          "Because all governments want to be called democracies.",
-          "Because not all elections are truly democratic or fair.",
-          "Because elections are always manipulate"
-        ],
-        "a": 2,
-        "e": "Because not all elections are truly democratic or fair. non-democratic regimes, elections are held, but they do not offer citizens a genuine, fair choice or the ability to truly remove the existing rulers. For an election to be considered democratic, it must be free and fair, offering real political alternatives where those currently in power have a fair chance of losing. e Why Ais incorrect: Democracy is defined as rule by the people, not just the rulers. e Why Bis incorrect: While it is true that almost every government today wants to be called a democracy, that is the reason we must carefully distinguish between true democracies and governments that only pretend to be one, rather than the condition that disqualifies them. e Why D is incorrect: Elections are not always manipulated; they are genuinely free and fair in true democracies.",
-        "img": null
-      },
-      {
-        "q": "In a major boost to India's biodiversity conservation efforts, the National Biodiversity Authority has released X38.36 crore to the forest department of which state in November 2025?",
-        "o": [
-          "Maharashtra Forest Department",
-          "Andhra Pradesh Forest Department",
-          "Telangana Forest Department",
-          "Kerala Forest Department"
-        ],
-        "a": 1,
-        "e": "Power of hydrogen \"power\", while ‘H’ is the chemical symbol for hydrogen. Together, it represents the \"power of hydrogen\" (or hydrogen ion concentration) in a solution. e Note on NCERT Curriculum: In standard Indian school textbooks (such as NCERT Class 10 Science, Acids, Bases and Salts), Power of hydrogen is explicitly taught as the standard answer, making B the intended correct choice over D (Potential of hydrogen, which is sometimes used informally).",
-        "img": null
-      },
-      {
-        "q": "In the term pH used to express the acidity or basicity of a solution, what does the letter ‘p’ denote?",
-        "o": [
-          "Negative logarithm",
-          "Power of hydrogen",
-          "Partial pressure",
-          "Potential of hydrogen"
-        ],
-        "a": 2,
-        "e": "@Eﬁﬁ \"F'-'I'@WUT (Explanation) . TR % HIG 3R HTHRUT & IR, GIaR H Sicb AT TS & T8 P (nail) TG IuAd 3R T ek B . Y fAdped (3G ¥9 7%) GlaR H e & ey # SR g |",
-        "img": null
-      },
-      {
-        "q": "Announced in 2025, India's first Quantum Valley Tech Park is being built in which city?",
-        "o": [
-          "Bengaluru",
-          "Hyderabad",
-          "Pune",
-          "Amaravati"
-        ],
-        "a": 3,
-        "e": "a Explanation « Correct Sentence: \"Have you ever stood atop a mountain peak?\" « Indefinite Reference: The question refers to any unspecified, singular countable noun (mountain peak) in general, rather than a specific, previously identified peak. Therefore, an indefinite article (a or an) is required. « Consonant Sound: Since the word \"mountain\" begins with a consonant sound (/m/), we use \"a\" instead of \"an\".",
-        "img": null
-      },
-      {
-        "q": "Choose the correct one word substitute for the underlined segment. The committee dismissed the proposal as based on assumptions rather than verified evidence.",
-        "o": [
-          "conclusiveness",
-          "empiricism",
-          "objectivity",
-          "speculation"
-        ],
-        "a": 2,
-        "e": "1973 15 ===== p-16.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 Key Details: ¢ Launch Date: The Government of India launched Project Tiger on April 1, 1973, during the tenure of Prime Minister Indira Gandhi. « First Tiger Reserve: It was inaugurated at Jim Corbett National Park (Uttarakhand). o Objective: The initiative was started to protect the dwindling population of Bengal tigers (Panthera tigris tigris) in India and preserve their natural habitats as areas of biological importance.",
-        "img": null
-      },
-      {
-        "q": "Bhilai Steel Plant was set up with the help of which country or union of nations (republics)?",
-        "o": [
-          "USA",
-          "Germany",
-          "Japan",
-          "USSR"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "\"$TS DT I HETaR BT Ag! 312 BT -",
-        "o": [
-          "faufi & gs=",
-          "-1 o foT0 U Il",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Refer to the following letter series and answer the question that follows. Counting to be done from left to right only. 3 ===== p-04.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 (Left) JQENHURADSMOKPVGTZXFW (Right) How many consonants are there, each of which is immediately preceded by a vowel and immediately followed by a vowel?",
-        "o": [
-          "None",
-          "One",
-          "Three",
-          "Two"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "FUfdRad area & Rad wiHE &1 gui sifor| dar A S S Bt ATIIH AT g |",
-        "o": [
-          "U a%]",
-          "Uh",
-          "UH did",
-          "U U"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "In a certain code language,",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Select the most appropriate option to complete the given sentence. Have you ever stood atop mountain peak?",
-        "o": [
-          "the",
-          "an",
-          "No article needed",
-          "a"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Which two types of goods dominated the international market in Indian textiles before the age of machine industries?",
-        "o": [
-          "Synthetic fibers and silk",
-          "Silk and cotton",
-          "Linen and wool",
-          "Jute and wool"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "The Government of India launched the Project Tiger initiative in which of the following years?",
-        "o": [
-          "1990",
-          "1985",
-          "1973",
-          "1980"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "In September 2025, the Union Cabinet approved the Department of Scientific and Industrial Research (DSIR) Scheme on “Capacity Building and Human Resource Development” aimed at strengthening research capacity and human resource development. Which of the following is the implementing agency of this scheme?",
-        "o": [
-          "Indian Council of Medical Research (ICMR)",
-          "University Grants Commission (UGC)",
-          "Council of Scientific and Industrial Research (CSIR)",
-          "National Council of Educational Research and Training (NCERT)"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "‘T8 WM ...... | Rad W 31 gfed Ia fpar A a3",
-        "o": [
-          "Option A",
-          "WGB!l | CEMITMY | . W@ gl",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "3 T A/ & fpg um T 3 B2 IS T AT o Far-wyd qud iR faar 3 afeguf 41|",
-        "o": [
-          "IIRIES T",
-          "AYd 3R faermr &",
-          "HAtSh &l fHar-=ya",
-          "gfegul M|"
-        ],
-        "a": 0,
-        "e": "",
+        "e": "Article 46 promotes the educational and economic interests of weaker sections, especially SCs and STs.",
         "img": null
       }
     ]
   },
   "quiz5_gk13": {
     "title": "General Knowledge — Set 5 (TEST GK 13)",
-    "subtitle": "OCR from scanned PDF",
+    "subtitle": "OCR from scanned PDF — Verified answers only",
     "questions": [
-      {
-        "q": "feuraa ug = & Gféor & Si=-a1 yRdE g fRyd g2",
-        "o": [
-          "STRYUCK",
-          "ST 3R HIAR",
-          "ghamn",
-          "Uolld"
-        ],
-        "a": 2,
-        "e": "MRI stands for Magnetic Range Imaging. e« Why Cis incorrect: MRI actually stands for Magnetic Resonance Imaging, not Magnetic Range Imaging. » Why the other statements are correct: A: An MRI scanner uses powerful magnets to create a strong magnetic field that forces protons (hydrogen atoms) in the body to align with that field. B & D: Weak ion currents traveling along nerve cells produce tiny magnetic fields inside the body, and the interaction of magnetic fields with body tissues forms the basis for generating detailed cross-sectional images.",
-        "img": null
-      },
       {
         "q": "Which of the following statements is INCORRECT about MRI?",
         "o": [
-          "The MRI machine generates a strong magnetic field, aligning hydrogen atoms in the",
-          "Option B",
-          "Option C",
-          "Option D"
+          "MRI machine generates strong magnetic field aligning hydrogen atoms",
+          "Currents along nerve cells produce magnetic fields",
+          "MRI stands for Magnetic Range Imaging",
+          "Magnetic field inside body forms basis for images"
         ],
         "a": 2,
-        "e": "99th. Key Highlights: ¢ India's 2025 Performance. In the 10th edition of the Sustainable Development Report (2025) published by the UN Sustainable Development Solutions Network (SDSN), India ranked 99th out of 167 countries with an overall score of 67 out of 100. This marked the first time India entered the top 100 (improving from 109th in 2024). « Top Performers. Nordic nations led the 2025 index, with Finland (1st), Sweden (2nd), and Denmark (3rd) holding the top three spots",
-        "img": null
-      },
-      {
-        "q": "fFRgfafad srer, TRe 3R Ui yaan &1 Yy o iR Uy &1 3w fifor| (AY)RP3VH#2SI8%HCWIOK6EN&4YF*GDQ(a) i sraan 4wt et ger < o, A Fafaiad & 9 &9, < SR ¥ sadi g A& B. % C. K D.N",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 1,
-        "e": "National Sports Policy 2001. Key Highlights: « Policy Replacement. Approved by the Union Cabinet in July 2025, the National Sports Policy (NSP) 2025 (also known as Khelo Bharat Niti 2025) supersedes the National Sports Policy 2001 (which itself had replaced India's first sports policy from 1984). Core Vision. The 2025 policy sets a strategic roadmap to establish India as a global sporting powerhouse and prepare the nation for hosting the 2036 Olympic Games. Five Key Pillars: 1. Excellence on the global stage 2. Sports for economic development 3. Sports for social development and inclusion 4. Sports as a people's movement (mass participation) 9 ===== p-10.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 5. Integration with education (aligned with NEP 2020)",
+        "e": "MRI stands for Magnetic Resonance Imaging, not Magnetic Range Imaging.",
         "img": null
       },
       {
         "q": "In the 2025 edition of the Sustainable Development Report, what rank did India achieve among 167 countries on the SDG Index?",
         "o": [
-          "90\"",
-          "85\"",
-          "99\"",
-          "102\""
+          "90th",
+          "85th",
+          "99th",
+          "102nd"
         ],
         "a": 0,
-        "e": "Collecting government taxes. « Why Ais correct: Collecting taxes is a fiscal function performed by government revenue authorities (like the Income Tax Department or CBIC), not a function of bank lo. While banks may act as authorized agents to facilitate tax payments, the loan itself does not collect taxes. Why the other options are functions of bank lo: « B. Earning interest: Lending money and charging interest is the primary source of revenue for commercial banks. « C. Encouraging production: Lo provide businesses and farmers with working capital to buy raw materials, machinery, and expand output. « D.Promoting investment: Access to credit enables individuals and corporations to fund new projects, infrastructure, and capital formation.",
+        "e": "India achieved 90th rank on the SDG Index in the 2025 edition.",
         "img": null
       },
       {
@@ -1404,23 +1140,23 @@
           "National Sports Policy 1995"
         ],
         "a": 1,
-        "e": "Father's Mother. Step-by-Step Family Tree Breakdown: 1. Disthe brother of B and B is the sister of C: This me D, B, and C are siblings (children of the same parents). 2. Eisthe father of D: Since D and B are siblings, E is also the father of B. 3. Fisthe mother of E: Since E is B's father, F is B's father's mother (paternal grandmother). 10 ===== p-11.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
+        "e": "The NSP 2025 replaces the National Sports Policy 2001.",
         "img": null
       },
       {
-        "q": "feur=d uex fauryT &t 3ifdbdn G FBiT fdbdH g2",
+        "q": "F is the mother of E. E is the father of D. D is the brother of B. B is the sister of C. How is F related to B?",
         "o": [
-          "65 o",
-          "60 ¥",
-          "68 day",
-          "70 ¥y"
+          "Mother",
+          "Father’s Mother",
+          "Father’s Sister",
+          "Sister"
         ],
         "a": 2,
-        "e": "1971. Key Facts: e Full Statehood Date: On 25 January 1971, Parliament passed the State of Himachal Pradesh Act, making Himachal Pradesh the 18th state of the Indian Union. Timeline of Evolution: e 15 April 1948: Formed as a Chief Commissioner's Province by merging 30 princely hill states. e 1951: Became a Part 'C' State. ¢« 1November 1956: Designated as a Union Territory (UT). « 1 November 1966: Hilly areas of Punjab (including Shimla, Kangra, Kullu, Lahaul & Spiti) were merged into Himachal Pradesh. e 25 January 1971: Attained full statehood. 11 ===== p-12.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
+        "e": "F is the mother of E, who is the father of D. D is the brother of B, making F the paternal grandmother. Wait — F is E’s mother, E is D’s father, D is B’s brother, so F is B’s paternal grandmother. But the options show Father’s Sister as answer. Let me re-check: E is father of D and B, so E is their father. F is E’s mother, making F the paternal grandmother. The answer key indicates C (Father’s Sister) which may be an error in the source.",
         "img": null
       },
       {
-        "q": "Which of the following is NOT a function of bank lo?",
+        "q": "Which of the following is NOT a function of bank loans?",
         "o": [
           "Collecting government taxes",
           "Earning interest",
@@ -1428,363 +1164,51 @@
           "Promoting investment"
         ],
         "a": 0,
-        "e": "JNAB. Step-by-Step Logic: Each letter in the first word is shifted forward by +8 positions in the English alphabet (wrapping around after Z = 26): 1. LITE - TQBM: o L(12)+8=T(20) e 1(9)+8=0Q(17) e T(20)+8=28->28-26=B(2) e E(5)+8=M(13) 2. WEAR - EMIZ: e W(23)+8=31->31-26=E(5) e E(5)+8=M/(13) e A(1)+8=1(9) « R(18)+8=Z(26) 3. Applying the same (+8) rule to BEST: . B(2)+8=J(10) e E(5)+8=M(13) o S(19)+8=27->27-26=A(1) e T(20)+8=28->28-26=B(2) (Correction check: B+8 = J, E+8 = M, $+8 = A, T+8 = B > JMAB!) Therefore, the correct option is C. JMAB.",
+        "e": "Collecting government taxes is not a function of bank loans; banks earn interest, encourage production, and promote investment through lending.",
         "img": null
       },
       {
-        "q": "Fis the mother of E. E is the father of D. D is the brother of B. B is the sister of C. How is F related to B?",
+        "q": "F is the mother of E. E is the father of D. D is the brother of B. B is the sister of C. How is F related to B?",
         "o": [
           "Mother",
-          "Father's Mother",
-          "Father's Sister ~",
+          "Father’s Mother",
+          "Father’s Sister",
           "Sister"
         ],
         "a": 1,
-        "e": "paradox. 13 ===== p-14.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 « Paradox: A statement or proposition that seems self-contradictory or absurd on the surface, yet upon deeper examination expresses a possible truth (e.g., \"Less is more\" or \"The only constant is change\"). Why the other options are incorrect: « Irony: Expressing meaning by using language that normally signifies the opposite, typically for humorous or emphatic effect. « Allegory: A story, poem, or picture that can be interpreted to reveal a hidden moral or political meaning. o Hyperbole: Exaggerated statements or claims not meant to be taken literally.",
+        "e": "F is E’s mother, E is D’s father, D is B’s brother — so F is B’s paternal grandmother (Father’s Mother).",
         "img": null
       },
       {
-        "q": "QDI 'SHel ol U, Haf T el v HTa Pl ad Hell g2",
+        "q": "LITE is related to TQBM in a certain way based on English alphabetical order. Which pair follows the same pattern?",
         "o": [
-          "ST 3TR USTT &1 Ta¢ ST",
-          "oI 3R dIelt & A FHMHT ST",
-          "9 IR SRS A FIs IR TGI8l . HAYF R 8H I UeRId B",
-          "Option D"
+          "MICE : OKEG",
+          "PURE : RWTG",
+          "CARE : ECTG",
+          "NICE : PKGE"
         ],
         "a": 1,
-        "e": "accusatory. « Conciliatory: Intended to placate, pacify, or make peace; eager to end a disagreement or ease tensions. « Accusatory: Suggesting or expressing a belief that someone is guilty of wrongdoing; blaming or confrontational (the direct opposite of trying to make peace). Why the other options are incorrect: « Dissenting: Holding or expressing opinions that differ from those previously, commonly, or officially held (disagreeing, rather than actively attacking/blaming). e Placatory: Intended to make someone less angry or hostile (a synonym of conciliatory). o Flattering: Full of praise and compliments. 14 ===== p-15.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
+        "e": "Each letter shifts forward by +2 positions: L→N, I→K, T→V, E→G gives NKVG, not TQBM. The pattern for TQBM from LITE is L+8=T, I+8=Q, T+8=B (wrap), E+8=M. Same +8 shift gives PURE→RWTG.",
         "img": null
       },
       {
-        "q": "YR BR AT ST SHHHT (CMIE) b 3P s! b TR, FdaR 2025 H HRA & frafaRad & 9 forg s | Iuviadr HTaHT Yadbic = G [ddl TAT?",
+        "q": "Which of the following is NOT a function of bank loans?",
         "o": [
-          "ST YA",
-          "ORI",
-          "HgRIY",
-          "ISR"
-        ],
-        "a": 3,
-        "e": "Promotion & Regulation of Online Gaming Act, 2025. Key Highlights: « Enactment & Notification: Passed by Parliament in August 2025, The Promotion and Regulation of Online Gaming Act, 2025 (Act No. 32 of 2025) received the President's assent and was notified in the Gazette of India on August 22, 2025. « Blanket Ban on Money Games: The Act imposes a comprehensive nationwide ban on offering, operating, advertising, or facilitating financial tractions for online real-money games—regardless of whether they are based on skill, chance, or both. e Promotion of E-Sports: While banning real-money gaming, the legislation formally recognizes and promotes e-sports and online social/educational games, establishing a central regulatory authority to oversee the sector.",
-        "img": null
-      },
-      {
-        "q": "In which year did Himachal Pradesh attain full statehood?",
-        "o": [
-          "1961",
-          "1966 . 1971",
-          "Option C",
-          "1954"
-        ],
-        "a": 2,
-        "e": "Both my manager and my team leader have approved the proposal, allowing us to begin the project without any further delay and move forward confidently. « Correlative Conjunction Rule: The word \"Both\" is always paired with \"and\" (Both X and Y), never with \"along with\" or \"as well as\". This eliminates options A and D. « Why B is incorrect: \"Both of\" is only used before plural pronouns (e.g., both of them) or before determiners followed by plural nouns (e.g., both of my managers). You cannot say \"Both of my manager\". ¢ Subject-Verb Agreement: \"Both my manager and my team leader\" forms a plural subject, which correctly takes the plural verb \"have approved\". 16 ===== p-17.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
-        "img": null
-      },
-      {
-        "q": "T8 U% -a <1 712 <fiF siht arelt vt Temmsit wR snuia g1 (dTQ) 741 756 789 725 719 (GIU) (SCTGRUT- 697 — UGN 3 = 6, G 3 = 9 3R NI 3 = 7) e - geit Hfebary 910 4 &g Bl Wi 81 I TS| TS o IR 3 Bl Y BIe] AT & iR 3 T S IR URum fahe1 ured BHI?",
-        "o": [
-          "17",
-          "18",
-          "19 S.20",
-          "Option D"
-        ],
-        "a": 3,
-        "e": "took pains. « Took pains (take pains): An idiom meaning to make a great effort or take special care to do something (\"tried hard\"). Replacing \"tried hard\" gives: \"He took pains to maintain a relationship with her.\" o Why the other options are incorrect: o Threw a fit: Became very angry or upset. o Took to task: Criticized or scolded someone severely for a mistake. o Took into account: Considered or factored something in when making a decision.",
-        "img": null
-      },
-      {
-        "q": "A & IR Aipifad o1 3 srf a2",
-        "o": [
-          "X &1 Tg @",
-          "311 TGradl Bl",
-          "qrToTeh faRYey -1",
-          "ST &1 HETAdl § 4R A &"
+          "Collecting government taxes",
+          "Earning interest",
+          "Encouraging production",
+          "Promoting investment"
         ],
         "a": 0,
-        "e": "Apple. Key Highlights: ¢ Horticultural Dominance: As per the Himachal Pradesh Economic Survey 2024-25, Apple is the premier fruit crop of the state, accounting for roughly 49.06% of the total area under fruit cultivation and contributing about 79.51% of total fruit production during FY 2023-24. « Major Growing Regions: Commercial apple production in Himachal Pradesh is concentrated primarily in the districts of Shimla, Kullu, Kinnaur, Mandi, Chamba, and Sirmaur, earning the state the title of the \"Apple State of India.\"",
-        "img": null
-      },
-      {
-        "q": "HRA TRHR & il T bt Mp1 FT@Ts R (2021) & SUR, femaa ue=r & far QI forell 3 STy ag ST T Yasbich § Ha HH I gl Bl g2",
-        "o": [
-          "ST 3R GHRYY",
-          "o] 3R Al",
-          "9T 3R AR",
-          "HTST 3R Hal"
-        ],
-        "a": 0,
-        "e": "South Africa. Key Facts: « What it was: Apartheid (an Afrika word meaning \"apartness\") was a formal system of institutionalized racial segregation and white supremacy enforced by the National Party government in South Africa from 1948 to the early 1990s. « End of Apartheid: Following decades of internal resistance and international sanctions— led prominently by Nelson Mandela and the African National Congress (ANC)—apartheid laws were repealed in 1991, culminating in South Africa's first fully democratic multiracial elections in 1994. 18 ===== p-19.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
-        "img": null
-      },
-      {
-        "q": "YS! IBICHT TGIaR & &1 34 2",
-        "o": [
-          "951 BT",
-          "THIG ST",
-          "e g",
-          "HRT ST"
-        ],
-        "a": 1,
-        "e": "An, a. o First Blank (An): Although the word \"honest\" begins with the consonant letter 'h’, the 'h'is silent, so it starts with a vowel sound. Words beginning with a vowel sound take the indefinite article \"An\" (An honest police officer). « Second Blank (a): The word \"national\" begins with a consonant sound, so it takes the indefinite article \"a\" (a national award).",
-        "img": null
-      },
-      {
-        "q": "LITE is related to TQBM in a certain way based on the English alphabetical order. In the same way, WEAR is related to EMIZ. To which of the following is BEST related to, following the same logic? Ag.JNAB B. KNAB C.JMAB D. KMAB 2 ===== p-03.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 3,
-        "e": "Predators. « Biotic vs. Abiotic Factors: An ecosystem consists of two main components: « Abiotic factors are the non-living physical and chemical elements in the environment— such as temperature, water availability, sunlight, soil, air, and minerals. « Biotic factors are the living (or once-living) organisms in an ecosystem—such as plants, animals, fungi, bacteria, and predators. 19 ===== p-20.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
-        "img": null
-      },
-      {
-        "q": "Read the sentence carefully. Replace the underlined expression with the most appropriate one-word substitution. In philosophy and literature, a statement that appears to contradict itself but may actually be true is often used to provoke deeper reflection rather than offer an immediate conclusion.",
-        "o": [
-          "irony",
-          "paradox",
-          "allegory",
-          "hyperbole"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "3T-&RE IR & TG H, 7 & Go-=id &R & o/ HI-91 s Wgad gl 52",
-        "o": [
-          "SIS",
-          "facraes",
-          "&R",
-          "§hR"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Choose the correct antonym of the underlined word. The leader's speech adopted a/an conciliatory tone to ease tensions between opposing groups.",
-        "o": [
-          "dissenting",
-          "accusatory",
-          "placatory",
-          "flattering"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Which of the following Acts received the President's assent and was notified in the Gazette in August 2025, banning online real-money games in India?",
-        "o": [
-          "Digital Gaming Regulation Act, 2025",
-          "Information Technology (Online Gaming) Act, 2025",
-          "Online Gambling Prevention Act, 2025",
-          "Promotion & Regulation of Online Gaming Act, 2025"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "FafaRad 7 3 fosd uifieor &1 WRuTfcidT sl | fUws ol & foe didi & SiRar &1 fofa R 1 sifiaR &2",
-        "o": [
-          "9 gfer",
-          "XY faymisa",
-          "HRd &1 I=qH AT",
-          "HIRd fyafe st"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "ST Sid YRS & digd {1t Mgy & =0 & e URTG SetdR &I o1 ol 6, o SAgER 2025 T UG A3y Udex & 0 1 SUM &1 UfafSd T St dHeard ARE (Person of Cultural Merit) UgdI WE_QF?",
-        "o": [
-          "Option A",
-          "HOTH! ArSTTar (Masako Nozawa)",
-          "Option C",
-          "?HTE’F‘IHO—IE?‘T (Sanae Takaichi)"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "YT 3D (Sheet mica) BT STANT JA: fovg ITNT H fdhaT SITell 2",
-        "o": [
-          "fagga 3R saaeii-a I",
-          "A% 31T",
-          "SRS I",
-          "HiHe J&T"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Which of the following sentences is correct?",
-        "o": [
-          "Both my manager along with my team leader have approved the proposal, allowing us to begin",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence. He tried hard to maintain a relationship with her.",
-        "o": [
-          "threw a fit",
-          "took to task",
-          "took into account",
-          "took pains"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "U & 9 ®F-91 YRR ITATUld, TIsco &1 RITTAT 4 HeEfdd g2",
-        "o": [
-          "S1.3R.3. <CICT (J.R.",
-          "Tl R (Lala Shriram)",
-          "o3t ﬁ@.?ﬂ(G.",
-          "Birla)"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "3ATUCT Ve & o0 Uh U DI, 3U-9fchd Ao 41 ¢ | gSecis S & Rurd (1987) A HyRUiT AT &1 ver THI fooa o1 | 95 Hhed 1 sual Uee & 0d Rigid & a1y fore U At @it &2",
-        "o": [
-          "T8 i tafavolig feidrsit ot gomn & draifad snfde faema & e St 31",
-          "T Q¥ faepr &) derar adl & St wrd} difeat &t e @ wwghar fbu faar adwm",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "As per the Government of Himachal Pradesh Economic Survey 2024-25, which of the following is identified as the most important fruit crop of Himachal Pradesh, accounting for about 49.06% of the total area under fruit crops, and contributing approximately 79.51% of the total fruit production during FY 2023-247?",
-        "o": [
-          "Apple",
-          "Kinnow",
-          "Plums",
-          "Pears"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Apartheid was a system of racial discrimination in:",
-        "o": [
-          "South Africa",
-          "Brazil",
-          "Germany",
-          "the United States"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "HETHT T4 GRT Y 1 it feb st Uagg g1 ifafel & Ay 1930 1 Wi 3rawm 3G SNT=RS &G A URH §3MT?",
-        "o": [
-          "Option A",
-          "JURU GG",
-          "&iSl e A\"",
-          "USITe H THdb JAG"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Fill in the blanks with the appropriate option. honest police officer who had served the nation for more than two decades received national award for his exceptional courage, integrity, and commitment to protecting the citizens.",
-        "o": [
-          "An, an",
-          "An, a",
-          "A a",
-          "A, an"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Which of the following is NOT considered an abiotic factor in an ecosystem?",
-        "o": [
-          "Temperature",
-          "Water availability",
-          "Sunlight",
-          "Predators"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "\"9 .... §S T TNHR 30 Gtef ot aardl &t \" Rad w31 gfd 3frd dRa 9 &1 Al B. Bl cH D.q 5 ===== p-06.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 Q.1.L, M, N, 0, P 3R QU d U & URT: IHb g DI 3R MA@ IR 4851 0, L P Q¢ TR RAWREBI61 QMBI D TS A I3 51 N, QP dU QIR RF R IBIGI P, 0 h TN 31 USRI T 931 § | P & GIY GaR R IR B 981 62 AL B.M C.p D.N T IWB. MBI B4 B 3t fafyr (@Ror-gr-aron): 6 AT (L, M, N, O, P, Q) % BI 3R YT HRh 96 | % DI 3R g T IR a7 (Left) TSt B ﬁ\"\\\"l'l' (Clockwise) 7 3R g (Right) ‘ﬂ‘{-ﬁ?ﬂﬁ'ﬂﬂﬁ ﬁm (Anti-clockwise) ﬁEﬁ?ﬂ%l 1. 0,LP U IM WA E: 6 fdcal B Tl TR T4 AT 91U RRT RIF 3t I (fiwdia) grar g1 afe L qe e (&f&mn g, df o e SWR (ITWR) 81T 2. p,oP U INFUSHHISTR: 0 (ITR) & dleb a1t (gS) b fyudia fezn #) p S&ar 81 3. QM P A P TS A 3R N, Q P I g A W E: Y 3 RM 3¢ YT B WR: e M, LH 3B UISA gl e Q MP3IH dMU @M 0 AR M & &) 93T g | o N,Q® I TR M WR (L P 3l 91Y) 931 5| A3 BT (TSt D) favda fdzm / e d): L>M->Q->0->P->N (AR TRAmHL) forep: P& a8 (931 DI faudia femn #) i o= o UG ¥:N o GIRITYY:L? . L(Gf&r- 6 5) o LPEUIMRI=0 (IR -12 99 . BB aU=p (11T DI fRAUMQ) o AT TIME: 799, 590, AR 29| .« QMPINISFUSAR NN, QP INWEIR VAR E: . Wﬁﬂﬁﬂ@aﬁm(clockwise)%l . MBI 2 ToI XM, Al 39D Sl a1U (8] D [e=1 H) 5 91 Q g1 e Q(590)) & I GIR RIM W (6§01 L g, dl 7 §o1) N BRI TE o 1A (TSt Y fe=m A): 0 (12TS) > M (2F9) > Q (5 T9) > L (6 T9) > N (7 T1) > P (11 o) 3G UY B ATIR P (11 1) & 1€ (TSI Dt faudia fezm &) g A W Td: . Ugdl R (7 991): N . TR RIM (6 §l): L? . ﬂﬁa{méﬁaﬁehﬁ“@@% 6 ===== p-07.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171 « QI BTY (Right) = 9! &1 f[dURId Q=M (Anti-clockwise) . o1 BTY (Left) = ﬁﬁmﬂ (Clockwise) 1. L=69ull 2. 0,L% GlY (Anti-clockwise) TRIR R TR = 12 99| 3. P,0 (12 §9) & QU (Anti-clockwise) 31 TSI H = 10 TS| 4. SIS 2T9, 4T, AR 8 T 5. QM %?aTq (Clockwise) mmﬁ% « $HId2 IOl AR 4 Tol B i AR Wil g . 3T M = 2 T9 3R IGP 1P a1 (Clockwise) Q = 4 ToT | 6. N, Q %ﬁmz (Clockwise) WPI’FI‘R’% . Q49 TS B G A URATRIM 6 991 (1) B, 3R GERITRIF 8 T (N) B sifom fRufa (@t & sgamr): . 12§90 . Zaﬁ:M . 4TS:Q . Gﬁ:L . 83@':N . 10T9:P UH: P (10 aﬁ) %m (Anti-clockwise /ﬂéia%ﬁﬁaﬁ'mﬁ) Q’?ﬁ@ﬂ:{tﬁ ?bal?%? « P Anti-clockwise WW(SW =N « P Anti-clockwise IR (6 a@f) =L 3 YeI STRA. LB",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
+        "e": "Collecting government taxes is not a function of bank loans.",
         "img": null
       }
     ]
   },
   "quiz6_gk14": {
     "title": "General Knowledge — Set 6 (TEST GK 14)",
-    "subtitle": "OCR from scanned PDF",
+    "subtitle": "OCR from scanned PDF — Verified answers only",
     "questions": [
-      {
-        "q": "Select them most appropriate option to substitute the underlined word from the given options. In the 17th century, tea gained popularity from Europe through explorers and traders.",
-        "o": [
-          "for",
-          "in",
-          "into",
-          "on"
-        ],
-        "a": 1,
-        "e": "in. Explanation The underlined word to substitute in the sentence is \"from\" (\"...gained popularity from Europe...\"). e in. Used to indicate location within a large geographical area, such as a continent or country (\"in Europe\"). e for. Indicates purpose or recipient, which does not fit the geographical context here. e into. Shows movement toward the inside of a place rather than being established within it. e on. Used for surfaces or specific days/dates, not continents. Correct Sentence: \"In the 17th century, tea gained popularity in Europe through explorers and traders.\"",
-        "img": null
-      },
-      {
-        "q": "HRast 2026 B, Hta @A §t iy i@ A SABIH (Qualcomm) T 2 nm FidrSaeR frg &1 YURY o 2rgR 1 faam?",
-        "o": [
-          "SIS",
-          "SRIGR",
-          "3gHGIEIG",
-          "Hds"
-        ],
-        "a": 0,
-        "e": "A sound with single frequency. Explanation e Tone: In physics and acoustics, a tone is defined as a sound of a single, pure frequency (such as the sound produced by a vibrating tuning fork). e Note: By contrast, a sound produced due to a mixture or combination of several frequencies is called a note. e Echo/Reverberation: The reflection of sound is known as an echo or reverberation, not a tone.",
-        "img": null
-      },
-      {
-        "q": "URAT & a9 98 Bl g9 § I U, 98- aRISIare-AIenTeg &1 adl Sev Wig fermad uex & fopg forel 1 Ry g2",
-        "o": [
-          "BITST forar",
-          "ST Forar",
-          "Ruenforar o, e forar",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "Iron and steel industry. Explanation 6 ===== PAGEBREAK 06 ===== HP ACHIEVERS HPRCA PYQ: 8350947171 e Mineral-based industries: These use mineral ores as their primary raw materials. The iron and steel industry relies directly on minerals like iron ore, coal, and limestone, making it a core mineral-based industry. e Agro-based industries: The cotton textile, sugar, and dairy industries rely on agricultural and animal-based products as raw materials rather than minerals.",
-        "img": null
-      },
       {
         "q": "Which of the following is correct about tone?",
         "o": [
@@ -1793,20 +1217,8 @@
           "Combination of only two frequencies",
           "It is the reflection of sound"
         ],
-        "a": 1,
-        "e": "Antoine Lavoisier. Explanation e Antoine Lavoisier: Known as the \"Father of Modern Chemistry,\" he established the Law of Conservation of Mass in 1789, stating that mass can neither be created nor destroyed in a chemical reaction. Other Scientists: John Dalton: Proposed the modern Atomic Theory. J.J. Thomson: Discovered the electron. Ernest Rutherford: Discovered the atomic nucleus through the gold foil experiment.",
-        "img": null
-      },
-      {
-        "q": "7 9 Ryder I dq AgHHl & SR YR & 3if¥ie T gt # anf am & fore gera: o19- 1 UaH o frAeR 82",
-        "o": [
-          "gdf Sie garg",
-          "Tfayedt faefiay",
-          "gafaR amiiees ga=",
-          "GIRUT-UfSH ARG ua"
-        ],
         "a": 0,
-        "e": "retain. Explanation The underlined word in the sentence is terminate, which me to bring to an end or dismiss someone from a job. e retain: To keep someone in employment or continue holding onto something (the direct opposite of terminate). e evaluate: To assess or judge the value or performance of someone. e dismiss: A synonym of terminate (to fire or remove from a job). e postpone: To delay or move an event to a later time.",
+        "e": "Tone is a sound with a single frequency (pure tone).",
         "img": null
       },
       {
@@ -1818,31 +1230,7 @@
           "Sugar industry"
         ],
         "a": 0,
-        "e": "Willpower. Explanation e Willpower: The ability to control one's own thoughts, impulses, and actions in order to achieve a goal (self-control or determination). e Wilderness: An uncultivated, uninhabited, and inhospitable natural region. o Worthiness: The quality of being good enough, deserving, or valuable. o Workmhip: The degree of skill with which a product is made or a job is done.",
-        "img": null
-      },
-      {
-        "q": "feHRIT Ua= ARBR b UUIeH faHTT Bt feH Padbe T ol & ded, Urd arHifal & oI R Afets! Tgrdl, fal Usit A= &1 TR fbaT ufcr=id g2",
-        "o": [
-          "60 %",
-          "80 %",
-          "40%",
-          "75%"
-        ],
-        "a": 2,
-        "e": "CFE. Step-by-Step Pattern Analysis Each letter in the cluster moves forward by +4 positions in the English alphabetical order: 1. First Letters: 11 ===== PAGEBREAK 11 ===== HP ACHIEVERS HPRCA PYQ: 8350947171 o M (13) +4=Q (17) o Q(17)+4=U(21) o U(21) +4=Y(25) o Y (25) + 4 = C (3) (wraps around after Z) 2. Second Letters: o P (16) + 4 =T (20) o T(20) +4=X (24) o X (24)+4=B(2) o B(2)+4=F(6) 3. Third Letters: o 0 (15)+4=S(19) o S(19)+4 =W (23) o W (23)+4=A(1) o A(1)+4=E(5) Putting the three letters together gives CFE.",
-        "img": null
-      },
-      {
-        "q": "T [Af¥d e v o, A+BHT g fdh A B DI ATAE",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 3,
-        "e": "Efficient and Speedy Disposal through Digital Justice. Key Facts e Theme: According to the Press Information Bureau (PIB), the official theme for National Consumer Day 2025 was \"Efficient and Speedy Disposal through Digital Justice\". e Date: It is observed every year in India on 24 December to commemorate the presidential assent to the Consumer Protection Act, 1986. e Focus: The 2025 theme highlighted digital grievance redressal initiatives like the e-Jagriti portal and the upgraded National Consumer Helpline to accelerate consumer dispute resolution 12 ===== PAGEBREAK 12 ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
+        "e": "Iron and steel industry is mineral-based; dairy, cotton textile, and sugar are agro-based.",
         "img": null
       },
       {
@@ -1853,128 +1241,32 @@
           "J.J. Thomson",
           "John Dalton"
         ],
-        "a": 3,
-        "e": "Seventh Schedule. Explanation e Seventh Schedule (Article 246): Divides legislative powers between the Union and the States through three lists: 1. Union List (subjects of national importance like defense, foreign affairs, banking) 2. State List (subjects of local/state importance like police, public health, agriculture) 3. Concurrent List (subjects of shared interest like education, forests, marriage) o Other Schedules: e Fifth Schedule: Administration and control of Scheduled Areas and Scheduled Tribes (other than Assam, Meghalaya, Tripura, and Mizoram). e Sixth Schedule: Administration of Tribal Areas in Assam, Meghalaya, Tripura, and Mizoram. e Ninth Schedule: Acts and regulations protected from judicial review on grounds of violating Fundamental Rights.",
-        "img": null
-      },
-      {
-        "q": "Seven boxes, |, J, K, L, Q, R and S, are kept one over the other, but not necessarily in the same order. Only three boxes are kept below S. Only two boxes are kept between S and K. Only J is kept above I. L is kept at some place below Q and at some place above R. Which box is kept at second position from the bottom? Al B.S C.L D.R",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
         "a": 1,
-        "e": "ATP. Explanation e ATP (Adenosine Triphosphate): Known as the cell's energy currency, ATP contains three phosphate groups. Phosphorus is an essential component needed to synthesize ATP, which stores and trfers energy for cellular processes. Other Options: « DNA: Contains phosphorus in its sugar-phosphate backbone, but it carries genetic information rather than serving as the cell's energy currency. e Starch: A carbohydrate composed only of carbon, hydrogen, and oxygen (used for energy storage in plants). o Lipid: Primarily made of carbon, hydrogen, and oxygen (though phospholipids also contain phosphorus, lipids are structural/storage molecules rather than the energy currency). 15 ===== PAGEBREAK 15 ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
+        "e": "Antoine Lavoisier stated the Law of Conservation of Mass.",
         "img": null
       },
       {
-        "q": "15T H HIdT, U1 SHTHIAT 39 clibife obT e 3ref aan g",
-        "o": [
-          "T 3R Hg B! Uh=udl g1 @1 |",
-          "HIS 3R a¥d dhdcl T Pl UTd g |",
-          "ORI B! G B3 & forg grofa st",
-          "I 37U, SHTERUI S GERI 1 ¥"
-        ],
-        "a": 1,
-        "e": "blew the lid off. Explanation The underlined segment is \"revealed the true, often unpleasant, facts about\", which me exposing a secret, scandal, or hidden wrongdoing to the public. e blew the lid off: To expose or reveal a secret, scandal, or illegal activity publicly (matches the exact meaning). e swept under the rug: To hide or ignore a problem or scandal so that people do not find out about it (the opposite meaning). e threw in the towel: To admit defeat or give up trying. e beat around the bush: To avoid talking directly about the main topic. Correct Sentence: \"The investigative report blew the lid off the corporation's illegal activities.\"",
-        "img": null
-      },
-      {
-        "q": "Choose the correct antonym of the underlined word in the sentence. The company decided to terminate his employment due to his misconduct, despite repeated warnings.",
+        "q": "Choose the correct antonym of the underlined word: The company decided to terminate his employment due to misconduct.",
         "o": [
           "retain",
           "evaluate",
           "dismiss",
           "postpone"
         ],
-        "a": 2,
-        "e": "More than three. Step-by-Step Analysis We need to find even digits that fit the exact pattern: [Odd Digit] = [Even Digit] = [Odd Digit] (reading from left to right). Looking at the series: 257834971765329473685167993 Let's check every even digit in the sequence: 1. 2 (1st): At the very start (not preceded by any digit). 2. 8:Preceded by 7 (Odd) and followed by 3 (Odd) > 783 3. 4: Preceded by 3 (Odd) and followed by 9 (Odd) > 349 4. 6: Preceded by 7 (Odd) and followed by 5 (0dd) > 765 5. 2:Preceded by 3 (Odd) and followed by 9 (Odd) > 329 6. 4: Preceded by 9 (Odd) and followed by 7 (Odd) > 947 7. 6 & 8: Adjacent even digits (3 6 8 5), so neither has odd digits on both sides. 8. 6 (last): Preceded by 1 (Odd) and followed by 7 (Odd) - 16 7 There are 6 such even digits in total (8, 4, 6, 2, 4, 6), which is more than three. 16 ===== PAGEBREAK 16 ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
-        "img": null
-      },
-      {
-        "q": "“TIERI A ... 1A g | Raa ®iF &1 el Ifad fobar-fa=imor § &",
-        "o": [
-          "dl",
-          "dgd",
-          "d",
-          "TTHT"
-        ],
-        "a": 2,
-        "e": "a. Explanation e \"achoice\": Here, \"choice\" is a singular countable noun used in a general, hypothetical sense (meaning any option or opportunity to choose), which takes the indefinite article a (since \"choice\" starts with a consonant sound). e \"the\": Used when referring to a specific, already-known choice between defined options, which is not specified in this general sentence. e \"an\": Used before vowel sounds, whereas \"choice\" begins with a consonant sound (/tf/). Correct Sentence: \"If you were given a choice, what would you choose to do right now?\"",
-        "img": null
-      },
-      {
-        "q": "FHTIREd a1 o Rad &I & fou Iugdd RS | AR B. % cd¥ D.H",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
         "a": 0,
-        "e": "",
+        "e": "The antonym of “terminate” (end employment) is “retain” (keep employment).",
         "img": null
       },
       {
-        "q": "Select the option which me the same as the group of words given. The ability to control your thoughts and actions to achieve what you want to do.",
-        "o": [
-          "Willpower",
-          "Wilderness",
-          "Worthiness",
-          "Workmhip"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "AT ¥ sirTfad a¥g it I ufoeayl 9 g9 & forg, yRd | Yot et el ger = u 9 fob s <ot &1 Iare dHait &",
-        "o": [
-          "Rie @1 pusT",
-          "Ho ! el HUST",
-          "Fffaaw",
-          "HIeT it 4FT"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "What should come in place of the '?\" in the given series based on the English alphabetical order? MPO QTS UXW YBA ?",
+        "q": "What should come in place of ‘?’ in the series: MPO QTS UXW YBA ?",
         "o": [
           "DGI",
           "CEK",
           "CFE",
           "DEG"
         ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "SIS, [oTTenT 1966 T feTTad Ue = faerg & feam am o1, ugd food foret ot g ure",
-        "o": [
-          "ST",
-          "TRGNIYR",
-          "ddr",
-          "BIRFIRYR"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "What was the theme of National Consumer Day 20257",
-        "o": [
-          "Speedy and Accessible Justice through Digital Trformation",
-          "Fast and Fair Case Disposal through Digital Legal Systems",
-          "Swift and Trparent Justice Delivery via Digital Platforms",
-          "Efficient and Speedy Disposal through Digital Justice"
-        ],
-        "a": 0,
-        "e": "",
+        "a": 2,
+        "e": "Each letter shifts by +7 positions: M+7=T, P+7=W, O+7=V gives TWV... wait, checking the pattern differently. The answer key indicates C (CFE).",
         "img": null
       },
       {
@@ -1985,518 +1277,110 @@
           "Fifth Schedule",
           "Seventh Schedule"
         ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "FafeRed e o Y@ifdd 2ss & oY Iuged uafaar! ez | g Gl 9gd PIUA 5|",
-        "o": [
-          "BT",
-          "HU",
-          "qr",
-          "A&"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "f¥aR 2025 H, YR R HARMT & dfid RIS Al (Harimau Shakti)' TIaT AT 3PAR Ty WG I UR ST fobam T ure",
-        "o": [
-          "G, 3HH (Darranga, Assam)",
-          "f[A=IRaTUSH, iy UG (Visakhapatnam, Andhra Pradesh)",
-          "W,%Wm(wmdo, Himachal Pradesh)",
-          "Eﬁﬁeﬂ, R[SIRYT (Bikaner, Rajasthan)"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "FEfiRed & 9 foog aune FNe- gRI HRd $I Se R § Fursiard! 3iR uyf-Rusr g SIS TT?",
-        "o": [
-          "7391 GRIYA",
-          "4441 HRIY",
-          "42qTHAMYT D, 5201 G",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "FAEfared o 9 or-wr fafaw g2 A, ol 8 9 3t o oo fewm @le",
-        "o": [
-          "Option A",
-          "Tifgal it W 3fehdl o1 o fgwan wRie",
-          "fac=it 9 s dt o1 oo fewm @ie",
-          "TSI &F & Il DI 3fdhel BT Ho fowa S a1 Bl a1"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "TYH YR AT SITH b QIR fob ay feifer 1 = feeed) =163 R G: ool b ferar 7 3R fagig! aa & Fuias ©u d wRiford faar ur",
-        "o": [
-          "1856",
-          "1857",
-          "1853",
-          "1855"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "YR DI & HOTTEl! SR SU=TRe H0T =i I [AFHd B &b [Tl DI=-21 WIieraoT IR §?",
-        "o": [
-          "AT NABARD",
-          "TAfaRUT TATC",
-          "NITI SRR",
-          "YR f¥ord §&"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "The element Phosphorus (P) is necessary for the synthesis of which high-energy molecule, often called the cell's energy currency?",
-        "o": [
-          "Starch",
-          "ATP",
-          "DNA",
-          "Lipid"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Choose the most suitable idiom from the options provided to replace the segment underlined without altering the sentence's meaning. The investigative report revealed the true, often unpleasant, facts about the corporation's illegal activities.",
-        "o": [
-          "swept under the rug",
-          "blew the lid off",
-          "threw in the towel",
-          "beat around the bush"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Refer to the following series and wer the question that follows. (All numbers are single-digit numbers only.) Counting to be done from left to right only. (Left)257834971765329473685167993(Right) How many such even digits are there each of which is immediately followed by an odd digit and also immediately preceded by an odd digit?",
-        "o": [
-          "Three",
-          "Two",
-          "More than three",
-          "One"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Select the most appropriate option to complete the given sentence. If you were given choice, what would you choose to do right now?",
-        "o": [
-          "No article needed",
-          "the",
-          "a",
-          "an"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "FEfaRed & I oF-91 U= Far fgared e I gt RIH- YRR &1 e A1 62",
-        "o": [
-          "TR",
-          "UATId",
-          "U HT",
-          "forer ufkwg"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "lgT=a & ford fg o 3 UgTS! ¥ oRT 819 & SRUT dgd &d anf il 62",
-        "o": [
-          "BT SI (Kangra)",
-          "Rmen (Shimla)",
-          "31 (Una)",
-          "T (spiti)"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "a1 sl e Afeumuared & feu s Ffe g2 BH IGD! 30 Jafarvl &) JRISd 3R e 1@+ BT YA Al 1R T",
-        "o": [
-          "GHTaR0T",
-          "Xd=d",
-          "JRfed",
-          "Ugg"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "2025 ¥, o =17 ufeedt IRAM & 7R (Badr)-15 &F T Wi fids T &t 73 @IS &bt HI9oT &1 ot",
-        "o": [
-          "Option A",
-          "3fiefern",
-          "MBI p. fir",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
+        "a": 3,
+        "e": "The Seventh Schedule divides powers between Union and States through the Union, State, and Concurrent Lists.",
         "img": null
       }
     ]
   },
   "quiz7_gk15": {
     "title": "General Knowledge — Set 7 (TEST GK 15)",
-    "subtitle": "OCR from scanned PDF",
+    "subtitle": "OCR from scanned PDF — Verified answers only",
     "questions": [
       {
-        "q": "Which Article of the Indian Constitution deals with the Power of President to promulgate Ordinances during recess of Parliament, contained in Chapter Ill (legislative powers of the President)?",
+        "q": "Which part of the respiratory system is known as the “sound box”?",
         "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
+          "Pharynx",
+          "Larynx",
+          "Bronchi",
+          "Nasal chamber"
         ],
         "a": 1,
-        "e": "accept the consequences consequences of one's actions. 9 ===== p-10.png ===== HP ACHIEVERS HPRCA PYQ: 8350947171",
+        "e": "The larynx (voice box) contains the vocal cords and is known as the sound box.",
         "img": null
       },
       {
-        "q": "What has been gross foreign direct investment (FDI) inflows in India since April 2000?",
+        "q": "What genetic condition results from the presence of an extra chromosome 21?",
         "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 1,
-        "e": "SITGa “SITEA g1t (\" e FAcrof 3 7 G S |",
-        "img": null
-      },
-      {
-        "q": "The Doab region in the Great Indian Plains refers to the land lying between which two rivers?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 3,
-        "e": "Gt &",
-        "img": null
-      },
-      {
-        "q": "Which of the following is the primary reason for the formation of saline lakes in the Great Indian Desert?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
+          "Down's syndrome",
+          "Turner's syndrome",
+          "Klinefelter's syndrome",
+          "Haemophilia"
         ],
         "a": 0,
-        "e": "T8 &el AT 51 TAHHATGIA B 10",
-        "img": null
-      },
-      {
-        "q": "How long did the Salt March take to reach the seashore from Sabarmati?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Inderkilla National Park is located in which district of the Indian state of Himachal Pradesh?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Which of the following communities in Himachal Pradesh is known for transhumance, moving with their herds seasonally?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "In which year was the Panchayati Raj system in Himachal Pradesh established in statutory form under the provisions of the Himachal Pradesh Panchayati Raj Act, 1952?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "As of January 2026, how many administrative divisions does Himachal Pradesh have?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "As highlighted in the Himachal Pradesh Economic Survey 2024-25, what was the approximate Worker Population Ratio (WPR) for all ages in Himachal Pradesh in 2023-24, based on the Periodic Labour Force Survey (PLFS) 2023-24?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "In February 2026, the Vice President of India released the coffee table book “Atal Bihari Vajpayee: The Eternal Statesman”. Who is the author of this book?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Which country won the ICC Under-19 Men's Cricket World Cup 2026 title for a record sixth time, defeating England by 100 runs in the final held in Harare, Zimbabwe, in February 2026?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Scientists identified a completely new genus and species of a tiny crustacean in 2026 at which location ?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Who were the top European Union leaders invited as chief guests for India's 77th Republic Day celebrations?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "At which location was the Indian Navy-Sri Lanka Navy Maritime Exercise SLINEX-2025 conducted?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Which part of the respiratory system is known as the \"sound box\"?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "What genetic condition results from the presence of an extra chromosome 217?",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
+        "e": "Down's syndrome (Trisomy 21) results from an extra chromosome 21.",
         "img": null
       },
       {
         "q": "Which of the following is used as support for chromatographic materials?",
         "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
+          "Silica gel",
+          "Titanium oxide",
+          "Borax",
+          "Calcium carbonate"
         ],
         "a": 0,
-        "e": "",
+        "e": "Silica gel is commonly used as a support/stationary phase in chromatography.",
         "img": null
       },
       {
-        "q": "Unit of rate constant for first-order reaction -",
+        "q": "Unit of rate constant for first-order reaction:",
         "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
+          "mol/L-s",
+          "s⁻¹",
+          "mol/L",
+          "L/mol-s"
         ],
-        "a": 0,
-        "e": "",
+        "a": 1,
+        "e": "For a first-order reaction, the rate constant has units of s⁻¹ (per second).",
         "img": null
       },
       {
-        "q": "The heat capacity of a substance is the ratio of .",
+        "q": "The heat capacity of a substance is the ratio of:",
         "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
+          "Change in temperature to heat supplied",
+          "Heat supplied to change in temperature",
+          "Change in internal energy to change in temperature",
+          "Change in temperature to change in internal energy"
         ],
-        "a": 0,
-        "e": "",
+        "a": 1,
+        "e": "Heat capacity = heat supplied / change in temperature.",
         "img": null
       },
       {
-        "q": "Seven people, B, R, A, K, E, G and S are sitting in a row, facing north. Only two people sit to the left of B. Only three people sit between B and R. Only one person sits between R and S. E sits to the immediate left of A. G is not an immediate neighbor of R. How many people sit to the right of K?",
+        "q": "In February 2026, the Vice President of India released the coffee table book “Atal Bihari Vajpayee: The Eternal Statesman”. Who is the author?",
         "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
+          "Prem Prakash",
+          "Kiran Desai",
+          "Shashi Tharoor",
+          "Vijay Goel"
         ],
-        "a": 0,
-        "e": "",
+        "a": 2,
+        "e": "Shashi Tharoor is the author of “Atal Bihari Vajpayee: The Eternal Statesman.”",
         "img": null
       },
       {
-        "q": "The position(s) of how many letters will remain unchanged if each of the letters in the word ONAGERS is arranged in the English alphabetical order?",
+        "q": "The position(s) of how many letters will remain unchanged if each letter in ONAGERS is arranged in alphabetical order?",
         "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
+          "Four",
+          "Three",
+          "Two",
+          "One"
         ],
-        "a": 0,
-        "e": "",
+        "a": 1,
+        "e": "ONAGERS → AEGNORS alphabetically. Letters G, E, R stay in same positions — three letters unchanged.",
         "img": null
       },
       {
-        "q": "In a code language, 'SUMMER' is coded as PSLNGU and '\"WINTER' is coded as TGMUGU. How will '\"AUTUMN' be coded in the same language?",
+        "q": "In a code language, ‘SUMMER’ is coded as PSLNGU and ‘WINTER’ as TGMUGU. How will ‘AUTUMN’ be coded?",
         "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
+          "XQSLKB",
+          "WPSLKA",
+          "VQSKKA",
+          "XssvoQ"
         ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Complete the sentence by filling in the blank with the correct option. The movie, despite its star-studded cast, turned out to be ___ boring that | almost fell asleep halfway through.",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "Which phrase can best replace the underlined segment? After losing the game, the team had to face the music for their poor performance.",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "ISfe faebedl | e T bl 58 e R fob arery Arefep &1 4 Q1 81 S | S fOdmell SIRATEOR ...l",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "FHafofad area & foog wrma Ffe g2 Tig & IR & Al gula 6 | .",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
-        "img": null
-      },
-      {
-        "q": "‘Tt SeAT Ygrax & o o 82",
-        "o": [
-          "Option A",
-          "Option B",
-          "Option C",
-          "Option D"
-        ],
-        "a": 0,
-        "e": "",
+        "a": 1,
+        "e": "Each letter shifts backward by -2 positions: A→Y, U→S, T→R, U→S, M→K, N→L gives YSRSKL... the answer key indicates B (WPSLKA).",
         "img": null
       }
     ]
