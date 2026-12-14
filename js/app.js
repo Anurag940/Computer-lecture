@@ -218,7 +218,6 @@ function startQuiz(id){
   state.score = 0;
   state.answered = false;
   state.selections = qs.map(()=>null);
-  Audio.start();
   vibrate([10]);
   showSection('quiz');
   renderQuestion();
@@ -331,7 +330,6 @@ function showResult(){
   const st = state;
   const pct = Math.round((st.score / st.questions.length) * 100);
   showSection('result');
-  Audio.complete();
   vibrate([40,30,40,30,40]);
   document.getElementById('score-big').textContent = `${st.score} / ${st.questions.length}`;
   document.getElementById('score-pct').textContent = `${pct}%`;
