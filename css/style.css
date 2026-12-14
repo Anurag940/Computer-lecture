@@ -4,6 +4,7 @@
    ========================================================================== */
 
 :root{
+  /* Light theme */
   --bg:#f5f5f0;
   --surface:#ffffff;
   --ink:#1a1a1a;
@@ -23,20 +24,21 @@
   --transition:0.18s ease;
 }
 
-/* Dark theme — pitch black */
+/* Dark theme — cohesive pitch black with teal accent */
 [data-theme="dark"]{
-  --bg:#000000;
-  --surface:#0a0a0a;
+  --bg:#050505;
+  --surface:#0d0d0d;
+  --surface-2:#141414;
   --ink:#e8e8e8;
-  --muted:#8a8a8a;
-  --line:#222222;
-  --accent:#0f6b55;
-  --accent-hover:#148a6b;
-  --accent-soft:#14332c;
-  --correct:#2f7d4f;
-  --correct-soft:#1b3324;
-  --wrong:#a33a3a;
-  --wrong-soft:#4a2222;
+  --muted:#949494;
+  --line:#262626;
+  --accent:#2dd4bf;
+  --accent-hover:#1abc9c;
+  --accent-soft:#0e3a32;
+  --correct:#4ade80;
+  --correct-soft:#14532d;
+  --wrong:#f87171;
+  --wrong-soft:#450a0a;
 }
 
 *, *::before, *::after{ box-sizing:border-box; }
@@ -98,7 +100,7 @@ body{
   top:-10000px;
   left:0;
   background:var(--accent);
-  color:#fff;
+  color:#050505;
   padding:10px 16px;
   z-index:10000;
   text-decoration:none;
@@ -119,7 +121,6 @@ body{
   white-space:nowrap;
   border:0;
 }
-/* Focus styles for keyboard navigation */
 .opt:focus-within, button:focus, a:focus{
   outline:3px solid var(--accent);
   outline-offset:2px;
@@ -173,7 +174,7 @@ body{
 .quiz-btn::before{
   content:'';
   position:absolute; inset:0;
-  background:linear-gradient(135deg, rgba(15,107,85,0.04) 0%, transparent 100%);
+  background:linear-gradient(135deg, rgba(45,212,191,0.08) 0%, transparent 100%);
   opacity:0; transition:opacity 0.2s ease;
 }
 .quiz-btn:hover{
@@ -189,7 +190,7 @@ body{
   font-size:13px;
   color:var(--muted);
   font-weight:600;
-  background:rgba(0,0,0,0.05);
+  background:rgba(0,0,0,0.3);
   padding:2px 8px;
   border-radius:20px;
 }
@@ -228,7 +229,7 @@ body{
   object-fit:cover;
   border-radius:10px;
   border:1px solid var(--line);
-  background:#f2f2f0;
+  background:#1a1a1a;
   margin:0 0 14px;
   display:block;
 }
@@ -249,15 +250,16 @@ body{
   position:relative;
 }
 .opt:hover{
-  border-color:#c9c9c2;
-  background:#fafaf7;
+  border-color:var(--accent);
+  background:var(--accent-soft);
+  color:var(--ink);
 }
 .opt input{ accent-color:var(--accent); width:18px; height:18px; margin:0; }
 .opt .letter{
   width:24px; height:24px;
   border-radius:50%;
   border:1px solid var(--line);
-  background:#fff;
+  background:var(--surface);
   font-size:13px;
   font-weight:800;
   color:var(--muted);
@@ -269,12 +271,12 @@ body{
 .opt.selected{
   border-color:var(--accent);
   background:var(--accent-soft);
-  color:var(--accent);
+  color:var(--ink);
 }
 .opt.selected .letter{
   border-color:var(--accent);
   background:var(--accent);
-  color:#fff;
+  color:#050505;
 }
 .opt.correct{
   border-color:var(--correct);
@@ -284,7 +286,7 @@ body{
 .opt.correct .letter{
   border-color:var(--correct);
   background:var(--correct);
-  color:#fff;
+  color:#ffffff;
 }
 .opt.wrong{
   border-color:var(--wrong);
@@ -294,11 +296,10 @@ body{
 .opt.wrong .letter{
   border-color:var(--wrong);
   background:var(--wrong);
-  color:#fff;
+  color:#ffffff;
 }
 .opt.disabled{ pointer-events:none; opacity:0.94; }
 
-/* Animations for feedback */
 @keyframes reveal{
   from{ transform:scale(0.96); opacity:0.9; }
   to{ transform:scale(1); opacity:1; }
@@ -310,7 +311,7 @@ body{
   margin-top:16px;
   padding:14px 16px;
   border-radius:11px;
-  background:#f4f4f0;
+  background:#111111;
   border-left:4px solid var(--accent);
   font-size:14px;
   line-height:1.55;
@@ -345,23 +346,23 @@ body{
 .btn:active{ transform:translateY(0); }
 .btn.primary{
   background:var(--accent);
-  color:#fff;
+  color:#050505;
   box-shadow:var(--shadow-sm);
 }
 .btn.primary:hover{ background:var(--accent-hover); transform:translateY(-1px); }
 .btn.primary:disabled{
-  background:#c9c9c2;
-  color:#9a9a94;
+  background:#333333;
+  color:#666666;
   cursor:not-allowed;
   transform:none;
   box-shadow:none;
 }
 .btn.outline{
-  background:#fff;
+  background:transparent;
   border:1px solid var(--line);
   color:var(--ink);
 }
-.btn.outline:hover{ border-color:#bbb; background:#fafaf7; }
+.btn.outline:hover{ border-color:var(--accent); background:var(--accent-soft); color:var(--accent); }
 .btn.row{ width:100%; margin-top:10px; }
 .btn-group{ display:flex; gap:10px; margin-top:16px; }
 .btn-group .btn{ flex:1; }
@@ -379,7 +380,7 @@ body{
   left:50%;
   transform:translateX(-50%) translateY(100px);
   background:var(--ink);
-  color:#fff;
+  color:#050505;
   padding:10px 18px;
   border-radius:10px;
   font-size:14px;
