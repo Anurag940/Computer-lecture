@@ -58,10 +58,12 @@ const Audio = (function(){
 function applyTheme(){
   if(state.darkMode){
     document.documentElement.setAttribute('data-theme', 'dark');
-    document.getElementById('toggle-theme').textContent = '☀️ Light';
+    const btn = document.getElementById('toggle-theme');
+    if(btn) btn.textContent = '☀️ Light';
   } else {
     document.documentElement.removeAttribute('data-theme');
-    document.getElementById('toggle-theme').textContent = '🌙 Dark';
+    const btn = document.getElementById('toggle-theme');
+    if(btn) btn.textContent = '🌙 Dark';
   }
 }
 function toggleTheme(){
@@ -88,22 +90,38 @@ function vibrate(pattern){
   navigator.vibrate(pattern);
 }
 
-// ---------- Audio toggle from UI ----------
+// ---------- Audio/Sound toggle from UI ----------
 function initAudioControls(){
   const soundBtn = document.getElementById('toggle-sound');
   const vibBtn   = document.getElementById('toggle-vibrate');
   const themeBtn = document.getElementById('toggle-theme');
-  if(!soundBtn || !vibBtn || !themeBtn) return;
-  function update(){
+
+  if(soundBtn){
     soundBtn.textContent = state.soundEnabled ? '🔊 Sound: ON' : '🔇 Sound: OFF';
     soundBtn.className = 'btn outline ' + (state.soundEnabled?'':'off');
+    soundBtn.addEventListener('click',()=>{ state.soundEnabled=!state.soundEnabled; Audio.click(); updateSoundVib(); });
+  }
+  if(vibBtn){
+    vibBtn.textContent   = state.vibrateEnabled ? '📳 Vibrate: ON' : '🔕 Vibrate: OFF';
+    vibBtn.className = 'btn outline ' + (state.vibrateEnabled?'':'off');
+    vibBtn.addEventListener('click',()=>{ state.vibrateEnabled=!state.vibrateEnabled; Audio.click(); updateSoundVib(); });
+  }
+  if(themeBtn){
+    themeBtn.addEventListener('click', toggleTheme);
+  }
+  applyTheme();
+}
+function updateSoundVib(){
+  const soundBtn = document.getElementById('toggle-sound');
+  const vibBtn   = document.getElementById('toggle-vibrate');
+  if(soundBtn){
+    soundBtn.textContent = state.soundEnabled ? '🔊 Sound: ON' : '🔇 Sound: OFF';
+    soundBtn.className = 'btn outline ' + (state.soundEnabled?'':'off');
+  }
+  if(vibBtn){
     vibBtn.textContent   = state.vibrateEnabled ? '📳 Vibrate: ON' : '🔕 Vibrate: OFF';
     vibBtn.className = 'btn outline ' + (state.vibrateEnabled?'':'off');
   }
-  soundBtn.addEventListener('click',()=>{ state.soundEnabled=!state.soundEnabled; Audio.click(); update(); });
-  vibBtn.addEventListener('click',()=>{ state.vibrateEnabled=!state.vibrateEnabled; Audio.click(); update(); });
-  themeBtn.addEventListener('click', toggleTheme);
-  update();
 }
 
 // ---------- Render home ----------
@@ -299,7 +317,6 @@ window.addEventListener('DOMContentLoaded', ()=>{
   if(saved !== null){
     state.darkMode = saved === 'true';
   }
-  applyTheme();
 
   // Load quizzes.json
   fetch('quizzes.json')
