@@ -1,201 +1,341 @@
 {
   "title": "General Knowledge — Set 7 (TEST GK 15)",
-  "subtitle": "35 Verified Questions from TEST GK 15.pdf",
+  "subtitle": "28 Supplied Questions from TEST GK 15.pdf",
   "questions": [
     {
-      "q": "Which Article of the Indian Constitution deals with the Power of President to promulgate Ordinances during recess of Parliament?",
-      "o": ["Article 52", "Article 54", "Article 60", "Article 123"],
+      "q": "Which Article of the Indian Constitution deals with the Power of President to promulgate Ordinances during recess of Parliament, contained in Chapter III (legislative powers of the President)?",
+      "o": [
+        "Article 52",
+        "Article 54",
+        "Article 60",
+        "Article 123"
+      ],
       "a": 3,
-      "e": "Article 123 deals with President's power to promulgate Ordinances.",
+      "e": "Correct answer: D. Article 123",
       "img": null
     },
     {
       "q": "What has been gross foreign direct investment (FDI) inflows in India since April 2000?",
-      "o": ["230 Billion Dollars", "460 Billion Dollars", "880 Billion Dollars", "1 Trillion Dollars"],
+      "o": [
+        "230 Billion Dollars",
+        "460 Billion Dollars",
+        "880 Billion Dollars",
+        "1 Trillion Dollars"
+      ],
       "a": 3,
-      "e": "Gross FDI inflows since April 2000 = 1 Trillion Dollars.",
+      "e": "Correct answer: D. 1 Trillion Dollars",
       "img": null
     },
     {
       "q": "The Doab region in the Great Indian Plains refers to the land lying between which two rivers?",
-      "o": ["Area between Ganga and Yamuna rivers", "Area between Mahanadi and Godavari rivers", "Area between Krishna and Penna rivers", "Area between Cauvery and Periyar rivers"],
+      "o": [
+        "Area between Ganga and Yamuna rivers",
+        "Area between Mahanadi and Godavari rivers",
+        "Area between Krishna and Penna rivers",
+        "Area between Cauvery and Periyar rivers"
+      ],
       "a": 0,
-      "e": "Doab = land between Ganga and Yamuna rivers.",
+      "e": "Correct answer: A. Area between Ganga and Yamuna rivers",
       "img": null
     },
     {
       "q": "Which of the following is the primary reason for the formation of saline lakes in the Great Indian Desert?",
-      "o": ["High evaporation rates and low water inflow", "Constant river flooding", "Glacial meltwater accumulation", "Heavy monsoonal rainfall"],
+      "o": [
+        "High evaporation rates and low water inflow",
+        "Constant river flooding",
+        "Glacial meltwater accumulation",
+        "Heavy monsoonal rainfall"
+      ],
       "a": 0,
-      "e": "Saline lakes form due to high evaporation and low water inflow.",
+      "e": "Correct answer: A. High evaporation rates and low water inflow",
       "img": null
     },
     {
       "q": "How long did the Salt March take to reach the seashore from Sabarmati?",
-      "o": ["One week", "Two weeks", "Twenty days", "Twenty-four days"],
+      "o": [
+        "One week",
+        "Two weeks",
+        "Twenty days",
+        "Twenty-four days"
+      ],
       "a": 3,
-      "e": "Salt March took twenty-four days.",
+      "e": "Correct answer: D. Twenty-four days",
       "img": null
     },
     {
-      "q": "Inderkilla National Park is located in which district of Himachal Pradesh?",
-      "o": ["Sirmaur", "Kangra", "Kullu", "Hamirpur"],
+      "q": "Inderkilla National Park is located in which district of the Indian state of Himachal Pradesh?",
+      "o": [
+        "Sirmaur",
+        "Kangra",
+        "Kullu",
+        "Hamirpur"
+      ],
       "a": 2,
-      "e": "Inderkilla National Park is in Kullu district.",
+      "e": "Correct answer: C. Kullu",
       "img": null
     },
     {
-      "q": "Which community in Himachal Pradesh is known for transhumance, moving with their herds seasonally?",
-      "o": ["Gaddis", "Rajputs", "Kinnauris", "Brahmins"],
+      "q": "Which of the following communities in Himachal Pradesh is known for transhumance, moving with their herds seasonally?",
+      "o": [
+        "Gaddis",
+        "Rajputs",
+        "Kinnauris",
+        "Brahmins"
+      ],
       "a": 0,
-      "e": "Gaddis community is known for transhumance.",
+      "e": "Correct answer: A. Gaddis",
       "img": null
     },
     {
-      "q": "In which year was the Panchayati Raj system in Himachal Pradesh established in statutory form?",
-      "o": ["1953", "1954", "1955", "1956"],
+      "q": "In which year was the Panchayati Raj system in Himachal Pradesh established in statutory form under the provisions of the Himachal Pradesh Panchayati Raj Act, 1952?",
+      "o": [
+        "1953",
+        "1954",
+        "1955",
+        "1956"
+      ],
       "a": 1,
-      "e": "Panchayati Raj system established in statutory form in 1954.",
+      "e": "Correct answer: B. 1954",
       "img": null
     },
     {
       "q": "As of January 2026, how many administrative divisions does Himachal Pradesh have?",
-      "o": ["2", "3", "5", "10"],
+      "o": [
+        "2",
+        "3",
+        "5",
+        "10"
+      ],
       "a": 1,
-      "e": "HP has 3 administrative divisions.",
+      "e": "Correct answer: B. 3",
       "img": null
     },
     {
-      "q": "As highlighted in HP Economic Survey 2024-25, what was the approximate Worker Population Ratio (WPR) for all ages in HP in 2023-24?",
-      "o": ["57.20%", "44.20%", "67.20%", "38.20%"],
+      "q": "As highlighted in the Himachal Pradesh Economic Survey 2024-25, what was the approximate Worker Population Ratio (WPR) for all ages in Himachal Pradesh in 2023-24, based on the Periodic Labour Force Survey (PLFS) 2023–24?",
+      "o": [
+        "57.20%",
+        "44.20%",
+        "67.20%",
+        "38.20%"
+      ],
       "a": 0,
-      "e": "WPR was approximately 57.20%.",
+      "e": "Correct answer: A. 57.20%",
       "img": null
     },
     {
-      "q": "In February 2026, the Vice President of India released the coffee table book 'Atal Bihari Vajpayee: The Eternal Statesman'. Who is the author?",
-      "o": ["Prem Prakash", "Kiran Desai", "Shashi Tharoor", "Vijay Goel"],
+      "q": "In February 2026, the Vice President of India released the coffee table book \"Atal Bihari Vajpayee: The Eternal Statesman\". Who is the author of this book?",
+      "o": [
+        "Prem Prakash",
+        "Kiran Desai",
+        "Shashi Tharoor",
+        "Vijay Goel"
+      ],
       "a": 3,
-      "e": "Vijay Goel is the author.",
+      "e": "Correct answer: D. Vijay Goel",
       "img": null
     },
     {
-      "q": "Which country won the ICC Under-19 Men's Cricket World Cup 2026 title for a record sixth time?",
-      "o": ["India", "Pakistan", "Nepal", "Sri Lanka"],
+      "q": "Which country won the ICC Under-19 Men's Cricket World Cup 2026 title for a record sixth time, defeating England by 100 runs in the final held in Harare, Zimbabwe, in February 2026?",
+      "o": [
+        "India",
+        "Pakistan",
+        "Nepal",
+        "Sri Lanka"
+      ],
       "a": 0,
-      "e": "India won the ICC Under-19 Men's Cricket World Cup 2026.",
+      "e": "Correct answer: A. India",
       "img": null
     },
     {
       "q": "Scientists identified a completely new genus and species of a tiny crustacean in 2026 at which location?",
-      "o": ["Chilika Lake", "Gulf of Mannar", "Kavaratti Lagoon", "Sundarbans"],
+      "o": [
+        "Chilika Lake",
+        "Gulf of Mannar",
+        "Kavaratti Lagoon",
+        "Sundarbans"
+      ],
       "a": 2,
-      "e": "New genus and species of crustacean identified at Kavaratti Lagoon.",
+      "e": "Correct answer: C. Kavaratti Lagoon",
       "img": null
     },
     {
       "q": "Who were the top European Union leaders invited as chief guests for India's 77th Republic Day celebrations?",
-      "o": ["Emmanuel Macron and Olaf Scholz", "Ursula von der Leyen and António Costa", "Charles Michel and Roberta Metsola", "Pedro Sánchez and Kaja Kallas"],
+      "o": [
+        "Emmanuel Macron and Olaf Scholz",
+        "Ursula von der Leyen and António Costa",
+        "Charles Michel and Roberta Metsola",
+        "Pedro Sánchez and Kaja Kallas"
+      ],
       "a": 1,
-      "e": "Ursula von der Leyen and António Costa were invited as chief guests.",
+      "e": "Correct answer: B. Ursula von der Leyen and António Costa",
       "img": null
     },
     {
       "q": "At which location was the Indian Navy-Sri Lanka Navy Maritime Exercise SLINEX-2025 conducted?",
-      "o": ["Visakhapatnam, India", "Colombo, Sri Lanka", "Chennai, India", "Trincomalee, Sri Lanka"],
+      "o": [
+        "Visakhapatnam, India",
+        "Colombo, Sri Lanka",
+        "Chennai, India",
+        "Trincomalee, Sri Lanka"
+      ],
       "a": 1,
-      "e": "SLINEX-2025 was conducted at Colombo, Sri Lanka.",
+      "e": "Correct answer: B. Colombo, Sri Lanka",
       "img": null
     },
     {
-      "q": "Which part of the respiratory system is known as the 'sound box'?",
-      "o": ["Pharynx", "Larynx", "Bronchi", "Nasal chamber"],
+      "q": "Which part of the respiratory system is known as the \"sound box\"?",
+      "o": [
+        "Pharynx",
+        "Larynx",
+        "Bronchi",
+        "Nasal chamber"
+      ],
       "a": 1,
-      "e": "Larynx is known as the sound box.",
+      "e": "Correct answer: B. Larynx",
       "img": null
     },
     {
       "q": "What genetic condition results from the presence of an extra chromosome 21?",
-      "o": ["Down's syndrome", "Turner's syndrome", "Klinefelter's syndrome", "Haemophilia"],
+      "o": [
+        "Down's syndrome",
+        "Turner's syndrome",
+        "Klinefelter's syndrome",
+        "Haemophilia"
+      ],
       "a": 0,
-      "e": "Down's syndrome results from extra chromosome 21.",
+      "e": "Correct answer: A. Down's syndrome",
       "img": null
     },
     {
       "q": "Which of the following is used as support for chromatographic materials?",
-      "o": ["Silica gel", "Titanium oxide", "Borax", "Calcium carbonate"],
+      "o": [
+        "Silica gel",
+        "Titanium oxide",
+        "Borax",
+        "Calcium carbonate"
+      ],
       "a": 0,
-      "e": "Silica gel is used as support for chromatographic materials.",
+      "e": "Correct answer: A. Silica gel",
       "img": null
     },
     {
       "q": "Unit of rate constant for first-order reaction ______.",
-      "o": ["mol/L·s", "s⁻¹", "mol/L", "L/mol·s"],
+      "o": [
+        "mol/L·s",
+        "s⁻¹",
+        "mol/L",
+        "L/mol·s"
+      ],
       "a": 1,
-      "e": "Unit of rate constant for first-order reaction is s⁻¹.",
+      "e": "Correct answer: B. s⁻¹",
       "img": null
     },
     {
       "q": "The heat capacity of a substance is the ratio of ______.",
-      "o": ["Change in temperature to heat supplied", "Heat supplied to change in temperature", "Change in internal energy to change in temperature", "Change in temperature to change in internal energy"],
+      "o": [
+        "Change in temperature to heat supplied",
+        "Heat supplied to change in temperature",
+        "Change in internal energy to change in temperature",
+        "Change in temperature to change in internal energy"
+      ],
       "a": 1,
-      "e": "Heat capacity = heat supplied / change in temperature.",
+      "e": "Correct answer: B. Heat supplied to change in temperature",
       "img": null
     },
     {
       "q": "Seven people, B, R, A, K, E, G and S are sitting in a row, facing north. Only two people sit to the left of B. Only three people sit between B and R. Only one person sits between R and S. E sits to the immediate left of A. G is not an immediate neighbor of R. How many people sit to the right of K?",
-      "o": ["One", "Two", "Three", "Four"],
+      "o": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
       "a": 0,
-      "e": "One person sits to the right of K.",
+      "e": "Correct answer: A. One",
       "img": null
     },
     {
       "q": "The position(s) of how many letters will remain unchanged if each of the letters in the word ONAGERS is arranged in the English alphabetical order?",
-      "o": ["Four", "Three", "Two", "One"],
+      "o": [
+        "Four",
+        "Three",
+        "Two",
+        "One"
+      ],
       "a": 2,
-      "e": "ONAGERS → AEGNORS. Letters G, N remain unchanged = 2 letters.",
+      "e": "Correct answer: C. Two",
       "img": null
     },
     {
-      "q": "In a code language, 'SUMMER' is coded as PSLNGU and 'WINTER' is coded as TGMUGU. How will 'AUTUMN' be coded?",
-      "o": ["XQSLKB", "WPSLKA", "VQSKKA", "XSSVOQ"],
+      "q": "In a code language, 'SUMMER' is coded as PSLNGU and 'WINTER' is coded as TGMUGU. How will 'AUTUMN' be coded in the same language?",
+      "o": [
+        "XQSLKB",
+        "WPSLKA",
+        "VQSKKA",
+        "XSSVOQ"
+      ],
       "a": 3,
-      "e": "Following the pattern, AUTUMN → XSSVOQ.",
+      "e": "Correct answer: D. XSSVOQ",
       "img": null
     },
     {
-      "q": "Complete the sentence: The movie, despite its star-studded cast, turned out to be ___ boring that I almost fell asleep halfway through.",
-      "o": ["that", "so", "very", "too"],
+      "q": "Complete the sentence by filling in the blank with the correct option. The movie, despite its star-studded cast, turned out to be ___ boring that I almost fell asleep halfway through.",
+      "o": [
+        "that",
+        "so",
+        "very",
+        "too"
+      ],
       "a": 1,
-      "e": "Correct word is 'so'.",
+      "e": "Correct answer: B. so",
       "img": null
     },
     {
       "q": "Which phrase can best replace the underlined segment? After losing the game, the team had to face the music for their poor performance.",
-      "o": ["make excuses", "accept the consequences", "celebrate the outcome", "ignore the result"],
+      "o": [
+        "make excuses",
+        "accept the consequences",
+        "celebrate the outcome",
+        "ignore the result"
+      ],
       "a": 1,
-      "e": "“Face the music” = accept the consequences.",
+      "e": "Correct answer: B. accept the consequences",
       "img": null
     },
     {
-      "q": "कल पिताजी और माँ बाजार ....।",
-      "o": ["जाऊंगा", "जाएँगे", "जायेगा", "जायेगी"],
+      "q": "मौजूद विकल्पों से रिक्त स्थान को इस तरह भरें कि वाक्य सार्थक ढंग से पूरा हो जाये। कल पिताजी और माँ बाजार ....।",
+      "o": [
+        "जाऊंगा",
+        "जाएँगे",
+        "जायेगा",
+        "जायेगी"
+      ],
       "a": 1,
-      "e": "सही उत्तर है 'जाएँगे'।",
+      "e": "Correct answer: B. जाएँगे",
       "img": null
     },
     {
       "q": "निम्नलिखित वाक्य के किस भाग में त्रुटि है? मोहन के घर की लड़कियाँ सुसील हैं।",
-      "o": ["मोहन के", "घर की", "लड़कियाँ", "सुसील हैं"],
+      "o": [
+        "मोहन के",
+        "घर की",
+        "लड़कियाँ",
+        "सुसील हैं"
+      ],
       "a": 3,
-      "e": "शब्द 'सुसील' गलत है, सही है 'सुशील'।",
+      "e": "Correct answer: D. सुसील हैं — शुद्ध शब्द: सुशील",
       "img": null
     },
     {
       "q": "'घिग्घी बँधना' मुहावरे का अर्थ क्या है?",
-      "o": ["स्पष्ट बोल ना सकना", "बहुत शोभा होना", "खूब मरम्मत करना", "निश्चित हो जाना"],
+      "o": [
+        "स्पष्ट बोल ना सकना",
+        "बहुत शोभा होना",
+        "खूब मरम्मत करना",
+        "निश्चित हो जाना"
+      ],
       "a": 0,
-      "e": "‘घिग्घी बँधना’ का अर्थ है स्पष्ट बोल ना सकना।",
+      "e": "Correct answer: A. स्पष्ट बोल ना सकना",
       "img": null
     }
   ]

@@ -4,247 +4,422 @@
   "questions": [
     {
       "q": "L, M, N, O, P और Q एक गोल मेज के परितः उसके केंद्र की ओर अभिमुख होकर बैठे हैं। O, L के दाएं तीसरे स्थान पर बैठा है। Q, M के बाएं ठीक पड़ोस में बैठा है। N, Q के बाएं दूसरे स्थान पर बैठा है। P, O के दाएं ठीक पड़ोस में बैठा है। P के दाएं दूसरे स्थान पर कौन बैठा है?",
-      "o": ["L", "M", "P", "N"],
+      "o": [
+        "L",
+        "M",
+        "P",
+        "N"
+      ],
       "a": 0,
-      "e": "बैठने की व्यवस्था के अनुसार P के दाएं दूसरे स्थान पर L बैठा है।",
+      "e": "Correct answer: A. L",
       "img": null
     },
     {
       "q": "हिमाचल प्रदेश के दक्षिण में कौन-सा भारतीय राज्य स्थित है?",
-      "o": ["उत्तर प्रदेश", "जम्मू और कश्मीर", "हरियाणा", "पंजाब"],
+      "o": [
+        "उत्तर प्रदेश",
+        "जम्मू और कश्मीर",
+        "हरियाणा",
+        "पंजाब"
+      ],
       "a": 2,
-      "e": "हिमाचल प्रदेश के दक्षिण में हरियाणा स्थित है।",
+      "e": "Correct answer: C. हरियाणा",
       "img": null
     },
     {
-      "q": "Which statement is INCORRECT about MRI?",
-      "o": ["MRI machine generates strong magnetic field aligning hydrogen atoms", "Currents along nerve cells produce magnetic fields", "MRI stands for Magnetic Range Imaging", "Magnetic field inside body forms basis for images"],
+      "q": "Which of the following statements is INCORRECT about MRI?",
+      "o": [
+        "The MRI machine generates a strong magnetic field, aligning hydrogen atoms in the body.",
+        "Currents that travel along the nerve cells in our body produce magnetic fields.",
+        "MRI stands for Magnetic Range Imaging.",
+        "The magnetic field inside the body forms the basis of obtaining the images of different body parts."
+      ],
       "a": 2,
-      "e": "MRI stands for Magnetic Resonance Imaging, not Magnetic Range Imaging.",
+      "e": "Correct answer: C. MRI stands for Magnetic Range Imaging. — Actual full form: Magnetic Resonance Imaging",
       "img": null
     },
     {
-      "q": "अक्षर, संख्या और प्रतीक श्रृंखला: (बाएं) R P 3 V # 2 S J 8 H C W 9 K 6 N & 4 Y F * G D Q (दाएं). सभी संख्याएं हटाने पर दाईं ओर से आठवां?",
-      "o": ["&", "%", "K", "N"],
+      "q": "निम्नलिखित अक्षर, संख्या और प्रतीक श्रृंखला का संदर्भ लीजिए और प्रश्न का उत्तर दीजिए। (बाएं) R P 3 V # 2 S J 8 H C W 9 K 6 N & 4 Y F * G D Q (दाएं) यदि श्रृंखला से सभी संख्याएं हटा दी जाएं, तो निम्नलिखित में से कौन-सा दाईं ओर से आठवां होगा?",
+      "o": [
+        "&",
+        "%",
+        "K",
+        "N"
+      ],
       "a": 3,
-      "e": "संख्याएं हटाने के बाद दाईं ओर से आठवां अक्षर N है।",
+      "e": "Correct answer: D. N",
       "img": null
     },
     {
-      "q": "In 2025 SDG Report, India's rank among 167 countries on SDG Index?",
-      "o": ["90th", "85th", "99th", "102nd"],
+      "q": "In the 2025 edition of the Sustainable Development Report, what rank did India achieve among 167 countries on the SDG Index?",
+      "o": [
+        "90th",
+        "85th",
+        "99th",
+        "102nd"
+      ],
       "a": 2,
-      "e": "India achieved 99th rank.",
+      "e": "Correct answer: C. 99th",
       "img": null
     },
     {
-      "q": "'वे किताब ......' रिक्त स्थान की पूर्ति उचित क्रिया से करें।",
-      "o": ["पढ़ते हैं।", "पढ़ता हूं।", "पढ़ना चाहिए।", "देखता है।"],
+      "q": "\"वे किताब ......\" रिक्त स्थान की पूर्ति उचित क्रिया से करें।",
+      "o": [
+        "पढ़ते हैं।",
+        "पढ़ता हूं।",
+        "पढ़ना चाहिए।",
+        "देखता है।"
+      ],
       "a": 0,
-      "e": "सही उत्तर है 'पढ़ते हैं।'",
+      "e": "Correct answer: A. पढ़ते हैं।",
       "img": null
     },
     {
-      "q": "National Sports Policy (NSP) 2025 replaces which previous policy?",
-      "o": ["National Sports Policy 2015", "National Sports Policy 2001", "National Sports Policy 2010", "National Sports Policy 1995"],
+      "q": "The National Sports Policy (NSP) 2025 replaces which previous sports policy of India?",
+      "o": [
+        "National Sports Policy 2015",
+        "National Sports Policy 2001",
+        "National Sports Policy 2010",
+        "National Sports Policy 1995"
+      ],
       "a": 1,
-      "e": "NSP 2025 replaces NSP 2001.",
+      "e": "Correct answer: B. National Sports Policy 2001",
       "img": null
     },
     {
-      "q": "हिमाचल प्रदेश विधानसभा की अधिकतम सदस्य संख्या?",
-      "o": ["65 सदस्य", "60 सदस्य", "68 सदस्य", "70 सदस्य"],
+      "q": "हिमाचल प्रदेश विधानसभा की अधिकतम सदस्य संख्या कितनी है?",
+      "o": [
+        "65 सदस्य",
+        "60 सदस्य",
+        "68 सदस्य",
+        "70 सदस्य"
+      ],
       "a": 2,
-      "e": "HP विधानसभा की अधिकतम सदस्य संख्या 68 है।",
+      "e": "Correct answer: C. 68 सदस्य",
       "img": null
     },
     {
-      "q": "Which is NOT a function of bank loan?",
-      "o": ["Collecting government taxes", "Earning interest", "Encouraging production", "Promoting investment"],
+      "q": "Which of the following is NOT a function of bank loan?",
+      "o": [
+        "Collecting government taxes",
+        "Earning interest",
+        "Encouraging production",
+        "Promoting investment"
+      ],
       "a": 0,
-      "e": "Collecting government taxes is not a function of bank loans.",
+      "e": "Correct answer: A. Collecting government taxes",
       "img": null
     },
     {
-      "q": "F is mother of E. E is father of D. D is brother of B. B is sister of C. How is F related to B?",
-      "o": ["Mother", "Father's Mother", "Father's Sister", "Sister"],
+      "q": "F is the mother of E. E is the father of D. D is the brother of B. B is the sister of C. How is F related to B?",
+      "o": [
+        "Mother",
+        "Father's Mother",
+        "Father's Sister",
+        "Sister"
+      ],
       "a": 1,
-      "e": "F is E's mother, E is D's father, D is B's brother → F is B's paternal grandmother.",
+      "e": "Correct answer: B. Father's Mother",
       "img": null
     },
     {
       "q": "लोकोक्ति 'कहाँ राजा भोज, कहाँ गंगू तेली' किस भाव को व्यक्त करती है?",
-      "o": ["राजा और प्रजा का संबंध बताना", "राजा और तेली के मध्य समानता बताना", "गरीब और अमीर दोनों में कोई अंतर नहीं होता", "अत्यधिक अंतर होने को प्रदर्शित करना"],
+      "o": [
+        "राजा और प्रजा का संबंध बताना",
+        "राजा और तेली के मध्य समानता बताना",
+        "गरीब और अमीर दोनों में कोई अंतर नहीं होता",
+        "अत्यधिक अंतर होने को प्रदर्शित करना"
+      ],
       "a": 3,
-      "e": "यह लोकोक्ति अत्यधिक अंतर को प्रदर्शित करती है।",
+      "e": "Correct answer: D. अत्यधिक अंतर होने को प्रदर्शित करना",
       "img": null
     },
     {
       "q": "सेंटर फॉर मॉनिटरिंग इंडियन इकोनॉमी (CMIE) के आंकड़ों के अनुसार, नवंबर 2025 में भारत के निम्नलिखित में से किस राज्य में उपभोक्ता भावना सूचकांक उच्चतम दर्ज किया गया?",
-      "o": ["आंध्र प्रदेश", "गुजरात", "महाराष्ट्र", "राजस्थान"],
+      "o": [
+        "आंध्र प्रदेश",
+        "गुजरात",
+        "महाराष्ट्र",
+        "राजस्थान"
+      ],
       "a": 1,
-      "e": "नवंबर 2025 में गुजरात में उपभोक्ता भावना सूचकांक उच्चतम था।",
+      "e": "Correct answer: B. गुजरात",
       "img": null
     },
     {
       "q": "In which year did Himachal Pradesh attain full statehood?",
-      "o": ["1961", "1966", "1971", "1954"],
+      "o": [
+        "1961",
+        "1966",
+        "1971",
+        "1954"
+      ],
       "a": 2,
-      "e": "HP attained full statehood in 1971.",
+      "e": "Correct answer: C. 1971",
       "img": null
     },
     {
-      "q": "तीन अंकों वाली पांच संख्याएं: 741 756 789 725 719. सबसे बड़ी संख्या के दूसरे अंक को सबसे छोटी संख्या के तीसरे अंक में जोड़ने पर परिणाम कितना प्राप्त होगा?",
-      "o": ["17", "18", "19", "20"],
+      "q": "यह प्रश्न नीचे दी गई तीन अंकों वाली पांच संख्याओं पर आधारित है। (बाएं) 741 756 789 725 719 (दाएं) उदाहरण: 697 – पहला अंक = 6, दूसरा अंक = 9 और तीसरा अंक = 7. सबसे बड़ी संख्या के दूसरे अंक को सबसे छोटी संख्या के तीसरे अंक में जोड़ने पर परिणाम कितना प्राप्त होगा?",
+      "o": [
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
       "a": 0,
-      "e": "सबसे बड़ी = 789, दूसरा अंक = 8. सबसे छोटी = 719, तीसरा अंक = 9. 8+9 = 17.",
+      "e": "Correct answer: A. 17",
       "img": null
     },
     {
       "q": "'निर्बल के बलराम' लोकोक्ति का उचित अर्थ क्या है?",
-      "o": ["शौर्य का महत्व", "आर्थिक सहायता करना", "सामाजिक विरोध ताना-बाना", "असहाय की सहायता ईश्वर करते हैं"],
+      "o": [
+        "शौर्य का महत्व",
+        "आर्थिक सहायता करना",
+        "सामाजिक विरोध ताना-बाना",
+        "असहाय की सहायता ईश्वर करते हैं"
+      ],
       "a": 3,
-      "e": "इस लोकोक्ति का अर्थ है असहाय की सहायता ईश्वर करते हैं।",
+      "e": "Correct answer: D. असहाय की सहायता ईश्वर करते हैं",
       "img": null
     },
     {
       "q": "भारत सरकार के नीति आयोग की MPI बेसलाइन रिपोर्ट (2021) के अनुसार, हिमाचल प्रदेश के किन दो जिलों ने राष्ट्रीय बहुआयामी गरीबी सूचकांक में सबसे कम रैंक हासिल की है?",
-      "o": ["ऊना और हमीरपुर", "कुल्लू और सोलन", "चंबा और सिरमौर", "कांगड़ा और मंडी"],
+      "o": [
+        "ऊना और हमीरपुर",
+        "कुल्लू और सोलन",
+        "चंबा और सिरमौर",
+        "कांगड़ा और मंडी"
+      ],
       "a": 2,
-      "e": "चंबा और सिरमौर ने सबसे कम रैंक हासिल की है।",
+      "e": "Correct answer: C. चंबा और सिरमौर",
       "img": null
     },
     {
-      "q": "'पगड़ी उछालना' मुहावरे का क्या अर्थ?",
-      "o": ["बेइज्जत करना", "स्वभाव जानना", "निर्दोष होना", "भाग जाना"],
+      "q": "'पगड़ी उछालना' मुहावरे का क्या अर्थ है?",
+      "o": [
+        "बेइज्जत करना",
+        "स्वभाव जानना",
+        "निर्दोष होना",
+        "भाग जाना"
+      ],
       "a": 0,
-      "e": "“पगड़ी उछालना” का अर्थ है बेइज्जत करना।",
+      "e": "Correct answer: A. बेइज्जत करना",
       "img": null
     },
     {
       "q": "LITE is related to TQBM in a certain way based on the English alphabetical order. In the same way, WEAR is related to EMIZ. To which of the following is BEST related to, following the same logic?",
-      "o": ["JNAB", "KNAB", "JMAB", "KMAB"],
+      "o": [
+        "JNAB",
+        "KNAB",
+        "JMAB",
+        "KMAB"
+      ],
       "a": 2,
-      "e": "Following same logic, BEST → JMAB.",
+      "e": "Correct answer: C. JMAB",
       "img": null
     },
     {
-      "q": "Read the sentence carefully. Replace the underlined expression with the most appropriate one-word substitution.",
-      "o": ["irony", "paradox", "allegory", "hyperbole"],
+      "q": "Read the sentence carefully. Replace the underlined expression with the most appropriate one-word substitution. In philosophy and literature, a statement that appears to contradict itself but may actually be true is often used to provoke deeper reflection rather than an immediate conclusion.",
+      "o": [
+        "irony",
+        "paradox",
+        "allegory",
+        "hyperbole"
+      ],
       "a": 1,
-      "e": "“Paradox” is a statement that appears contradictory but may be true.",
+      "e": "Correct answer: B. paradox",
       "img": null
     },
     {
       "q": "अम्ल-क्षारक रसायन के संदर्भ में, जल में घुलनशील क्षारक के लिए कौन-सा शब्द प्रयुक्त होता है?",
-      "o": ["ऑक्साइड", "विलायक", "क्षार", "बफर"],
+      "o": [
+        "ऑक्साइड",
+        "विलायक",
+        "क्षार",
+        "बफर"
+      ],
       "a": 2,
-      "e": "जल में घुलनशील क्षारक को क्षार कहते हैं।",
+      "e": "Correct answer: C. क्षार",
       "img": null
     },
     {
-      "q": "Choose the correct antonym of the underlined word.",
-      "o": ["dissenting", "accusatory", "placatory", "flattering"],
+      "q": "Choose the correct antonym of the underlined word. The leader's speech adopted a/an conciliatory tone to ease tensions between opposing groups.",
+      "o": [
+        "dissenting",
+        "accusatory",
+        "placatory",
+        "flattering"
+      ],
       "a": 1,
-      "e": "“Accusatory” is the antonym of conciliatory.",
+      "e": "Correct answer: B. accusatory",
       "img": null
     },
     {
-      "q": "Which Act received the President's assent and was notified in the Gazette in August 2025, banning online real-money games in India?",
-      "o": ["Digital Gaming Regulation Act, 2025", "Information Technology (Online Gaming) Act, 2025", "Online Gambling Prevention Act, 2025", "Promotion & Regulation of Online Gaming Act, 2025"],
+      "q": "Which of the following Acts received the President's assent and was notified in the Gazette in August 2025, banning online real-money games in India?",
+      "o": [
+        "Digital Gaming Regulation Act, 2025",
+        "Information Technology (Online Gaming) Act, 2025",
+        "Online Gambling Prevention Act, 2025",
+        "Promotion & Regulation of Online Gaming Act, 2025"
+      ],
       "a": 3,
-      "e": "Promotion & Regulation of Online Gaming Act, 2025.",
+      "e": "Correct answer: D. Promotion & Regulation of Online Gaming Act, 2025",
       "img": null
     },
     {
       "q": "निम्नलिखित में से किस प्राधिकरण को नगरपालिकाओं में पिछड़े वर्ग के लिए सीटों के आरक्षण का निर्णय लेने का अधिकार है?",
-      "o": ["राज्य पुलिस", "राज्य विधानमंडल", "भारत का उच्चतम न्यायालय", "भारत निर्वाचन आयोग"],
+      "o": [
+        "राज्य पुलिस",
+        "राज्य विधानमंडल",
+        "भारत का उच्चतम न्यायालय",
+        "भारत निर्वाचन आयोग"
+      ],
       "a": 1,
-      "e": "राज्य विधानमंडल को यह अधिकार है।",
+      "e": "Correct answer: B. राज्य विधानमंडल",
       "img": null
     },
     {
       "q": "ड्रैगन बॉल सीरीज में 'वॉइस ऑफ गोकू' के रूप में किस प्रसिद्ध कलाकार को जाना जाता है, जिसे अक्टूबर 2025 में पहले वॉइस एक्टर के रूप में जापान की प्रतिष्ठित पर्सन ऑफ कल्चरल मेरिट (Person of Cultural Merit) पहचान प्राप्त हुई?",
-      "o": ["मेरिल स्ट्रीप (Meryl Streep)", "मसाको नोजावा (Masako Nozawa)", "रेसुल पुकुट्टी (Resul Pookutty)", "सनाए ताकाइची (Sanae Takaichi)"],
+      "o": [
+        "मेरिल स्ट्रीप (Meryl Streep)",
+        "मसाको नोजावा (Masako Nozawa)",
+        "रेसुल पुकुट्टी (Resul Pookutty)",
+        "सनाए ताकाइची (Sanae Takaichi)"
+      ],
       "a": 1,
-      "e": "Masako Nozawa is Voice of Goku and received Person of Cultural Merit.",
+      "e": "Correct answer: B. मसाको नोजावा (Masako Nozawa)",
       "img": null
     },
     {
       "q": "शीट अभ्रक (Sheet mica) का उपयोग मुख्यतः किस उद्योग में किया जाता है?",
-      "o": ["विद्युत और इलेक्ट्रॉनिक उद्योग", "वस्त्र उद्योग", "उर्वरक उद्योग", "सीमेंट उद्योग"],
+      "o": [
+        "विद्युत और इलेक्ट्रॉनिक उद्योग",
+        "वस्त्र उद्योग",
+        "उर्वरक उद्योग",
+        "सीमेंट उद्योग"
+      ],
       "a": 0,
-      "e": "Sheet mica mainly used in electrical and electronics industry.",
+      "e": "Correct answer: A. विद्युत और इलेक्ट्रॉनिक उद्योग",
       "img": null
     },
     {
       "q": "Which of the following sentences is correct?",
-      "o": ["Both my manager along with my team leader have approved the proposal, allowing us to begin the project without any further delay and move forward confidently.", "Both of my manager and my team leader have approved the proposal, allowing us to begin the project without any further delay and move forward confidently.", "Both my manager and my team leader have approved the proposal, allowing us to begin the project without any further delay and move forward confidently.", "Both my manager as well as my team leader have approved the proposal, allowing us to begin the project without any further delay and move forward confidently."],
+      "o": [
+        "Both my manager along with my team leader have approved the proposal, allowing us to begin the project without any further delay and move forward confidently.",
+        "Both of my manager and my team leader have approved the proposal, allowing us to begin the project without any further delay and move forward confidently.",
+        "Both my manager and my team leader have approved the proposal, allowing us to begin the project without any further delay and move forward confidently.",
+        "Both my manager as well as my team leader have approved the proposal, allowing us to begin the project without any further delay and move forward confidently."
+      ],
       "a": 2,
-      "e": "“Both my manager and my team leader have approved...” is correct.",
+      "e": "Correct answer: C. Both my manager and my team leader have approved the proposal, allowing us to begin the project without any further delay and move forward confidently.",
       "img": null
     },
     {
-      "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence.",
-      "o": ["threw a fit", "took to task", "took into account", "took pains"],
+      "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence. He tried hard to maintain a relationship with her.",
+      "o": [
+        "threw a fit",
+        "took to task",
+        "took into account",
+        "took pains"
+      ],
       "a": 3,
-      "e": "“Took pains” means tried hard.",
+      "e": "Correct answer: D. took pains",
       "img": null
     },
     {
       "q": "निम्नलिखित में से कौन-सा भारतीय उद्योगपति, TISCO की स्थापना से संबंधित है?",
-      "o": ["जे. आर. डी. टाटा (J.R.D. Tata)", "लाला श्रीराम (Lala Shriram)", "जी. डी. बिड़ला (G. D. Birla)", "जमशेदजी टाटा (Jamsetji Tata)"],
+      "o": [
+        "जे. आर. डी. टाटा (J.R.D. Tata)",
+        "लाला श्रीराम (Lala Shriram)",
+        "जी. डी. बिड़ला (G. D. Birla)",
+        "जमशेदजी टाटा (Jamsetji Tata)"
+      ],
       "a": 3,
-      "e": "जमशेदजी टाटा ने TISCO की स्थापना की।",
+      "e": "Correct answer: D. जमशेदजी टाटा (Jamsetji Tata)",
       "img": null
     },
     {
       "q": "आपदा प्रबंधक के लिए एक प्रमुख कौशल, अग्र-सक्रिय योजना बनाना है। ब्रुंटलैंड आयोग की रिपोर्ट (1987) ने 'संधारणीय विकास' का पथ समर्थन किया था। यह संकल्पना आपदा प्रबंधन के मूल सिद्धांत के साथ किस प्रकार मेल खाती है?",
-      "o": ["यह दीर्घकालिक पर्यावरणीय चिंताओं की तुलना में तात्कालिक आर्थिक विकास को प्राथमिकता देती है।", "यह ऐसे विकास को बढ़ावा देती है जो भावी पीढ़ियों की क्षमता से समझौता किए बिना वर्तमान आवश्यकताओं को पूरा करती है।", "यह आपदाओं के घटित होने के बाद ही उन पर प्रतिक्रिया करने पर फोकस करती है।", "यह सुझाव देती है कि किसी भी संभावित खतरे को रोकने के लिए सभी प्राकृतिक संसाधनों को अछूता छोड़ दिया जाना चाहिए।"],
+      "o": [
+        "यह दीर्घकालिक पर्यावरणीय चिंताओं की तुलना में तात्कालिक आर्थिक विकास को प्राथमिकता देती है।",
+        "यह ऐसे विकास को बढ़ावा देती है जो भावी पीढ़ियों की क्षमता से समझौता किए बिना वर्तमान आवश्यकताओं को पूरा करता है।",
+        "यह आपदाओं के घटित होने के बाद ही उन पर प्रतिक्रिया करने पर फोकस करती है।",
+        "यह सुझाव देती है कि किसी भी संभावित खतरे को रोकने के लिए सभी प्राकृतिक संसाधनों को अछूता छोड़ दिया जाना चाहिए।"
+      ],
       "a": 1,
-      "e": "संघारणीय विकास = वर्तमान आवश्यकताओं को भावी पीढ़ियों की क्षमता से समझौता किए बिना पूरा करना।",
+      "e": "Correct answer: B. यह ऐसे विकास को बढ़ावा देती है जो भावी पीढ़ियों की क्षमता से समझौता किए बिना वर्तमान आवश्यकताओं को पूरा करता है।",
       "img": null
     },
     {
       "q": "As per the Government of Himachal Pradesh Economic Survey 2024–25, which of the following is identified as the most important fruit crop of Himachal Pradesh, accounting for about 49.06% of the total area under fruit crops, and contributing approximately 79.51% of the total fruit production during FY 2023–24?",
-      "o": ["Apple", "Kinnow", "Plums", "Pears"],
+      "o": [
+        "Apple",
+        "Kinnow",
+        "Plums",
+        "Pears"
+      ],
       "a": 0,
-      "e": "Apple is the most important fruit crop of HP.",
+      "e": "Correct answer: A. Apple",
       "img": null
     },
     {
       "q": "Apartheid was a system of racial discrimination in:",
-      "o": ["South Africa", "Brazil", "Germany", "The United States"],
+      "o": [
+        "South Africa",
+        "Brazil",
+        "Germany",
+        "The United States"
+      ],
       "a": 0,
-      "e": "Apartheid was in South Africa.",
+      "e": "Correct answer: A. South Africa",
       "img": null
     },
     {
       "q": "महात्मा गांधी द्वारा शुरू की गयी किस प्रमुख राष्ट्रीय गतिविधि के साथ 1930 का सविनय अवज्ञा आंदोलन औपचारिक रूप से प्रारंभ हुआ?",
-      "o": ["भारत छोड़ो का नारा", "चंपारण सत्याग्रह", "दांडी नमक मार्च", "पंजाब में नमक सत्याग्रह"],
+      "o": [
+        "भारत छोड़ो का नारा",
+        "चंपारण सत्याग्रह",
+        "दांडी नमक मार्च",
+        "पंजाब में नमक सत्याग्रह"
+      ],
       "a": 2,
-      "e": "1930 का सविनय अवज्ञा आंदोलन दांडी नमक मार्च के साथ शुरू हुआ।",
+      "e": "Correct answer: C. दांडी नमक मार्च",
       "img": null
     },
     {
-      "q": "Fill in the blanks with the appropriate option.",
-      "o": ["An, an", "An, a", "A, a", "A, an"],
+      "q": "Fill in the blanks with the appropriate option. _____ honest police officer who had served the nation for more than two decades received _____ national award for his exceptional courage, integrity, and commitment to protecting the citizens.",
+      "o": [
+        "An, an",
+        "An, a",
+        "A, a",
+        "A, an"
+      ],
       "a": 1,
-      "e": "An honest police officer... received a national award.",
+      "e": "Correct answer: B. An, a",
       "img": null
     },
     {
       "q": "Which of the following is NOT considered an abiotic factor in an ecosystem?",
-      "o": ["Temperature", "Water availability", "Sunlight", "Predators"],
+      "o": [
+        "Temperature",
+        "Water availability",
+        "Sunlight",
+        "Predators"
+      ],
       "a": 3,
-      "e": "Predators are biotic, not abiotic.",
+      "e": "Correct answer: D. Predators",
       "img": null
     },
     {
-      "q": "'राम .... बड़े मन लगाकर अपनी परीक्षा की तैयारी की।' रिक्त स्थान की पूर्ति उचित कारक से करें।",
-      "o": ["से", "को", "में", "ने"],
+      "q": "\"राम .... बड़े मन लगाकर अपनी परीक्षा की तैयारी की।\" रिक्त स्थान की पूर्ति उचित कारक से करें।",
+      "o": [
+        "से",
+        "को",
+        "में",
+        "ने"
+      ],
       "a": 3,
-      "e": "सही कारक है 'ने'।",
+      "e": "Correct answer: D. ने",
       "img": null
     }
   ]

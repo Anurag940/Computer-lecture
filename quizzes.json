@@ -1,54 +1,54 @@
 {
   "quiz1": {
-    "title": "General Knowledge — Set 1",
-    "subtitle": "TEST GK 12.pdf — HP Achievers HPRCA PYQ",
+    "title": "General Knowledge — Set 1 (TEST GK 12)",
+    "subtitle": "35 Verified Questions from TEST GK 12.pdf",
     "questions": [
       {
-        "q": "Which milestone did Thailand's Kunlavut Vitidsarn achieve in June 2025?",
+        "q": "Which milestone did Thailand’s Kunlavut Vitidsarn achieve in June 2025?",
         "o": [
-          "Reached world No. 1 in men's singles badminton",
-          "Won the All England Open",
+          "Became the first Thai to win the All England Open",
           "Won Olympic gold in javelin",
-          "Set a world record in mixed doubles"
+          "Set a world record in mixed doubles",
+          "Reached world No. 1 in men’s singles badminton"
         ],
-        "a": 0,
-        "e": "On June 3, 2025, after winning the Singapore Open, Vitidsarn became the first Thai male badminton player to reach World No. 1 in men's singles.",
+        "a": 3,
+        "e": "Correct answer: D. Reached world No. 1 in men’s singles badminton",
         "img": null
       },
       {
         "q": "In Himachal Pradesh, the Modular Employable Skills (MES) scheme is related to:",
         "o": [
-          "Vocational training",
           "Agricultural subsidy",
           "Higher education",
-          "Sports training"
+          "Sports training",
+          "Vocational training"
         ],
-        "a": 0,
-        "e": "MES is implemented under the central Skill Development Initiative Scheme through HP's Department of Technical Education.",
+        "a": 3,
+        "e": "Correct answer: D. Vocational training",
         "img": null
       },
       {
-        "q": "Nowadays, ______ focus of advertising is increasingly seen as a delicate topic.",
+        "q": "Choose the correct article from the following options. Nowadays, ______ focus of advertising is increasingly seen as a delicate topic.",
         "o": [
-          "the",
           "an",
-          "a",
-          "No article"
+          "the",
+          "no article",
+          "a"
         ],
-        "a": 0,
-        "e": "Use 'the' because 'focus' is made specific by 'of advertising'.",
+        "a": 1,
+        "e": "Correct answer: B. the",
         "img": null
       },
       {
         "q": "What is the main source of income for banks?",
         "o": [
-          "The difference between interest charged on loans and interest paid on deposits",
-          "Money received from the government",
-          "Fees for issuing cheques",
-          "Service charges for opening accounts"
+          "The difference between the interest charged on loans and the interest paid on deposits",
+          "The money they receive from the government",
+          "The fees they charge for issuing cheques",
+          "The service charges for opening accounts"
         ],
         "a": 0,
-        "e": "Banks earn primarily through Net Interest Income (the spread).",
+        "e": "Correct answer: A. The difference between the interest charged on loans and the interest paid on deposits",
         "img": null
       },
       {
@@ -60,7 +60,7 @@
           "शर्मिंदा होना"
         ],
         "a": 0,
-        "e": "इस मुहावरे का अर्थ है नींद आ जाना।",
+        "e": "Correct answer: A. नींद आ जाना",
         "img": null
       },
       {
@@ -72,11 +72,11 @@
           "Stamen"
         ],
         "a": 3,
-        "e": "Stamen produces pollen.",
+        "e": "Correct answer: D. Stamen",
         "img": null
       },
       {
-        "q": "Which caused the Swadeshi movement across India in early 1900s?",
+        "q": "Which of the following caused the reactionary Swadeshi movement across India in the early 1900s?",
         "o": [
           "Death of Bhagat Singh",
           "Revolt of 1857",
@@ -84,11 +84,11 @@
           "Partition of Bengal"
         ],
         "a": 3,
-        "e": "Partition of Bengal (1905) caused the Swadeshi movement.",
+        "e": "Correct answer: D. Partition of Bengal",
         "img": null
       },
       {
-        "q": "In a code language, 'SKIN' is coded as '6972' and 'DISK' as '9746'. What is the code for 'D'?",
+        "q": "In a certain code language, 'SKIN' is coded as '6972' and 'DISK' is coded as '9746'. What is the code for 'D' in that language?",
         "o": [
           "7",
           "4",
@@ -96,11 +96,11 @@
           "6"
         ],
         "a": 1,
-        "e": "Common letters S,K,I match digits 6,9,7. Removing them from DISK (9746) leaves D = 4.",
+        "e": "Correct answer: B. 4",
         "img": null
       },
       {
-        "q": "Letter-symbol series: (Left) V \\ # E J * Y & X # W % € ) T & L # B I (Right). How many letters are immediately preceded by symbol and followed by symbol?",
+        "q": "Refer to the following letter and symbol series and answer the question. (Left) V \\ # E J * Y & X # W % € ) T & L # B I (Right) How many such letters are there, each of which is immediately preceded by a symbol and also immediately followed by a symbol?",
         "o": [
           "5",
           "4",
@@ -108,11 +108,11 @@
           "6"
         ],
         "a": 0,
-        "e": "Letters between two symbols: Y (*Y&), X (&X#), W (#W%), T ()T&), L (&L#) — total 5.",
+        "e": "Correct answer: A. 5",
         "img": null
       },
       {
-        "q": "By accepting demands of employees he completed two tasks with one action.",
+        "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence. By accepting the demands of the employees he completed two tasks with one action.",
         "o": [
           "kept his mouth shut and eyes open",
           "killed two birds with one stone",
@@ -120,11 +120,11 @@
           "killed one to warn a hundred"
         ],
         "a": 1,
-        "e": "“Killed two birds with one stone” means achieving two goals with single action.",
+        "e": "Correct answer: B. killed two birds with one stone",
         "img": null
       },
       {
-        "q": "Which British system strengthened landlords' power and created social inequalities?",
+        "q": "Which system introduced by the British strengthened the power of landlords and created new social inequalities?",
         "o": [
           "Subsidiary Alliance",
           "Ryotwari",
@@ -132,11 +132,11 @@
           "Mahalwari"
         ],
         "a": 2,
-        "e": "Zamindari system strengthened landlords' power.",
+        "e": "Correct answer: C. Zamindari",
         "img": null
       },
       {
-        "q": "Who set a new Commonwealth Championship record from India in women's 48 kg in August 2025?",
+        "q": "Who set a new Commonwealth Championship record from India in the women's 48 kg category in August 2025?",
         "o": [
           "Mirabai Chanu",
           "Annu Rani",
@@ -144,11 +144,11 @@
           "Dharmajyoti Dewghariya"
         ],
         "a": 0,
-        "e": "Mirabai Chanu set records in August 2025.",
+        "e": "Correct answer: A. Mirabai Chanu",
         "img": null
       },
       {
-        "q": "अपने स्वास्थ्य का ध्यान रखने के लिए मैं ............... ताजे फल खाता हूँ।",
+        "q": "सर्वोचित क्रिया-विशेषण शब्द से दिये गये वाक्य का रिक्त स्थान पूर्ण करें। अपने स्वास्थ्य का ध्यान रखने के लिए मैं ............... ताजे फल खाता हूँ।",
         "o": [
           "कदाचित्",
           "प्रतिदिन",
@@ -156,11 +156,11 @@
           "इसलिए"
         ],
         "a": 1,
-        "e": "सही उत्तर है 'प्रतिदिन'।",
+        "e": "Correct answer: B. प्रतिदिन",
         "img": null
       },
       {
-        "q": "Each vowel in TEACHING changed to next letter, each consonant to previous. Second letter from left?",
+        "q": "Each vowel in the word TEACHING is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the letter immediately preceding it in the English alphabetical order. Which of the following letters will be second from the left in the new group of letters thus formed?",
         "o": [
           "F",
           "E",
@@ -168,11 +168,11 @@
           "B"
         ],
         "a": 0,
-        "e": "T→S, E→F, A→B, C→B, H→G, I→J, N→M, G→F → S F B B G J M F. Second = F.",
+        "e": "Correct answer: A. F",
         "img": null
       },
       {
-        "q": "'खोदा पहाड़ निकली चुहिया' लोकोक्ति का सही अर्थ?",
+        "q": "'खोदा पहाड़ निकली चुहिया' लोकोक्ति का सही अर्थ क्या होगा?",
         "o": [
           "परिश्रम बहुत, लाभ बहुत ही थोड़ा",
           "अपनी सामर्थ्य से बढ़कर चाहना",
@@ -180,11 +180,11 @@
           "धीरज से काम करो"
         ],
         "a": 0,
-        "e": "इस लोकोक्ति का अर्थ है परिश्रम बहुत और लाभ बहुत ही थोड़ा।",
+        "e": "Correct answer: A. परिश्रम बहुत, लाभ बहुत ही थोड़ा",
         "img": null
       },
       {
-        "q": "Ashna wore a __________ dress for school function, everyone appreciated.",
+        "q": "Select the most appropriate adjective to fill in the blank. Ashna wore a __________ dress for the school function, and everyone appreciated her choice.",
         "o": [
           "stale",
           "stiff",
@@ -192,11 +192,11 @@
           "heavy"
         ],
         "a": 2,
-        "e": "“Bright” fits festive school function.",
+        "e": "Correct answer: C. bright",
         "img": null
       },
       {
-        "q": "MQV : RVA :: RVA : WAF. Same pattern pair?",
+        "q": "Select the pair which follows the same pattern as that followed by the two pairs given below. MQV : RVA RVA : WAF",
         "o": [
           "MCK : NDL",
           "RSW : STX",
@@ -204,11 +204,11 @@
           "PFP : QGQ"
         ],
         "a": 2,
-        "e": "Each letter shifts +5. GKP→LPU matches.",
+        "e": "Correct answer: C. GKP : LPU",
         "img": null
       },
       {
-        "q": "Which mobile app launched in MP in 2025 for human-elephant conflict?",
+        "q": "Which mobile application, launched in Madhya Pradesh in 2025, provides real-time tracking and alerts to help prevent human–elephant conflict?",
         "o": [
           "Forest Watch",
           "Gaj Rakshak",
@@ -216,11 +216,11 @@
           "RakshaSetu"
         ],
         "a": 1,
-        "e": "Gaj Rakshak, launched in 2025 in MP.",
+        "e": "Correct answer: B. Gaj Rakshak",
         "img": null
       },
       {
-        "q": "Sunderban delta formed by Ganga together with which river?",
+        "q": "The Sunderban delta, located in the lower reaches of the Bengal region, is formed by the Ganga together with which other major river?",
         "o": [
           "Luni",
           "Cauvery",
@@ -228,11 +228,11 @@
           "Narmada"
         ],
         "a": 2,
-        "e": "Sundarbans formed by Ganga, Brahmaputra, Meghna.",
+        "e": "Correct answer: C. Brahmaputra",
         "img": null
       },
       {
-        "q": "Lowest altitude region of Himachal Pradesh?",
+        "q": "Which is the lowest altitude region of Himachal Pradesh?",
         "o": [
           "Dhauladhar Range",
           "Shivalik Range",
@@ -240,11 +240,11 @@
           "Zanskar Range"
         ],
         "a": 1,
-        "e": "Shivalik Range is lowest physiographic zone of HP.",
+        "e": "Correct answer: B. Shivalik Range",
         "img": null
       },
       {
-        "q": "Thoda dance of Himachal Pradesh mainly associated with?",
+        "q": "With which activity is the Thoda dance of Himachal Pradesh mainly associated?",
         "o": [
           "Religious fasting",
           "Marriage rituals",
@@ -252,11 +252,11 @@
           "Archery and martial tradition"
         ],
         "a": 3,
-        "e": "Thoda is martial art with wooden bows and arrows.",
+        "e": "Correct answer: D. Archery and martial tradition",
         "img": null
       },
       {
-        "q": "Property showing definite increase left to right across period?",
+        "q": "Across a period in the periodic table, which property shows a definite increase from left to right due to increasing effective nuclear charge?",
         "o": [
           "Valency",
           "Metallic character",
@@ -264,11 +264,11 @@
           "Atomic radius"
         ],
         "a": 2,
-        "e": "Ionization energy increases left to right.",
+        "e": "Correct answer: C. Ionization energy",
         "img": null
       },
       {
-        "q": "India's defence exports FY 2024-25 approximate value?",
+        "q": "During Financial Year 2024-25, India achieved a remarkable milestone in its defence sector. What was the approximate value of defence exports (including arms, ammunition, and military systems) recorded in that year?",
         "o": [
           "₹21,000 crore",
           "₹23,600 crore",
@@ -276,23 +276,23 @@
           "₹15,000 crore"
         ],
         "a": 1,
-        "e": "₹23,622 crore in FY 2024-25.",
+        "e": "Correct answer: B. ₹23,600 crore",
         "img": null
       },
       {
-        "q": "Party in uninterrupted power in West Bengal for 34 years?",
+        "q": "Which political party remained in uninterrupted power in West Bengal for 34 years?",
         "o": [
-          "CPI",
-          "CPI-M",
-          "CPI-ML",
-          "INC"
+          "Communist Party of India (CPI)",
+          "Communist Party of India (CPI-M)",
+          "Communist Party of India (CPI-ML)",
+          "Indian National Congress (INC)"
         ],
         "a": 1,
-        "e": "CPI-M governed West Bengal 1977-2011.",
+        "e": "Correct answer: B. Communist Party of India (CPI-M)",
         "img": null
       },
       {
-        "q": "Total seats in HP Legislative Assembly as of Feb 12, 2026?",
+        "q": "What is the total number of seats in the Himachal Pradesh Legislative Assembly as of February 12, 2026?",
         "o": [
           "90",
           "81",
@@ -300,11 +300,11 @@
           "68"
         ],
         "a": 3,
-        "e": "HP Vidhan Sabha has 68 seats.",
+        "e": "Correct answer: D. 68",
         "img": null
       },
       {
-        "q": "'मोहन ... कलम ... बहुत सुंदर पत्र लिखा।' रिक्त स्थानों की पूर्ति उचित कारक से करें।",
+        "q": "\"मोहन ... कलम ... बहुत सुंदर पत्र लिखा।\" रिक्त स्थानों की पूर्ति उचित कारक से करें।",
         "o": [
           "ने, से",
           "ने, को",
@@ -312,11 +312,11 @@
           "में, ने"
         ],
         "a": 0,
-        "e": "सही कारक हैं 'ने' और 'से'।",
+        "e": "Correct answer: A. ने, से",
         "img": null
       },
       {
-        "q": "Action best demonstrating rehabilitation after major natural disaster?",
+        "q": "Which of the following actions best demonstrates an effective response to rehabilitate communities after a major natural disaster?",
         "o": [
           "Supplying basic food and drinking water",
           "Disregarding advice and acting alone",
@@ -324,11 +324,11 @@
           "Moving residents to safety beforehand"
         ],
         "a": 2,
-        "e": "Rehabilitation = rebuilding homes and resettling families.",
+        "e": "Correct answer: C. Rebuilding homes and resettling families",
         "img": null
       },
       {
-        "q": "Exam scheduling Q,R,S,T,U,V,W Mon-Sun. U-Tuesday, S after W, T before V, one between Q&W, two between S&V, R before T. V's day?",
+        "q": "Each of Q, R, S, T, U, V, and W has an exam on a different day of a week starting from Monday and ending on Sunday of the same week. U has an exam on Tuesday. S has an exam on the day immediately after W. T has an exam on the day immediately before V. Only one person has an exam between Q and W. Only two people have exams between S and V. R's exam is immediately before T. On which day does V have the exam?",
         "o": [
           "Saturday",
           "Wednesday",
@@ -336,11 +336,11 @@
           "Sunday"
         ],
         "a": 3,
-        "e": "Schedule: Q-Mon, U-Tue, W-Wed, S-Thu, R-Fri, T-Sat, V-Sun. V = Sunday.",
+        "e": "Correct answer: D. Sunday",
         "img": null
       },
       {
-        "q": "'कोयले की दलाली में मुँह काला' लोकोक्ति का अर्थ?",
+        "q": "'कोयले की दलाली में मुँह काला' लोकोक्ति का सही अर्थ क्या होगा?",
         "o": [
           "गरज पर सबको झुकना पड़ता है।",
           "बिना बल प्रयोग के काम हो गया।",
@@ -348,23 +348,23 @@
           "बुरों के संग से कलंक लगता है।"
         ],
         "a": 3,
-        "e": "इस लोकोक्ति का अर्थ है बुरों के संग से कलंक लगता है।",
+        "e": "Correct answer: D. बुरों के संग से कलंक लगता है।",
         "img": null
       },
       {
-        "q": "Secondary sector of Indian economy mainly includes?",
+        "q": "The secondary sector of the Indian economy mainly includes activities related to:",
         "o": [
           "Growing crops and raising livestock",
-          "Providing services",
+          "Providing services to people and businesses",
           "Manufacturing goods from raw materials",
-          "Extracting raw materials"
+          "Extracting raw materials from nature"
         ],
         "a": 2,
-        "e": "Secondary sector = manufacturing goods from raw materials.",
+        "e": "Correct answer: C. Manufacturing goods from raw materials",
         "img": null
       },
       {
-        "q": "Leena is too naive; believes everyone. One word substitute:",
+        "q": "Substitute the highlighted phrase with one word. Leena is too naive to understand the implications of what was being said; rather, she is someone who easily believes everyone.",
         "o": [
           "immature",
           "foolish",
@@ -372,11 +372,11 @@
           "credulous"
         ],
         "a": 3,
-        "e": "“Credulous” = believes too readily.",
+        "e": "Correct answer: D. credulous",
         "img": null
       },
       {
-        "q": "Inter-State Council established under which Article?",
+        "q": "Under which Article of the Constitution of India was the Inter-State Council established?",
         "o": [
           "Article 263",
           "Article 265",
@@ -384,11 +384,11 @@
           "Article 262"
         ],
         "a": 0,
-        "e": "Article 263 empowers President to establish Inter-State Council.",
+        "e": "Correct answer: A. Article 263",
         "img": null
       },
       {
-        "q": "Antonym of 'complacent' that delayed emergency preparations:",
+        "q": "Choose the correct antonym of the underlined word. The agency criticised the complacent attitude that delayed emergency preparations.",
         "o": [
           "receptive",
           "skeptical",
@@ -396,11 +396,11 @@
           "pragmatic"
         ],
         "a": 2,
-        "e": "“Proactive” = taking initiative in advance = antonym of complacent.",
+        "e": "Correct answer: C. proactive",
         "img": null
       },
       {
-        "q": "River primarily used for hydroelectric power in Himachal Pradesh?",
+        "q": "Which of the following rivers is primarily used for hydroelectric power generation in Himachal Pradesh?",
         "o": [
           "Ganga",
           "Brahmaputra",
@@ -408,26 +408,26 @@
           "Satluj"
         ],
         "a": 3,
-        "e": "Satluj basin holds HP's highest hydropower potential.",
+        "e": "Correct answer: D. Satluj",
         "img": null
       },
       {
-        "q": "Magnetic inclination (dip) maximum (90°) at?",
+        "q": "The magnetic inclination (or magnetic dip) is maximum (90°) at _______.",
         "o": [
           "magnetic poles",
-          "magnetic equator",
-          "Tropic of Cancer",
-          "Tropic of Capricorn"
+          "the magnetic equator",
+          "the Tropic of Capricorn",
+          "the Tropic of Cancer"
         ],
         "a": 0,
-        "e": "At magnetic poles dip is 90° (maximum).",
+        "e": "Correct answer: A. magnetic poles",
         "img": null
       }
     ]
   },
   "quiz2": {
     "title": "Ancient/Medieval History & Art & Culture",
-    "subtitle": "Harappan, Mughal & Classical Dance",
+    "subtitle": "Harappan, Mughal Architecture & Classical Dances",
     "questions": [
       {
         "q": "Which is the largest Harappan civilization site in India?",
@@ -438,7 +438,7 @@
           "Surkotada"
         ],
         "a": 1,
-        "e": "Rakhigarhi (Haryana) is the largest Harappan site in India.",
+        "e": "Correct answer: B. Rakhigarhi",
         "img": null
       },
       {
@@ -450,7 +450,7 @@
           "Mohenjodaro"
         ],
         "a": 2,
-        "e": "Lothal (Gujarat) had a dockyard.",
+        "e": "Correct answer: C. Lothal",
         "img": null
       },
       {
@@ -462,7 +462,7 @@
           "Rakhigarhi"
         ],
         "a": 0,
-        "e": "The Great Bath is at Mohenjodaro.",
+        "e": "Correct answer: A. Mohenjodaro",
         "img": null
       },
       {
@@ -474,7 +474,7 @@
           "Harappa"
         ],
         "a": 3,
-        "e": "Harappa is famous for its granary.",
+        "e": "Correct answer: D. Harappa",
         "img": null
       },
       {
@@ -486,7 +486,7 @@
           "Chanhudaro"
         ],
         "a": 0,
-        "e": "Kalibangan shows evidence of a ploughed field.",
+        "e": "Correct answer: A. Kalibangan",
         "img": null
       },
       {
@@ -498,7 +498,7 @@
           "Surkotada"
         ],
         "a": 1,
-        "e": "Dholavira (Gujarat) was declared UNESCO WHS in 2021.",
+        "e": "Correct answer: B. Dholavira",
         "img": null
       },
       {
@@ -510,7 +510,7 @@
           "Sutkagendor"
         ],
         "a": 2,
-        "e": "Alamgirpur (Uttar Pradesh) was the easternmost site.",
+        "e": "Correct answer: C. Alamgirpur",
         "img": null
       },
       {
@@ -522,7 +522,7 @@
           "Sutkagendor"
         ],
         "a": 3,
-        "e": "Sutkagendor (Balochistan) was the westernmost site.",
+        "e": "Correct answer: D. Sutkagendor",
         "img": null
       },
       {
@@ -534,7 +534,7 @@
           "Harappa"
         ],
         "a": 0,
-        "e": "Manda (Jammu & Kashmir) was the northernmost site.",
+        "e": "Correct answer: A. Manda",
         "img": null
       },
       {
@@ -546,7 +546,7 @@
           "Harappa"
         ],
         "a": 1,
-        "e": "Daimabad (Maharashtra) was the southernmost site.",
+        "e": "Correct answer: B. Daimabad",
         "img": null
       },
       {
@@ -558,7 +558,7 @@
           "Silver"
         ],
         "a": 2,
-        "e": "The Dancing Girl statue was made of bronze.",
+        "e": "Correct answer: C. Bronze",
         "img": null
       },
       {
@@ -570,11 +570,11 @@
           "Mohenjodaro"
         ],
         "a": 3,
-        "e": "The Pashupati seal was found at Mohenjodaro.",
+        "e": "Correct answer: D. Mohenjodaro",
         "img": null
       },
       {
-        "q": "Evidence of horse bones was found at:",
+        "q": "According to the revision notes, evidence of horse bones was found at:",
         "o": [
           "Surkotada",
           "Lothal",
@@ -582,7 +582,7 @@
           "Dholavira"
         ],
         "a": 0,
-        "e": "Horse bones were found at Surkotada.",
+        "e": "Correct answer: A. Surkotada",
         "img": null
       },
       {
@@ -594,7 +594,7 @@
           "Daimabad and Surkotada"
         ],
         "a": 1,
-        "e": "Fire altars were found at Kalibangan and Lothal.",
+        "e": "Correct answer: B. Kalibangan and Lothal",
         "img": null
       },
       {
@@ -606,7 +606,7 @@
           "Kalibangan"
         ],
         "a": 2,
-        "e": "Chanhudaro was famous for its bead factory.",
+        "e": "Correct answer: C. Chanhudaro",
         "img": null
       },
       {
@@ -618,7 +618,7 @@
           "Bibi ka Maqbara"
         ],
         "a": 1,
-        "e": "Humayun's Tomb (Delhi, 1565-72) was the first garden tomb.",
+        "e": "Correct answer: B. Humayun's Tomb",
         "img": null
       },
       {
@@ -630,7 +630,7 @@
           "Delhi"
         ],
         "a": 2,
-        "e": "Taj Mahal used marble from Makrana, Rajasthan.",
+        "e": "Correct answer: C. Makrana",
         "img": null
       },
       {
@@ -642,7 +642,7 @@
           "Diwan-i-Khas"
         ],
         "a": 3,
-        "e": "Diwan-i-Khas at Fatehpur Sikri has a single central pillar.",
+        "e": "Correct answer: D. Diwan-i-Khas",
         "img": null
       },
       {
@@ -654,7 +654,7 @@
           "Itimad-ud-Daula"
         ],
         "a": 0,
-        "e": "Bibi ka Maqbara (Aurangabad) is called the 'Taj of the Deccan'.",
+        "e": "Correct answer: A. Bibi ka Maqbara",
         "img": null
       },
       {
@@ -666,7 +666,7 @@
           "1993"
         ],
         "a": 1,
-        "e": "Red Fort was declared UNESCO WHS in 2007.",
+        "e": "Correct answer: B. 2007",
         "img": null
       },
       {
@@ -678,7 +678,7 @@
           "2007"
         ],
         "a": 2,
-        "e": "Fatehpur Sikri was declared UNESCO WHS in 1986.",
+        "e": "Correct answer: C. 1986",
         "img": null
       },
       {
@@ -690,7 +690,7 @@
           "Shah Jahan"
         ],
         "a": 3,
-        "e": "Pietra Dura reached its peak under Shah Jahan.",
+        "e": "Correct answer: D. Shah Jahan",
         "img": null
       },
       {
@@ -702,7 +702,7 @@
           "1653"
         ],
         "a": 0,
-        "e": "Buland Darwaza was built in 1601.",
+        "e": "Correct answer: A. 1601",
         "img": null
       },
       {
@@ -714,7 +714,7 @@
           "Panipat"
         ],
         "a": 1,
-        "e": "Badshahi Mosque is located in Lahore, Pakistan.",
+        "e": "Correct answer: B. Lahore",
         "img": null
       },
       {
@@ -726,7 +726,7 @@
           "Nine"
         ],
         "a": 2,
-        "e": "SNA recognizes 8 classical dances.",
+        "e": "Correct answer: C. Eight",
         "img": null
       },
       {
@@ -738,7 +738,7 @@
           "Patanjali"
         ],
         "a": 1,
-        "e": "Natyashastra was written by Bharata Muni.",
+        "e": "Correct answer: B. Bharata Muni",
         "img": null
       },
       {
@@ -750,7 +750,7 @@
           "Kathak"
         ],
         "a": 3,
-        "e": "Kathak is the only North Indian classical dance.",
+        "e": "Correct answer: D. Kathak",
         "img": null
       },
       {
@@ -762,7 +762,7 @@
           "Sattriya"
         ],
         "a": 0,
-        "e": "Tribhanga posture is associated with Odissi.",
+        "e": "Correct answer: A. Odissi",
         "img": null
       },
       {
@@ -774,7 +774,7 @@
           "Manipuri"
         ],
         "a": 1,
-        "e": "Kuchipudi includes dancing on a brass plate (Tarangam).",
+        "e": "Correct answer: B. Kuchipudi",
         "img": null
       },
       {
@@ -786,7 +786,7 @@
           "Birju Maharaj"
         ],
         "a": 2,
-        "e": "Sankaradeva founded Sattriya in the 15th century.",
+        "e": "Correct answer: C. Sankaradeva",
         "img": null
       },
       {
@@ -798,7 +798,7 @@
           "Manipuri"
         ],
         "a": 3,
-        "e": "Manipuri is performed without ankle bells.",
+        "e": "Correct answer: D. Manipuri",
         "img": null
       },
       {
@@ -810,7 +810,7 @@
           "Yamini Krishnamurthy"
         ],
         "a": 0,
-        "e": "Rukmini Devi Arundale established Kalakshetra.",
+        "e": "Correct answer: A. Rukmini Devi Arundale",
         "img": null
       },
       {
@@ -822,7 +822,7 @@
           "2021"
         ],
         "a": 1,
-        "e": "Chhau was included in UNESCO ICH in 2010.",
+        "e": "Correct answer: B. 2010",
         "img": null
       },
       {
@@ -834,7 +834,7 @@
           "Tarangam"
         ],
         "a": 2,
-        "e": "Green makeup in Kathakali is called Pacha.",
+        "e": "Correct answer: C. Pacha",
         "img": null
       },
       {
@@ -846,7 +846,7 @@
           "Mohiniyattam"
         ],
         "a": 3,
-        "e": "Mohiniyattam is known as the 'dance of the enchantress'.",
+        "e": "Correct answer: D. Mohiniyattam",
         "img": null
       },
       {
@@ -858,14 +858,14 @@
           "Kuchipudi"
         ],
         "a": 0,
-        "e": "Sattriya was recognized in 2000.",
+        "e": "Correct answer: A. Sattriya",
         "img": null
       }
     ]
   },
   "quiz3": {
     "title": "Indian Polity, Economy & Environment",
-    "subtitle": "Polity, Economy, Environment & Physics",
+    "subtitle": "Fundamental Rights, Judgments, Inflation, UNFCCC & Optics",
     "questions": [
       {
         "q": "Fundamental Rights are contained in which part of the Indian Constitution?",
@@ -876,7 +876,7 @@
           "Part IV"
         ],
         "a": 2,
-        "e": "Fundamental Rights are in Part III (Articles 12-35).",
+        "e": "Correct answer: C. Part III",
         "img": null
       },
       {
@@ -888,7 +888,7 @@
           "Australian Constitution"
         ],
         "a": 0,
-        "e": "FR were inspired by the US Bill of Rights.",
+        "e": "Correct answer: A. US Bill of Rights",
         "img": null
       },
       {
@@ -900,7 +900,7 @@
           "Article 300A"
         ],
         "a": 3,
-        "e": "Right to Property is now a legal right under Article 300A.",
+        "e": "Correct answer: D. Article 300A",
         "img": null
       },
       {
@@ -912,7 +912,7 @@
           "73rd Amendment"
         ],
         "a": 1,
-        "e": "Article 21A (Right to Education) was added by the 86th Amendment, 2002.",
+        "e": "Correct answer: B. 86th Amendment — 86th Amendment, 2002",
         "img": null
       },
       {
@@ -924,7 +924,7 @@
           "Article 19"
         ],
         "a": 2,
-        "e": "Article 32 is called the 'heart and soul' by Ambedkar.",
+        "e": "Correct answer: C. Article 32",
         "img": null
       },
       {
@@ -936,7 +936,7 @@
           "Article 15"
         ],
         "a": 0,
-        "e": "Article 17 abolishes untouchability.",
+        "e": "Correct answer: A. Article 17",
         "img": null
       },
       {
@@ -948,7 +948,7 @@
           "Kesavananda Bharati case"
         ],
         "a": 3,
-        "e": "Kesavananda Bharati case (1973) established the Basic Structure Doctrine.",
+        "e": "Correct answer: D. Kesavananda Bharati case — Kesavananda Bharati case, 1973",
         "img": null
       },
       {
@@ -960,7 +960,7 @@
           "Seven"
         ],
         "a": 1,
-        "e": "There are 5 types of writs: Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto.",
+        "e": "Correct answer: B. Five",
         "img": null
       },
       {
@@ -972,7 +972,7 @@
           "Article 356"
         ],
         "a": 2,
-        "e": "Article 226 empowers High Courts to issue writs.",
+        "e": "Correct answer: C. Article 226",
         "img": null
       },
       {
@@ -984,7 +984,7 @@
           "Shah Bano case"
         ],
         "a": 0,
-        "e": "K.S. Puttaswamy case (2017) recognized privacy as a FR.",
+        "e": "Correct answer: A. K.S. Puttaswamy case — K.S. Puttaswamy case, 2017",
         "img": null
       },
       {
@@ -996,11 +996,11 @@
           "Articles 20 and 21"
         ],
         "a": 3,
-        "e": "Articles 20 and 21 cannot be suspended even during Emergency.",
+        "e": "Correct answer: D. Articles 20 and 21",
         "img": null
       },
       {
-        "q": "Which Articles provide Fundamental Rights exclusively to citizens?",
+        "q": "According to the revision notes, which Articles provide Fundamental Rights exclusively to citizens?",
         "o": [
           "Articles 14, 20, 21, 22",
           "Articles 15, 16, 19, 29, 30",
@@ -1008,7 +1008,7 @@
           "Articles 32, 33, 34, 35"
         ],
         "a": 1,
-        "e": "Articles 15, 16, 19, 29, 30 are available only to citizens.",
+        "e": "Correct answer: B. Articles 15, 16, 19, 29, 30 — Answer as per PDF",
         "img": null
       },
       {
@@ -1020,7 +1020,7 @@
           "Minerva Mills"
         ],
         "a": 1,
-        "e": "K.S. Puttaswamy case (2017) recognized privacy as a FR.",
+        "e": "Correct answer: B. K.S. Puttaswamy — K.S. Puttaswamy, 2017",
         "img": null
       },
       {
@@ -1032,7 +1032,7 @@
           "Maneka Gandhi case"
         ],
         "a": 2,
-        "e": "Indra Sawhney case (1992) introduced the creamy layer concept.",
+        "e": "Correct answer: C. Indra Sawhney case — Indra Sawhney case, 1992",
         "img": null
       },
       {
@@ -1044,7 +1044,7 @@
           "S.R. Bommai"
         ],
         "a": 3,
-        "e": "S.R. Bommai case (1994) imposed limitations on Article 356.",
+        "e": "Correct answer: D. S.R. Bommai — S.R. Bommai, 1994",
         "img": null
       },
       {
@@ -1056,7 +1056,7 @@
           "Joseph Shine case"
         ],
         "a": 0,
-        "e": "Maneka Gandhi case (1978) established that procedure under Art 21 must be just, fair and reasonable.",
+        "e": "Correct answer: A. Maneka Gandhi case — Maneka Gandhi case, 1978",
         "img": null
       },
       {
@@ -1068,7 +1068,7 @@
           "1980"
         ],
         "a": 1,
-        "e": "Golaknath judgment was delivered in 1967.",
+        "e": "Correct answer: B. 1967",
         "img": null
       },
       {
@@ -1080,11 +1080,11 @@
           "2002"
         ],
         "a": 2,
-        "e": "Vishaka guidelines were issued in 1997.",
+        "e": "Correct answer: C. 1997",
         "img": null
       },
       {
-        "q": "In which year was the Electoral Bonds Scheme struck down?",
+        "q": "In which year was the Electoral Bonds Scheme struck down by the Supreme Court?",
         "o": [
           "2017",
           "2018",
@@ -1092,7 +1092,7 @@
           "2024"
         ],
         "a": 3,
-        "e": "Electoral Bonds Scheme was struck down in 2024.",
+        "e": "Correct answer: D. 2024",
         "img": null
       },
       {
@@ -1104,7 +1104,7 @@
           "2015"
         ],
         "a": 0,
-        "e": "SC permitted sub-classification within SCs in 2024.",
+        "e": "Correct answer: A. 2024",
         "img": null
       },
       {
@@ -1116,7 +1116,7 @@
           "Navtej Johar"
         ],
         "a": 1,
-        "e": "Shayara Bano case (2017) declared instant triple talaq invalid.",
+        "e": "Correct answer: B. Shayara Bano — Shayara Bano, 2017",
         "img": null
       },
       {
@@ -1128,7 +1128,7 @@
           "S.R. Bommai"
         ],
         "a": 2,
-        "e": "Navtej Singh Johar case (2018) decriminalized consensual same-sex relations.",
+        "e": "Correct answer: C. Navtej Singh Johar — Navtej Singh Johar, 2018",
         "img": null
       },
       {
@@ -1140,7 +1140,7 @@
           "December 2023"
         ],
         "a": 3,
-        "e": "SC upheld abrogation of Article 370 in December 2023.",
+        "e": "Correct answer: D. December 2023",
         "img": null
       },
       {
@@ -1152,7 +1152,7 @@
           "1978"
         ],
         "a": 0,
-        "e": "Shankari Prasad judgment was delivered in 1951.",
+        "e": "Correct answer: A. 1951",
         "img": null
       },
       {
@@ -1164,7 +1164,7 @@
           "SEBI"
         ],
         "a": 1,
-        "e": "CPI (Combined) is compiled by NSO (MoSPI).",
+        "e": "Correct answer: B. National Statistical Office (NSO)",
         "img": null
       },
       {
@@ -1176,11 +1176,11 @@
           "Finance Commission"
         ],
         "a": 2,
-        "e": "WPI is compiled by the Office of Economic Adviser (DPIIT).",
+        "e": "Correct answer: C. Office of Economic Adviser",
         "img": null
       },
       {
-        "q": "What was India's inflation target for the 2021-26 framework?",
+        "q": "What was India's inflation target for the 2021–26 framework mentioned in the notes?",
         "o": [
           "2% ± 1%",
           "6% ± 2%",
@@ -1188,7 +1188,7 @@
           "4% ± 2%"
         ],
         "a": 3,
-        "e": "India's inflation target is 4% ± 2% (2-6%).",
+        "e": "Correct answer: D. 4% ± 2%",
         "img": null
       },
       {
@@ -1200,7 +1200,7 @@
           "Ten"
         ],
         "a": 0,
-        "e": "MPC has 6 members.",
+        "e": "Correct answer: A. Six",
         "img": null
       },
       {
@@ -1212,7 +1212,7 @@
           "Finance Secretary"
         ],
         "a": 1,
-        "e": "RBI Governor has the casting vote in MPC.",
+        "e": "Correct answer: B. RBI Governor",
         "img": null
       },
       {
@@ -1224,7 +1224,7 @@
           "Healthcare and housing"
         ],
         "a": 2,
-        "e": "Core inflation excludes food and fuel.",
+        "e": "Correct answer: C. Food and fuel",
         "img": null
       },
       {
@@ -1236,7 +1236,7 @@
           "Stagflation"
         ],
         "a": 3,
-        "e": "Stagflation = inflation + stagnation + unemployment.",
+        "e": "Correct answer: D. Stagflation",
         "img": null
       },
       {
@@ -1248,7 +1248,7 @@
           "Savers"
         ],
         "a": 0,
-        "e": "Debtors benefit from inflation as they repay with cheaper money.",
+        "e": "Correct answer: A. Debtors",
         "img": null
       },
       {
@@ -1260,7 +1260,7 @@
           "SEBI"
         ],
         "a": 1,
-        "e": "CPI-IW is compiled by Labour Bureau.",
+        "e": "Correct answer: B. Labour Bureau",
         "img": null
       },
       {
@@ -1272,7 +1272,7 @@
           "Taxation and investment"
         ],
         "a": 2,
-        "e": "Phillips Curve shows inverse relationship between inflation and unemployment.",
+        "e": "Correct answer: C. Inflation and unemployment",
         "img": null
       },
       {
@@ -1284,7 +1284,7 @@
           "Services"
         ],
         "a": 3,
-        "e": "WPI excludes services.",
+        "e": "Correct answer: D. Services",
         "img": null
       },
       {
@@ -1296,7 +1296,7 @@
           "2020"
         ],
         "a": 0,
-        "e": "RBI Act was amended in 2016 to introduce inflation targeting.",
+        "e": "Correct answer: A. 2016",
         "img": null
       },
       {
@@ -1308,7 +1308,7 @@
           "New York"
         ],
         "a": 1,
-        "e": "UNFCCC Secretariat is in Bonn, Germany.",
+        "e": "Correct answer: B. Bonn — Bonn, Germany",
         "img": null
       },
       {
@@ -1320,7 +1320,7 @@
           "Glasgow Summit, 2021"
         ],
         "a": 2,
-        "e": "CBDR principle is associated with Rio Earth Summit, 1992.",
+        "e": "Correct answer: C. Rio Earth Summit, 1992",
         "img": null
       },
       {
@@ -1332,7 +1332,7 @@
           "2005"
         ],
         "a": 3,
-        "e": "Kyoto Protocol entered into force in 2005.",
+        "e": "Correct answer: D. 2005",
         "img": null
       },
       {
@@ -1344,7 +1344,7 @@
           "Below 3°C only"
         ],
         "a": 0,
-        "e": "Paris Agreement aims to hold warming well below 2°C, pursuing 1.5°C.",
+        "e": "Correct answer: A. Well below 2°C, pursuing efforts to limit warming to 1.5°C",
         "img": null
       },
       {
@@ -1356,7 +1356,7 @@
           "COP29"
         ],
         "a": 1,
-        "e": "Loss and Damage Fund was established at COP27.",
+        "e": "Correct answer: B. COP27",
         "img": null
       },
       {
@@ -1368,7 +1368,7 @@
           "COP29, Baku"
         ],
         "a": 2,
-        "e": "First Global Stocktake was concluded at COP28, Dubai.",
+        "e": "Correct answer: C. COP28, Dubai",
         "img": null
       },
       {
@@ -1380,7 +1380,7 @@
           "COP29"
         ],
         "a": 3,
-        "e": "NCQG of $300 billion/yr was adopted at COP29, Baku.",
+        "e": "Correct answer: D. COP29 — COP29, Baku",
         "img": null
       },
       {
@@ -1392,7 +1392,7 @@
           "Paris, France"
         ],
         "a": 0,
-        "e": "COP30 was held in Belém, Brazil.",
+        "e": "Correct answer: A. Belém, Brazil",
         "img": null
       },
       {
@@ -1404,7 +1404,7 @@
           "COP30"
         ],
         "a": 1,
-        "e": "India announced Panchamrit at COP26, Glasgow.",
+        "e": "Correct answer: B. COP26 — COP26, Glasgow",
         "img": null
       },
       {
@@ -1416,7 +1416,7 @@
           "2005"
         ],
         "a": 2,
-        "e": "IPCC was established in 1988.",
+        "e": "Correct answer: C. 1988",
         "img": null
       },
       {
@@ -1428,7 +1428,7 @@
           "2 October 2016"
         ],
         "a": 3,
-        "e": "India ratified Paris Agreement on 2 October 2016.",
+        "e": "Correct answer: D. 2 October 2016",
         "img": null
       },
       {
@@ -1440,7 +1440,7 @@
           "Vienna Convention"
         ],
         "a": 0,
-        "e": "CDM is associated with Kyoto Protocol.",
+        "e": "Correct answer: A. Kyoto Protocol",
         "img": null
       },
       {
@@ -1452,7 +1452,7 @@
           "3 × 10¹⁰ m/s"
         ],
         "a": 1,
-        "e": "Speed of light in vacuum is c = 3 × 10⁸ m/s.",
+        "e": "Correct answer: B. 3 × 10⁸ m/s",
         "img": null
       },
       {
@@ -1464,7 +1464,7 @@
           "1 minute 30 seconds"
         ],
         "a": 2,
-        "e": "Sunlight takes about 8 minutes 20 seconds to reach Earth.",
+        "e": "Correct answer: C. 8 minutes 20 seconds",
         "img": null
       },
       {
@@ -1476,7 +1476,7 @@
           "Concave mirror"
         ],
         "a": 3,
-        "e": "Concave mirror is used as a shaving mirror.",
+        "e": "Correct answer: D. Concave mirror",
         "img": null
       },
       {
@@ -1488,7 +1488,7 @@
           "Parabolic mirror"
         ],
         "a": 0,
-        "e": "Convex mirror is used as a rear-view mirror.",
+        "e": "Correct answer: A. Convex mirror",
         "img": null
       },
       {
@@ -1500,7 +1500,7 @@
           "Interference"
         ],
         "a": 1,
-        "e": "Optical fibres work on total internal reflection.",
+        "e": "Correct answer: B. Total internal reflection",
         "img": null
       },
       {
@@ -1512,7 +1512,7 @@
           "Newton"
         ],
         "a": 2,
-        "e": "Power of a lens is measured in dioptre.",
+        "e": "Correct answer: C. Dioptre",
         "img": null
       },
       {
@@ -1524,7 +1524,7 @@
           "Concave lens"
         ],
         "a": 3,
-        "e": "Concave lens is used to correct myopia.",
+        "e": "Correct answer: D. Concave lens",
         "img": null
       },
       {
@@ -1536,7 +1536,7 @@
           "Cylindrical lens"
         ],
         "a": 0,
-        "e": "Convex lens is used to correct hypermetropia.",
+        "e": "Correct answer: A. Convex lens",
         "img": null
       },
       {
@@ -1548,7 +1548,7 @@
           "It is covered by the iris"
         ],
         "a": 1,
-        "e": "Blind spot has no photoreceptors.",
+        "e": "Correct answer: B. It has no photoreceptors",
         "img": null
       },
       {
@@ -1560,7 +1560,7 @@
           "Iris cells"
         ],
         "a": 2,
-        "e": "Rods are responsible for vision in dim light.",
+        "e": "Correct answer: C. Rods",
         "img": null
       },
       {
@@ -1572,7 +1572,7 @@
           "Red"
         ],
         "a": 3,
-        "e": "Red light is scattered the least.",
+        "e": "Correct answer: D. Red",
         "img": null
       },
       {
@@ -1584,7 +1584,7 @@
           "Polarization of light"
         ],
         "a": 0,
-        "e": "Sky appears blue due to Rayleigh scattering.",
+        "e": "Correct answer: A. Scattering of light",
         "img": null
       },
       {
@@ -1596,7 +1596,7 @@
           "Stationary nature"
         ],
         "a": 1,
-        "e": "Polarization demonstrates transverse nature of light waves.",
+        "e": "Correct answer: B. Transverse nature",
         "img": null
       },
       {
@@ -1608,7 +1608,433 @@
           "Galileo Galilei"
         ],
         "a": 2,
-        "e": "Theodore Maiman developed the first working laser in 1960.",
+        "e": "Correct answer: C. Theodore Maiman",
+        "img": null
+      }
+    ]
+  },
+  "quiz4": {
+    "title": "General Knowledge — Set 4 (TEST GK 11)",
+    "subtitle": "35 Verified Questions from TEST GK 11.pdf",
+    "questions": [
+      {
+        "q": "Who was the Governor of Himachal Pradesh on 25 January 1971 when it became a full state?",
+        "o": [
+          "S. Chakravarti",
+          "Hokishe Sema",
+          "Prabodh Chandra",
+          "Ashoknath Banerji"
+        ],
+        "a": 0,
+        "e": "Correct answer: A. S. Chakravarti",
+        "img": null
+      },
+      {
+        "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence. Her sister arrived at the crime scene completely unexpectedly.",
+        "o": [
+          "once and for all",
+          "off and on",
+          "hand in glove",
+          "out of the blue"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. out of the blue",
+        "img": null
+      },
+      {
+        "q": "Based on the alphabetical order, three of the following four are alike in a certain way and thus form a group. Which is the one that does not belong to that group?",
+        "o": [
+          "HFGY",
+          "NLHE",
+          "GEAX",
+          "ECYV"
+        ],
+        "a": 0,
+        "e": "Correct answer: A. HFGY",
+        "img": null
+      },
+      {
+        "q": "What do banks do with the major portion of the deposits they receive from the public?",
+        "o": [
+          "Pay salaries to their staff",
+          "Extend loans",
+          "Keep it as cash in their vaults",
+          "Invest in the stock market"
+        ],
+        "a": 1,
+        "e": "Correct answer: B. Extend loans",
+        "img": null
+      },
+      {
+        "q": "On the eve of Republic Day 2026, which award was conferred on astronaut Shubhanshu Shukla?",
+        "o": [
+          "Shaurya Chakra",
+          "Padma Shri",
+          "Ashoka Chakra",
+          "Param Vir Chakra"
+        ],
+        "a": 2,
+        "e": "Correct answer: C. Ashoka Chakra",
+        "img": null
+      },
+      {
+        "q": "दिये गये वाक्य के किस भाग में त्रुटि है? उत्तराखंड में मंत्रियों का निवास-स्थल वैभव और विलाष से परिपूर्ण था।",
+        "o": [
+          "उत्तराखंड में",
+          "वैभव और विलाष से",
+          "मंत्रियों का निवास-स्थल",
+          "परिपूर्ण था।"
+        ],
+        "a": 1,
+        "e": "Correct answer: B. वैभव और विलाष से — शुद्ध शब्द: विलास",
+        "img": null
+      },
+      {
+        "q": "As per the Himachal Pradesh Economic Survey 2024-25, what was the Per Capita Income (PCI) at current prices for FY 2024-25 in Himachal Pradesh?",
+        "o": [
+          "₹2,75,354",
+          "₹2,45,800",
+          "₹2,35,000",
+          "₹2,57,212"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. ₹2,57,212",
+        "img": null
+      },
+      {
+        "q": "G, H, I, J, K, and L are sitting around a circular table facing the center. I sits to the immediate right of J. H sits second to the left of L. K sits to the immediate right of L. Who is sitting second to the left of I?",
+        "o": [
+          "G",
+          "I",
+          "J",
+          "K"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. K",
+        "img": null
+      },
+      {
+        "q": "Under the Himachal Pradesh Official Language Act, 1975, which language was declared as the official language of the state?",
+        "o": [
+          "Hindi",
+          "Pahari",
+          "Urdu",
+          "Sanskrit"
+        ],
+        "a": 0,
+        "e": "Correct answer: A. Hindi",
+        "img": null
+      },
+      {
+        "q": "Choose the most suitable option and complete the sentence. She was running _____ when they called her back.",
+        "o": [
+          "soon",
+          "upstairs",
+          "very",
+          "glowingly"
+        ],
+        "a": 1,
+        "e": "Correct answer: B. upstairs",
+        "img": null
+      },
+      {
+        "q": "Also known as Newtonian mechanics, which branch of physics deals with the motion of macroscopic objects under the influence of forces?",
+        "o": [
+          "Classical mechanics",
+          "Relativistic mechanics",
+          "Statistical mechanics",
+          "Quantum mechanics"
+        ],
+        "a": 0,
+        "e": "Correct answer: A. Classical mechanics",
+        "img": null
+      },
+      {
+        "q": "The Tsarap Chu Conservation Reserve, notified as India's largest conservation reserve in 2025, is located in which specific valley of Himachal Pradesh?",
+        "o": [
+          "Spiti Valley",
+          "Kangra Valley",
+          "Kinnaur Valley",
+          "Kullu Valley"
+        ],
+        "a": 0,
+        "e": "Correct answer: A. Spiti Valley",
+        "img": null
+      },
+      {
+        "q": "Refer to the following letter series and answer the question that follows. (Left) F Z I U K J Q D H M C X O E N L P G B E A (Right) How many such vowels are there, each of which is immediately preceded by a consonant and also immediately followed by a vowel?",
+        "o": [
+          "Three",
+          "One",
+          "Two",
+          "None"
+        ],
+        "a": 0,
+        "e": "Correct answer: A. Three",
+        "img": null
+      },
+      {
+        "q": "Which of the following is an example of a genetic disorder?",
+        "o": [
+          "Tuberculosis",
+          "Malaria",
+          "Typhoid",
+          "Hemophilia"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. Hemophilia",
+        "img": null
+      },
+      {
+        "q": "Which of the following interests does the State seek to promote under Article 46 of the Indian Constitution?",
+        "o": [
+          "Political and cultural",
+          "Legal and administrative",
+          "Educational and economic",
+          "Religious and social"
+        ],
+        "a": 2,
+        "e": "Correct answer: C. Educational and economic",
+        "img": null
+      },
+      {
+        "q": "'नब्ज पहचानना' मुहावरे का क्या अर्थ है?",
+        "o": [
+          "बस में होना",
+          "स्वभाव जानना",
+          "जल्दी मरने वाला",
+          "घबरा जाना"
+        ],
+        "a": 1,
+        "e": "Correct answer: B. स्वभाव जानना",
+        "img": null
+      },
+      {
+        "q": "Identify the antonym of 'generous' in the sentence. Although Tom was undeniably affluent, his deeply entrenched parsimonious nature rendered him utterly incapable of substantial charity.",
+        "o": [
+          "substantial",
+          "parsimonious",
+          "affluent",
+          "entrenched"
+        ],
+        "a": 1,
+        "e": "Correct answer: B. parsimonious",
+        "img": null
+      },
+      {
+        "q": "Which country will host the COP31 summit in 2026?",
+        "o": [
+          "Turkey",
+          "Qatar",
+          "New Zealand",
+          "Iran"
+        ],
+        "a": 0,
+        "e": "Correct answer: A. Turkey",
+        "img": null
+      },
+      {
+        "q": "What was the immediate cause that triggered the First War of Independence in 1857?",
+        "o": [
+          "The introduction of the new Enfield rifle cartridges allegedly greased with cow and pig fat",
+          "The reduction of allowances and privileges granted to Indian sepoys in the Bengal Army",
+          "The annexation of Awadh under the Doctrine of Lapse policy of the British",
+          "The heavy land-revenue assessments imposed on peasants across North India"
+        ],
+        "a": 0,
+        "e": "Correct answer: A. The introduction of the new Enfield rifle cartridges allegedly greased with cow and pig fat",
+        "img": null
+      },
+      {
+        "q": "Which among the following organizations owns and operates the Koldam Hydroelectric Power Project in Himachal Pradesh?",
+        "o": [
+          "Satluj Jal Vidyut Nigam Limited",
+          "National Hydroelectric Power Corporation Limited",
+          "Himachal Pradesh State Electricity Board",
+          "National Thermal Power Corporation Limited"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. National Thermal Power Corporation Limited — National Thermal Power Corporation Limited (NTPC)",
+        "img": null
+      },
+      {
+        "q": "Why does the context caution against calling every government with elections a democracy?",
+        "o": [
+          "Because democracy is about rulers only.",
+          "Because all governments want to be called democracies.",
+          "Because not all elections are truly democratic or fair.",
+          "Because elections are always manipulated."
+        ],
+        "a": 2,
+        "e": "Correct answer: C. Because not all elections are truly democratic or fair.",
+        "img": null
+      },
+      {
+        "q": "In a major boost to India's biodiversity conservation efforts, the National Biodiversity Authority has released ₹38.36 crore to the forest department of which state in November 2025?",
+        "o": [
+          "Maharashtra Forest Department",
+          "Andhra Pradesh Forest Department",
+          "Telangana Forest Department",
+          "Kerala Forest Department"
+        ],
+        "a": 1,
+        "e": "Correct answer: B. Andhra Pradesh Forest Department",
+        "img": null
+      },
+      {
+        "q": "In the term pH used to express the acidity or basicity of a solution, what does the letter 'p' denote?",
+        "o": [
+          "Negative logarithm",
+          "Power of hydrogen",
+          "Partial pressure",
+          "Potential of hydrogen"
+        ],
+        "a": 1,
+        "e": "Correct answer: B. Power of hydrogen — Correct answer as per PDF",
+        "img": null
+      },
+      {
+        "q": "Announced in 2025, India's first Quantum Valley Tech Park is being built in which city?",
+        "o": [
+          "Bengaluru",
+          "Hyderabad",
+          "Pune",
+          "Amaravati"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. Amaravati",
+        "img": null
+      },
+      {
+        "q": "Choose the correct one-word substitute for the underlined segment. The committee dismissed the proposal as based on assumptions rather than verified evidence.",
+        "o": [
+          "conclusiveness",
+          "empiricism",
+          "objectivity",
+          "speculation"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. speculation",
+        "img": null
+      },
+      {
+        "q": "Bhilai Steel Plant was set up with the help of which country or union of nations (republics)?",
+        "o": [
+          "USA",
+          "Germany",
+          "Japan",
+          "USSR"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. USSR",
+        "img": null
+      },
+      {
+        "q": "'काठ का उल्लू' मुहावरे का सही अर्थ होगा -",
+        "o": [
+          "विपत्ति में पड़ना",
+          "सुनने के लिए प्रस्तुत होना",
+          "अपमान जनक बात सुनकर सन्न रह जाना",
+          "महामूर्ख होना"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. महामूर्ख होना",
+        "img": null
+      },
+      {
+        "q": "Refer to the following letter series and answer the question that follows. (Left) J Q E N H U R A D S M O K P V G T Z X F W (Right) How many such consonants are there, each of which is immediately preceded by a vowel and immediately followed by a vowel?",
+        "o": [
+          "None",
+          "One",
+          "Three",
+          "Two"
+        ],
+        "a": 1,
+        "e": "Correct answer: B. One",
+        "img": null
+      },
+      {
+        "q": "निम्नलिखित वाक्य में रिक्त स्थान की पूर्ति कीजिए। दीवार में ______ गाड़ देने की आवश्यकता है।",
+        "o": [
+          "एक वस्तु",
+          "एक रस",
+          "एक कील",
+          "एक पंख"
+        ],
+        "a": 2,
+        "e": "Correct answer: C. एक कील",
+        "img": null
+      },
+      {
+        "q": "In a certain code language, A + B means 'A is the mother of B'. A - B means 'A is the brother of B'. A × B means 'A is the wife of B'. A % B means 'A is the father of B'. A # B means 'A is the daughter of B'. Based on the above, how is Tz related to Ne if 'Tz # Eb % Mt # Lv # Ne'?",
+        "o": [
+          "Mother's father",
+          "Daughter's daughter",
+          "Sister",
+          "Father's mother"
+        ],
+        "a": 1,
+        "e": "Correct answer: B. Daughter's daughter — Answer as per PDF",
+        "img": null
+      },
+      {
+        "q": "Select the most appropriate option to complete the given sentence. Have you ever stood atop ______ mountain peak?",
+        "o": [
+          "the",
+          "an",
+          "No article needed",
+          "a"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. a",
+        "img": null
+      },
+      {
+        "q": "Which two types of goods dominated the international market in Indian textiles before the age of machine industries?",
+        "o": [
+          "Synthetic fibers and silk",
+          "Silk and cotton",
+          "Linen and wool",
+          "Jute and wool"
+        ],
+        "a": 1,
+        "e": "Correct answer: B. Silk and cotton",
+        "img": null
+      },
+      {
+        "q": "The Government of India launched the Project Tiger initiative in which of the following years?",
+        "o": [
+          "1990",
+          "1985",
+          "1973",
+          "1980"
+        ],
+        "a": 2,
+        "e": "Correct answer: C. 1973",
+        "img": null
+      },
+      {
+        "q": "In September 2025, the Union Cabinet approved the Department of Scientific and Industrial Research (DSIR) Scheme on \"Capacity Building and Human Resource Development\" aimed at strengthening research capacity and human resource development. Which of the following is the implementing agency of this scheme?",
+        "o": [
+          "Indian Council of Medical Research (ICMR)",
+          "University Grants Commission (UGC)",
+          "Council of Scientific and Industrial Research (CSIR)",
+          "National Council of Educational Research and Training (NCERT)"
+        ],
+        "a": 2,
+        "e": "Correct answer: C. Council of Scientific and Industrial Research (CSIR)",
+        "img": null
+      },
+      {
+        "q": "\"वह खाना ......\" रिक्त स्थान की पूर्ति उचित क्रिया से करें।",
+        "o": [
+          "ख रही हैं।",
+          "खा रही हो।",
+          "खाना चाहिए।",
+          "खा रही है।"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. खा रही है।",
         "img": null
       }
     ]
@@ -1626,7 +2052,7 @@
           "N"
         ],
         "a": 0,
-        "e": "बैठने की व्यवस्था के अनुसार P के दाएं दूसरे स्थान पर L बैठा है।",
+        "e": "Correct answer: A. L",
         "img": null
       },
       {
@@ -1638,23 +2064,23 @@
           "पंजाब"
         ],
         "a": 2,
-        "e": "हिमाचल प्रदेश के दक्षिण में हरियाणा स्थित है।",
+        "e": "Correct answer: C. हरियाणा",
         "img": null
       },
       {
-        "q": "Which statement is INCORRECT about MRI?",
+        "q": "Which of the following statements is INCORRECT about MRI?",
         "o": [
-          "MRI machine generates strong magnetic field aligning hydrogen atoms",
-          "Currents along nerve cells produce magnetic fields",
-          "MRI stands for Magnetic Range Imaging",
-          "Magnetic field inside body forms basis for images"
+          "The MRI machine generates a strong magnetic field, aligning hydrogen atoms in the body.",
+          "Currents that travel along the nerve cells in our body produce magnetic fields.",
+          "MRI stands for Magnetic Range Imaging.",
+          "The magnetic field inside the body forms the basis of obtaining the images of different body parts."
         ],
         "a": 2,
-        "e": "MRI stands for Magnetic Resonance Imaging, not Magnetic Range Imaging.",
+        "e": "Correct answer: C. MRI stands for Magnetic Range Imaging. — Actual full form: Magnetic Resonance Imaging",
         "img": null
       },
       {
-        "q": "अक्षर, संख्या और प्रतीक श्रृंखला: (बाएं) R P 3 V # 2 S J 8 H C W 9 K 6 N & 4 Y F * G D Q (दाएं). सभी संख्याएं हटाने पर दाईं ओर से आठवां?",
+        "q": "निम्नलिखित अक्षर, संख्या और प्रतीक श्रृंखला का संदर्भ लीजिए और प्रश्न का उत्तर दीजिए। (बाएं) R P 3 V # 2 S J 8 H C W 9 K 6 N & 4 Y F * G D Q (दाएं) यदि श्रृंखला से सभी संख्याएं हटा दी जाएं, तो निम्नलिखित में से कौन-सा दाईं ओर से आठवां होगा?",
         "o": [
           "&",
           "%",
@@ -1662,11 +2088,11 @@
           "N"
         ],
         "a": 3,
-        "e": "संख्याएं हटाने के बाद दाईं ओर से आठवां अक्षर N है।",
+        "e": "Correct answer: D. N",
         "img": null
       },
       {
-        "q": "In 2025 SDG Report, India's rank among 167 countries on SDG Index?",
+        "q": "In the 2025 edition of the Sustainable Development Report, what rank did India achieve among 167 countries on the SDG Index?",
         "o": [
           "90th",
           "85th",
@@ -1674,11 +2100,11 @@
           "102nd"
         ],
         "a": 2,
-        "e": "India achieved 99th rank.",
+        "e": "Correct answer: C. 99th",
         "img": null
       },
       {
-        "q": "'वे किताब ......' रिक्त स्थान की पूर्ति उचित क्रिया से करें।",
+        "q": "\"वे किताब ......\" रिक्त स्थान की पूर्ति उचित क्रिया से करें।",
         "o": [
           "पढ़ते हैं।",
           "पढ़ता हूं।",
@@ -1686,11 +2112,11 @@
           "देखता है।"
         ],
         "a": 0,
-        "e": "सही उत्तर है 'पढ़ते हैं।'",
+        "e": "Correct answer: A. पढ़ते हैं।",
         "img": null
       },
       {
-        "q": "National Sports Policy (NSP) 2025 replaces which previous policy?",
+        "q": "The National Sports Policy (NSP) 2025 replaces which previous sports policy of India?",
         "o": [
           "National Sports Policy 2015",
           "National Sports Policy 2001",
@@ -1698,11 +2124,11 @@
           "National Sports Policy 1995"
         ],
         "a": 1,
-        "e": "NSP 2025 replaces NSP 2001.",
+        "e": "Correct answer: B. National Sports Policy 2001",
         "img": null
       },
       {
-        "q": "हिमाचल प्रदेश विधानसभा की अधिकतम सदस्य संख्या?",
+        "q": "हिमाचल प्रदेश विधानसभा की अधिकतम सदस्य संख्या कितनी है?",
         "o": [
           "65 सदस्य",
           "60 सदस्य",
@@ -1710,11 +2136,11 @@
           "70 सदस्य"
         ],
         "a": 2,
-        "e": "HP विधानसभा की अधिकतम सदस्य संख्या 68 है।",
+        "e": "Correct answer: C. 68 सदस्य",
         "img": null
       },
       {
-        "q": "Which is NOT a function of bank loan?",
+        "q": "Which of the following is NOT a function of bank loan?",
         "o": [
           "Collecting government taxes",
           "Earning interest",
@@ -1722,11 +2148,11 @@
           "Promoting investment"
         ],
         "a": 0,
-        "e": "Collecting government taxes is not a function of bank loans.",
+        "e": "Correct answer: A. Collecting government taxes",
         "img": null
       },
       {
-        "q": "F is mother of E. E is father of D. D is brother of B. B is sister of C. How is F related to B?",
+        "q": "F is the mother of E. E is the father of D. D is the brother of B. B is the sister of C. How is F related to B?",
         "o": [
           "Mother",
           "Father's Mother",
@@ -1734,7 +2160,7 @@
           "Sister"
         ],
         "a": 1,
-        "e": "F is E's mother, E is D's father, D is B's brother → F is B's paternal grandmother.",
+        "e": "Correct answer: B. Father's Mother",
         "img": null
       },
       {
@@ -1746,7 +2172,7 @@
           "अत्यधिक अंतर होने को प्रदर्शित करना"
         ],
         "a": 3,
-        "e": "यह लोकोक्ति अत्यधिक अंतर को प्रदर्शित करती है।",
+        "e": "Correct answer: D. अत्यधिक अंतर होने को प्रदर्शित करना",
         "img": null
       },
       {
@@ -1758,7 +2184,7 @@
           "राजस्थान"
         ],
         "a": 1,
-        "e": "नवंबर 2025 में गुजरात में उपभोक्ता भावना सूचकांक उच्चतम था।",
+        "e": "Correct answer: B. गुजरात",
         "img": null
       },
       {
@@ -1770,11 +2196,11 @@
           "1954"
         ],
         "a": 2,
-        "e": "HP attained full statehood in 1971.",
+        "e": "Correct answer: C. 1971",
         "img": null
       },
       {
-        "q": "तीन अंकों वाली पांच संख्याएं: 741 756 789 725 719. सबसे बड़ी संख्या के दूसरे अंक को सबसे छोटी संख्या के तीसरे अंक में जोड़ने पर परिणाम कितना प्राप्त होगा?",
+        "q": "यह प्रश्न नीचे दी गई तीन अंकों वाली पांच संख्याओं पर आधारित है। (बाएं) 741 756 789 725 719 (दाएं) उदाहरण: 697 – पहला अंक = 6, दूसरा अंक = 9 और तीसरा अंक = 7. सबसे बड़ी संख्या के दूसरे अंक को सबसे छोटी संख्या के तीसरे अंक में जोड़ने पर परिणाम कितना प्राप्त होगा?",
         "o": [
           "17",
           "18",
@@ -1782,7 +2208,7 @@
           "20"
         ],
         "a": 0,
-        "e": "सबसे बड़ी = 789, दूसरा अंक = 8. सबसे छोटी = 719, तीसरा अंक = 9. 8+9 = 17.",
+        "e": "Correct answer: A. 17",
         "img": null
       },
       {
@@ -1794,7 +2220,7 @@
           "असहाय की सहायता ईश्वर करते हैं"
         ],
         "a": 3,
-        "e": "इस लोकोक्ति का अर्थ है असहाय की सहायता ईश्वर करते हैं।",
+        "e": "Correct answer: D. असहाय की सहायता ईश्वर करते हैं",
         "img": null
       },
       {
@@ -1806,11 +2232,11 @@
           "कांगड़ा और मंडी"
         ],
         "a": 2,
-        "e": "चंबा और सिरमौर ने सबसे कम रैंक हासिल की है।",
+        "e": "Correct answer: C. चंबा और सिरमौर",
         "img": null
       },
       {
-        "q": "'पगड़ी उछालना' मुहावरे का क्या अर्थ?",
+        "q": "'पगड़ी उछालना' मुहावरे का क्या अर्थ है?",
         "o": [
           "बेइज्जत करना",
           "स्वभाव जानना",
@@ -1818,7 +2244,7 @@
           "भाग जाना"
         ],
         "a": 0,
-        "e": "“पगड़ी उछालना” का अर्थ है बेइज्जत करना।",
+        "e": "Correct answer: A. बेइज्जत करना",
         "img": null
       },
       {
@@ -1830,11 +2256,11 @@
           "KMAB"
         ],
         "a": 2,
-        "e": "Following same logic, BEST → JMAB.",
+        "e": "Correct answer: C. JMAB",
         "img": null
       },
       {
-        "q": "Read the sentence carefully. Replace the underlined expression with the most appropriate one-word substitution.",
+        "q": "Read the sentence carefully. Replace the underlined expression with the most appropriate one-word substitution. In philosophy and literature, a statement that appears to contradict itself but may actually be true is often used to provoke deeper reflection rather than an immediate conclusion.",
         "o": [
           "irony",
           "paradox",
@@ -1842,7 +2268,7 @@
           "hyperbole"
         ],
         "a": 1,
-        "e": "“Paradox” is a statement that appears contradictory but may be true.",
+        "e": "Correct answer: B. paradox",
         "img": null
       },
       {
@@ -1854,11 +2280,11 @@
           "बफर"
         ],
         "a": 2,
-        "e": "जल में घुलनशील क्षारक को क्षार कहते हैं।",
+        "e": "Correct answer: C. क्षार",
         "img": null
       },
       {
-        "q": "Choose the correct antonym of the underlined word.",
+        "q": "Choose the correct antonym of the underlined word. The leader's speech adopted a/an conciliatory tone to ease tensions between opposing groups.",
         "o": [
           "dissenting",
           "accusatory",
@@ -1866,11 +2292,11 @@
           "flattering"
         ],
         "a": 1,
-        "e": "“Accusatory” is the antonym of conciliatory.",
+        "e": "Correct answer: B. accusatory",
         "img": null
       },
       {
-        "q": "Which Act received the President's assent and was notified in the Gazette in August 2025, banning online real-money games in India?",
+        "q": "Which of the following Acts received the President's assent and was notified in the Gazette in August 2025, banning online real-money games in India?",
         "o": [
           "Digital Gaming Regulation Act, 2025",
           "Information Technology (Online Gaming) Act, 2025",
@@ -1878,7 +2304,7 @@
           "Promotion & Regulation of Online Gaming Act, 2025"
         ],
         "a": 3,
-        "e": "Promotion & Regulation of Online Gaming Act, 2025.",
+        "e": "Correct answer: D. Promotion & Regulation of Online Gaming Act, 2025",
         "img": null
       },
       {
@@ -1890,7 +2316,7 @@
           "भारत निर्वाचन आयोग"
         ],
         "a": 1,
-        "e": "राज्य विधानमंडल को यह अधिकार है।",
+        "e": "Correct answer: B. राज्य विधानमंडल",
         "img": null
       },
       {
@@ -1902,7 +2328,7 @@
           "सनाए ताकाइची (Sanae Takaichi)"
         ],
         "a": 1,
-        "e": "Masako Nozawa is Voice of Goku and received Person of Cultural Merit.",
+        "e": "Correct answer: B. मसाको नोजावा (Masako Nozawa)",
         "img": null
       },
       {
@@ -1914,7 +2340,7 @@
           "सीमेंट उद्योग"
         ],
         "a": 0,
-        "e": "Sheet mica mainly used in electrical and electronics industry.",
+        "e": "Correct answer: A. विद्युत और इलेक्ट्रॉनिक उद्योग",
         "img": null
       },
       {
@@ -1926,11 +2352,11 @@
           "Both my manager as well as my team leader have approved the proposal, allowing us to begin the project without any further delay and move forward confidently."
         ],
         "a": 2,
-        "e": "“Both my manager and my team leader have approved...” is correct.",
+        "e": "Correct answer: C. Both my manager and my team leader have approved the proposal, allowing us to begin the project without any further delay and move forward confidently.",
         "img": null
       },
       {
-        "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence.",
+        "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence. He tried hard to maintain a relationship with her.",
         "o": [
           "threw a fit",
           "took to task",
@@ -1938,7 +2364,7 @@
           "took pains"
         ],
         "a": 3,
-        "e": "“Took pains” means tried hard.",
+        "e": "Correct answer: D. took pains",
         "img": null
       },
       {
@@ -1950,19 +2376,19 @@
           "जमशेदजी टाटा (Jamsetji Tata)"
         ],
         "a": 3,
-        "e": "जमशेदजी टाटा ने TISCO की स्थापना की।",
+        "e": "Correct answer: D. जमशेदजी टाटा (Jamsetji Tata)",
         "img": null
       },
       {
         "q": "आपदा प्रबंधक के लिए एक प्रमुख कौशल, अग्र-सक्रिय योजना बनाना है। ब्रुंटलैंड आयोग की रिपोर्ट (1987) ने 'संधारणीय विकास' का पथ समर्थन किया था। यह संकल्पना आपदा प्रबंधन के मूल सिद्धांत के साथ किस प्रकार मेल खाती है?",
         "o": [
           "यह दीर्घकालिक पर्यावरणीय चिंताओं की तुलना में तात्कालिक आर्थिक विकास को प्राथमिकता देती है।",
-          "यह ऐसे विकास को बढ़ावा देती है जो भावी पीढ़ियों की क्षमता से समझौता किए बिना वर्तमान आवश्यकताओं को पूरा करती है।",
+          "यह ऐसे विकास को बढ़ावा देती है जो भावी पीढ़ियों की क्षमता से समझौता किए बिना वर्तमान आवश्यकताओं को पूरा करता है।",
           "यह आपदाओं के घटित होने के बाद ही उन पर प्रतिक्रिया करने पर फोकस करती है।",
           "यह सुझाव देती है कि किसी भी संभावित खतरे को रोकने के लिए सभी प्राकृतिक संसाधनों को अछूता छोड़ दिया जाना चाहिए।"
         ],
         "a": 1,
-        "e": "संघारणीय विकास = वर्तमान आवश्यकताओं को भावी पीढ़ियों की क्षमता से समझौता किए बिना पूरा करना।",
+        "e": "Correct answer: B. यह ऐसे विकास को बढ़ावा देती है जो भावी पीढ़ियों की क्षमता से समझौता किए बिना वर्तमान आवश्यकताओं को पूरा करता है।",
         "img": null
       },
       {
@@ -1974,7 +2400,7 @@
           "Pears"
         ],
         "a": 0,
-        "e": "Apple is the most important fruit crop of HP.",
+        "e": "Correct answer: A. Apple",
         "img": null
       },
       {
@@ -1986,7 +2412,7 @@
           "The United States"
         ],
         "a": 0,
-        "e": "Apartheid was in South Africa.",
+        "e": "Correct answer: A. South Africa",
         "img": null
       },
       {
@@ -1998,11 +2424,11 @@
           "पंजाब में नमक सत्याग्रह"
         ],
         "a": 2,
-        "e": "1930 का सविनय अवज्ञा आंदोलन दांडी नमक मार्च के साथ शुरू हुआ।",
+        "e": "Correct answer: C. दांडी नमक मार्च",
         "img": null
       },
       {
-        "q": "Fill in the blanks with the appropriate option.",
+        "q": "Fill in the blanks with the appropriate option. _____ honest police officer who had served the nation for more than two decades received _____ national award for his exceptional courage, integrity, and commitment to protecting the citizens.",
         "o": [
           "An, an",
           "An, a",
@@ -2010,7 +2436,7 @@
           "A, an"
         ],
         "a": 1,
-        "e": "An honest police officer... received a national award.",
+        "e": "Correct answer: B. An, a",
         "img": null
       },
       {
@@ -2022,11 +2448,11 @@
           "Predators"
         ],
         "a": 3,
-        "e": "Predators are biotic, not abiotic.",
+        "e": "Correct answer: D. Predators",
         "img": null
       },
       {
-        "q": "'राम .... बड़े मन लगाकर अपनी परीक्षा की तैयारी की।' रिक्त स्थान की पूर्ति उचित कारक से करें।",
+        "q": "\"राम .... बड़े मन लगाकर अपनी परीक्षा की तैयारी की।\" रिक्त स्थान की पूर्ति उचित कारक से करें।",
         "o": [
           "से",
           "को",
@@ -2034,14 +2460,14 @@
           "ने"
         ],
         "a": 3,
-        "e": "सही कारक है 'ने'।",
+        "e": "Correct answer: D. ने",
         "img": null
       }
     ]
   },
   "quiz6": {
     "title": "General Knowledge — Set 6 (TEST GK 14)",
-    "subtitle": "35 Verified Questions from TEST GK 14.pdf",
+    "subtitle": "34 Supplied Questions from TEST GK 14.pdf",
     "questions": [
       {
         "q": "Select the most appropriate option to substitute the underlined word from the given options. In the 17th century, tea gained popularity from Europe through explorers and traders.",
@@ -2052,7 +2478,7 @@
           "on"
         ],
         "a": 1,
-        "e": "Correct preposition is 'in'.",
+        "e": "Correct answer: B. in",
         "img": null
       },
       {
@@ -2064,7 +2490,7 @@
           "मुंबई"
         ],
         "a": 0,
-        "e": "क्वालकॉम का 2 nm सेमीकंडक्टर चिप शुभारंभ बेंगलुरु में किया गया।",
+        "e": "Correct answer: A. बेंगलुरु",
         "img": null
       },
       {
@@ -2076,7 +2502,7 @@
           "सोलन जिला"
         ],
         "a": 3,
-        "e": "बद्दी-बरोटीवाला-नालागढ़ सोलन जिले में स्थित है।",
+        "e": "Correct answer: D. सोलन जिला",
         "img": null
       },
       {
@@ -2088,7 +2514,7 @@
           "It is the reflection of sound"
         ],
         "a": 0,
-        "e": "Tone is a sound with single frequency.",
+        "e": "Correct answer: A. A sound with single frequency",
         "img": null
       },
       {
@@ -2100,7 +2526,7 @@
           "दक्षिण-पश्चिम मानसूनी पवनें"
         ],
         "a": 3,
-        "e": "दक्षिण-पश्चिम मानसूनी पवनें जून से सितंबर तक वर्षा लाती हैं।",
+        "e": "Correct answer: D. दक्षिण-पश्चिम मानसूनी पवनें",
         "img": null
       },
       {
@@ -2112,7 +2538,7 @@
           "Sugar industry"
         ],
         "a": 0,
-        "e": "Iron and steel industry is mineral-based.",
+        "e": "Correct answer: A. Iron and steel industry",
         "img": null
       },
       {
@@ -2124,11 +2550,11 @@
           "75%"
         ],
         "a": 0,
-        "e": "सरकारी सब्सिडी सहायता कुल पूंजी निवेश का लगभग 60% है।",
+        "e": "Correct answer: A. 60%",
         "img": null
       },
       {
-        "q": "एक निश्चित कूट भाषा में, A + B का अर्थ है कि 'A, B की माता है'. A - B का अर्थ है कि 'A, B का भाई है'. A × B का अर्थ है कि 'A, B की पत्नी है'. A % B का अर्थ है कि 'A, B का पिता है'. A # B का अर्थ है कि 'A, B की पुत्री है'. यदि 'Cj × Qe % Vt + Lu - Dn' है, तो Lu का Cj से क्या संबंध है?",
+        "q": "एक निश्चित कूट भाषा में, A + B का अर्थ है कि 'A, B की माता है'. A - B का अर्थ है कि 'A, B का भाई है'. A × B का अर्थ है कि 'A, B की पत्नी है'. A % B का अर्थ है कि 'A, B का पिता है'. A # B का अर्थ है कि 'A, B की पुत्री है'. उपरोक्त के आधार पर, यदि 'Cj × Qe % Vt + Lu - Dn' है, तो Lu का Cj से क्या संबंध है?",
         "o": [
           "पुत्री का पुत्र",
           "माता के पिता",
@@ -2136,7 +2562,7 @@
           "पुत्री की पुत्री"
         ],
         "a": 0,
-        "e": "Lu का Cj से संबंध पुत्री का पुत्र है।",
+        "e": "Correct answer: A. पुत्री का पुत्र",
         "img": null
       },
       {
@@ -2148,11 +2574,11 @@
           "John Dalton"
         ],
         "a": 1,
-        "e": "Antoine Lavoisier stated the Law of Conservation of Mass.",
+        "e": "Correct answer: B. Antoine Lavoisier",
         "img": null
       },
       {
-        "q": "Seven boxes, I, J, K, L, Q, R and S, are kept one over the other. Only three boxes are kept below S. Only two boxes are kept between S and K. Only J is kept above I. L is kept at some place below Q and at some place above R. Which box is kept at second position from the bottom?",
+        "q": "Seven boxes, I, J, K, L, Q, R and S, are kept one over the other, but not necessarily in the same order. Only three boxes are kept below S. Only two boxes are kept between S and K. Only J is kept above I. L is kept at some place below Q and at some place above R. Which box is kept at second position from the bottom?",
         "o": [
           "I",
           "S",
@@ -2160,7 +2586,7 @@
           "R"
         ],
         "a": 3,
-        "e": "R is kept at second position from the bottom.",
+        "e": "Correct answer: D. R",
         "img": null
       },
       {
@@ -2172,11 +2598,11 @@
           "सोच अपनी, आचरण जो दूसरों को रुचे।"
         ],
         "a": 3,
-        "e": "इस लोकोक्ति का अर्थ है सोच अपनी, आचरण जो दूसरों को रुचे।",
+        "e": "Correct answer: D. सोच अपनी, आचरण जो दूसरों को रुचे।",
         "img": null
       },
       {
-        "q": "Choose the correct antonym of the underlined word: The company decided to terminate his employment due to his misconduct.",
+        "q": "Choose the correct antonym of the underlined word in the sentence. The company decided to terminate his employment due to his misconduct, despite repeated warnings.",
         "o": [
           "retain",
           "evaluate",
@@ -2184,7 +2610,7 @@
           "postpone"
         ],
         "a": 0,
-        "e": "Antonym of terminate is retain.",
+        "e": "Correct answer: A. retain",
         "img": null
       },
       {
@@ -2196,11 +2622,11 @@
           "मिस्र"
         ],
         "a": 3,
-        "e": "मिस्र ने बद्र-15 क्षेत्र में प्राकृतिक गैस की नई खोज की घोषणा की थी।",
+        "e": "Correct answer: D. मिस्र",
         "img": null
       },
       {
-        "q": "'तुम्हारा चेहरा ... लाल है।' रिक्त स्थान की पूर्ति उचित क्रिया-विशेषण से करें।",
+        "q": "\"तुम्हारा चेहरा ... लाल है।\" रिक्त स्थान की पूर्ति उचित क्रिया-विशेषण से करें।",
         "o": [
           "वा",
           "बहुत",
@@ -2208,7 +2634,7 @@
           "गामा"
         ],
         "a": 1,
-        "e": "सही क्रिया-विशेषण है 'बहुत'।",
+        "e": "Correct answer: B. बहुत",
         "img": null
       },
       {
@@ -2220,11 +2646,11 @@
           "में"
         ],
         "a": 2,
-        "e": "सही कारक है 'से'।",
+        "e": "Correct answer: C. से",
         "img": null
       },
       {
-        "q": "Select the option which means the same as: The ability to control your thoughts and actions to achieve what you want to do.",
+        "q": "Select the option which means the same as the group of words given. The ability to control your thoughts and actions to achieve what you want to do.",
         "o": [
           "Willpower",
           "Wilderness",
@@ -2232,7 +2658,7 @@
           "Workmhip"
         ],
         "a": 0,
-        "e": "Willpower means ability to control thoughts and actions.",
+        "e": "Correct answer: A. Willpower",
         "img": null
       },
       {
@@ -2244,11 +2670,11 @@
           "मोटा सूती धागा"
         ],
         "a": 3,
-        "e": "शुरुआती सूती मिलें मुख्य रूप से मोटा सूती धागा उत्पादित करती थीं।",
+        "e": "Correct answer: D. मोटा सूती धागा",
         "img": null
       },
       {
-        "q": "What should come in place of '?' in the series: MPO QTS UXW YBA ?",
+        "q": "What should come in place of the '?' in the given series based on the English alphabetical order? MPO QTS UXW YBA ?",
         "o": [
           "DGI",
           "CEK",
@@ -2256,7 +2682,7 @@
           "DEG"
         ],
         "a": 2,
-        "e": "Following the pattern, the answer is CFE.",
+        "e": "Correct answer: C. CFE",
         "img": null
       },
       {
@@ -2268,7 +2694,7 @@
           "होशियारपुर"
         ],
         "a": 1,
-        "e": "डलहौजी पहले गुरदासपुर जिले का हिस्सा था।",
+        "e": "Correct answer: B. गुरदासपुर",
         "img": null
       },
       {
@@ -2280,7 +2706,7 @@
           "Efficient and Speedy Disposal through Digital Justice"
         ],
         "a": 3,
-        "e": "Theme was 'Efficient and Speedy Disposal through Digital Justice'.",
+        "e": "Correct answer: D. Efficient and Speedy Disposal through Digital Justice",
         "img": null
       },
       {
@@ -2292,7 +2718,7 @@
           "Seventh Schedule"
         ],
         "a": 3,
-        "e": "Seventh Schedule divides powers between Union and States.",
+        "e": "Correct answer: D. Seventh Schedule",
         "img": null
       },
       {
@@ -2304,19 +2730,19 @@
           "नाजुक"
         ],
         "a": 3,
-        "e": "कोमल का पर्यायवाची है 'नाजुक'।",
+        "e": "Correct answer: D. नाजुक",
         "img": null
       },
       {
         "q": "दिसंबर 2025 में, भारत और मलेशिया के बीच 'हरिमाऊ शक्ति (Harimau Shakti)' संयुक्त सैन्य अभ्यास किस भारतीय स्थान पर आयोजित किया गया था?",
         "o": [
-          "दरांग, असम",
-          "विशाखापत्तनम, आंध्र प्रदेश",
-          "सुमदो, हिमाचल प्रदेश",
-          "बीकानेर, राजस्थान"
+          "दरांग, असम (Darrang, Assam)",
+          "विशाखापत्तनम, आंध्र प्रदेश (Visakhapatnam, Andhra Pradesh)",
+          "सुमदो, हिमाचल प्रदेश (Sumdo, Himachal Pradesh)",
+          "बीकानेर, राजस्थान (Bikaner, Rajasthan)"
         ],
         "a": 3,
-        "e": "हरिमाऊ शक्ति अभ्यास बीकानेर, राजस्थान में आयोजित किया गया था।",
+        "e": "Correct answer: D. बीकानेर, राजस्थान (Bikaner, Rajasthan)",
         "img": null
       },
       {
@@ -2328,7 +2754,7 @@
           "52वां संशोधन"
         ],
         "a": 2,
-        "e": "42वें संशोधन द्वारा 'समाजवादी' और 'पंथनिरपेक्ष' शब्द जोड़े गए।",
+        "e": "Correct answer: C. 42वां संशोधन",
         "img": null
       },
       {
@@ -2340,11 +2766,11 @@
           "सार्वजनिक क्षेत्र के उद्यमों की इक्विटी का कुछ हिस्सा जनता को बेचना"
         ],
         "a": 3,
-        "e": "विनिवेश = सार्वजनिक क्षेत्र के उद्यमों की इक्विटी का कुछ हिस्सा जनता को बेचना।",
+        "e": "Correct answer: D. सार्वजनिक क्षेत्र के उद्यमों की इक्विटी का कुछ हिस्सा जनता को बेचना",
         "img": null
       },
       {
-        "q": "प्रथम भारतीय स्वतंत्रता संग्राम के दौरान किस वर्ष ब्रिटिश सेना ने दिल्ली शहर पर पुनः कब्जा कर लिया था?",
+        "q": "प्रथम भारतीय स्वतंत्रता संग्राम के दौरान किस वर्ष ब्रिटिश सेना ने दिल्ली शहर पर पुनः कब्जा कर लिया था और विद्रोही बलों को निर्णायक रूप से पराजित किया था?",
         "o": [
           "1856",
           "1857",
@@ -2352,7 +2778,7 @@
           "1855"
         ],
         "a": 1,
-        "e": "ब्रिटिश सेना ने 1857 में दिल्ली पर पुनः कब्जा कर लिया था।",
+        "e": "Correct answer: B. 1857",
         "img": null
       },
       {
@@ -2364,11 +2790,11 @@
           "भारतीय रिजर्व बैंक"
         ],
         "a": 3,
-        "e": "भारतीय रिजर्व बैंक बैंकिंग प्रणाली को विनियमित करता है।",
+        "e": "Correct answer: D. भारतीय रिजर्व बैंक",
         "img": null
       },
       {
-        "q": "The element Phosphorus (P) is necessary for the synthesis of which high-energy molecule?",
+        "q": "The element Phosphorus (P) is necessary for the synthesis of which high-energy molecule, often called the cell's energy currency?",
         "o": [
           "Starch",
           "ATP",
@@ -2376,11 +2802,11 @@
           "Lipid"
         ],
         "a": 1,
-        "e": "Phosphorus is necessary for synthesis of ATP.",
+        "e": "Correct answer: B. ATP",
         "img": null
       },
       {
-        "q": "Choose the most suitable idiom to replace: The investigative report revealed the true, often unpleasant, facts about the corporation's illegal activities.",
+        "q": "Choose the most suitable idiom from the options provided to replace the segment underlined without altering the sentence's meaning. The investigative report revealed the true, often unpleasant, facts about the corporation's illegal activities.",
         "o": [
           "swept under the rug",
           "blew the lid off",
@@ -2388,11 +2814,11 @@
           "beat around the bush"
         ],
         "a": 1,
-        "e": "“Blew the lid off” means revealed the true facts.",
+        "e": "Correct answer: B. blew the lid off",
         "img": null
       },
       {
-        "q": "Refer to series: (Left) 2 5 7 8 3 4 9 7 1 7 6 5 3 2 9 4 7 3 6 8 5 1 6 7 9 9 3 (Right). How many such even digits are there each of which is immediately followed by an odd digit and also immediately preceded by an odd digit?",
+        "q": "Refer to the following series and answer the question that follows. All numbers are single-digit numbers. Counting to be done from left to right only. (Left) 2 5 7 8 3 4 9 7 1 7 6 5 3 2 9 4 7 3 6 8 5 1 6 7 9 9 3 (Right) How many such even digits are there each of which is immediately followed by an odd digit and also immediately preceded by an odd digit?",
         "o": [
           "Three",
           "Two",
@@ -2400,11 +2826,11 @@
           "One"
         ],
         "a": 2,
-        "e": "More than three such even digits exist.",
+        "e": "Correct answer: C. More than three",
         "img": null
       },
       {
-        "q": "If you were given __________ choice, what would you choose to do right now?",
+        "q": "Select the most appropriate option to complete the given sentence. If you were given __________ choice, what would you choose to do right now?",
         "o": [
           "No article needed",
           "the",
@@ -2412,7 +2838,7 @@
           "an"
         ],
         "a": 2,
-        "e": "Correct article is 'a'.",
+        "e": "Correct answer: C. a",
         "img": null
       },
       {
@@ -2424,19 +2850,19 @@
           "जिला परिषद"
         ],
         "a": 0,
-        "e": "नगर निगम शहरी स्थानीय प्रशासन का संचालन करता है।",
+        "e": "Correct answer: A. नगर निगम",
         "img": null
       },
       {
         "q": "हिमाचल के किस हिस्से में ऊँचे पहाड़ों से घिरा होने के कारण बहुत कम वर्षा होती है?",
         "o": [
-          "कांगड़ा",
-          "शिमला",
-          "ऊना",
-          "स्पीति"
+          "कांगड़ा (Kangra)",
+          "शिमला (Shimla)",
+          "ऊना (Una)",
+          "स्पीति (Spiti)"
         ],
         "a": 3,
-        "e": "स्पीति में ऊँचे पहाड़ों से घिरा होने के कारण बहुत कम वर्षा होती है।",
+        "e": "Correct answer: D. स्पीति (Spiti)",
         "img": null
       },
       {
@@ -2448,17 +2874,17 @@
           "प्रयास"
         ],
         "a": 2,
-        "e": "शुद्ध शब्द है 'सुरक्षित' (सुरषित गलत है)।",
+        "e": "Correct answer: C. सुरषित — शुद्ध शब्द: सुरक्षित",
         "img": null
       }
     ]
   },
   "quiz7": {
     "title": "General Knowledge — Set 7 (TEST GK 15)",
-    "subtitle": "35 Verified Questions from TEST GK 15.pdf",
+    "subtitle": "28 Supplied Questions from TEST GK 15.pdf",
     "questions": [
       {
-        "q": "Which Article of the Indian Constitution deals with the Power of President to promulgate Ordinances during recess of Parliament?",
+        "q": "Which Article of the Indian Constitution deals with the Power of President to promulgate Ordinances during recess of Parliament, contained in Chapter III (legislative powers of the President)?",
         "o": [
           "Article 52",
           "Article 54",
@@ -2466,7 +2892,7 @@
           "Article 123"
         ],
         "a": 3,
-        "e": "Article 123 deals with President's power to promulgate Ordinances.",
+        "e": "Correct answer: D. Article 123",
         "img": null
       },
       {
@@ -2478,7 +2904,7 @@
           "1 Trillion Dollars"
         ],
         "a": 3,
-        "e": "Gross FDI inflows since April 2000 = 1 Trillion Dollars.",
+        "e": "Correct answer: D. 1 Trillion Dollars",
         "img": null
       },
       {
@@ -2490,7 +2916,7 @@
           "Area between Cauvery and Periyar rivers"
         ],
         "a": 0,
-        "e": "Doab = land between Ganga and Yamuna rivers.",
+        "e": "Correct answer: A. Area between Ganga and Yamuna rivers",
         "img": null
       },
       {
@@ -2502,7 +2928,7 @@
           "Heavy monsoonal rainfall"
         ],
         "a": 0,
-        "e": "Saline lakes form due to high evaporation and low water inflow.",
+        "e": "Correct answer: A. High evaporation rates and low water inflow",
         "img": null
       },
       {
@@ -2514,11 +2940,11 @@
           "Twenty-four days"
         ],
         "a": 3,
-        "e": "Salt March took twenty-four days.",
+        "e": "Correct answer: D. Twenty-four days",
         "img": null
       },
       {
-        "q": "Inderkilla National Park is located in which district of Himachal Pradesh?",
+        "q": "Inderkilla National Park is located in which district of the Indian state of Himachal Pradesh?",
         "o": [
           "Sirmaur",
           "Kangra",
@@ -2526,11 +2952,11 @@
           "Hamirpur"
         ],
         "a": 2,
-        "e": "Inderkilla National Park is in Kullu district.",
+        "e": "Correct answer: C. Kullu",
         "img": null
       },
       {
-        "q": "Which community in Himachal Pradesh is known for transhumance, moving with their herds seasonally?",
+        "q": "Which of the following communities in Himachal Pradesh is known for transhumance, moving with their herds seasonally?",
         "o": [
           "Gaddis",
           "Rajputs",
@@ -2538,11 +2964,11 @@
           "Brahmins"
         ],
         "a": 0,
-        "e": "Gaddis community is known for transhumance.",
+        "e": "Correct answer: A. Gaddis",
         "img": null
       },
       {
-        "q": "In which year was the Panchayati Raj system in Himachal Pradesh established in statutory form?",
+        "q": "In which year was the Panchayati Raj system in Himachal Pradesh established in statutory form under the provisions of the Himachal Pradesh Panchayati Raj Act, 1952?",
         "o": [
           "1953",
           "1954",
@@ -2550,7 +2976,7 @@
           "1956"
         ],
         "a": 1,
-        "e": "Panchayati Raj system established in statutory form in 1954.",
+        "e": "Correct answer: B. 1954",
         "img": null
       },
       {
@@ -2562,11 +2988,11 @@
           "10"
         ],
         "a": 1,
-        "e": "HP has 3 administrative divisions.",
+        "e": "Correct answer: B. 3",
         "img": null
       },
       {
-        "q": "As highlighted in HP Economic Survey 2024-25, what was the approximate Worker Population Ratio (WPR) for all ages in HP in 2023-24?",
+        "q": "As highlighted in the Himachal Pradesh Economic Survey 2024-25, what was the approximate Worker Population Ratio (WPR) for all ages in Himachal Pradesh in 2023-24, based on the Periodic Labour Force Survey (PLFS) 2023–24?",
         "o": [
           "57.20%",
           "44.20%",
@@ -2574,11 +3000,11 @@
           "38.20%"
         ],
         "a": 0,
-        "e": "WPR was approximately 57.20%.",
+        "e": "Correct answer: A. 57.20%",
         "img": null
       },
       {
-        "q": "In February 2026, the Vice President of India released the coffee table book 'Atal Bihari Vajpayee: The Eternal Statesman'. Who is the author?",
+        "q": "In February 2026, the Vice President of India released the coffee table book \"Atal Bihari Vajpayee: The Eternal Statesman\". Who is the author of this book?",
         "o": [
           "Prem Prakash",
           "Kiran Desai",
@@ -2586,11 +3012,11 @@
           "Vijay Goel"
         ],
         "a": 3,
-        "e": "Vijay Goel is the author.",
+        "e": "Correct answer: D. Vijay Goel",
         "img": null
       },
       {
-        "q": "Which country won the ICC Under-19 Men's Cricket World Cup 2026 title for a record sixth time?",
+        "q": "Which country won the ICC Under-19 Men's Cricket World Cup 2026 title for a record sixth time, defeating England by 100 runs in the final held in Harare, Zimbabwe, in February 2026?",
         "o": [
           "India",
           "Pakistan",
@@ -2598,7 +3024,7 @@
           "Sri Lanka"
         ],
         "a": 0,
-        "e": "India won the ICC Under-19 Men's Cricket World Cup 2026.",
+        "e": "Correct answer: A. India",
         "img": null
       },
       {
@@ -2610,7 +3036,7 @@
           "Sundarbans"
         ],
         "a": 2,
-        "e": "New genus and species of crustacean identified at Kavaratti Lagoon.",
+        "e": "Correct answer: C. Kavaratti Lagoon",
         "img": null
       },
       {
@@ -2622,7 +3048,7 @@
           "Pedro Sánchez and Kaja Kallas"
         ],
         "a": 1,
-        "e": "Ursula von der Leyen and António Costa were invited as chief guests.",
+        "e": "Correct answer: B. Ursula von der Leyen and António Costa",
         "img": null
       },
       {
@@ -2634,11 +3060,11 @@
           "Trincomalee, Sri Lanka"
         ],
         "a": 1,
-        "e": "SLINEX-2025 was conducted at Colombo, Sri Lanka.",
+        "e": "Correct answer: B. Colombo, Sri Lanka",
         "img": null
       },
       {
-        "q": "Which part of the respiratory system is known as the 'sound box'?",
+        "q": "Which part of the respiratory system is known as the \"sound box\"?",
         "o": [
           "Pharynx",
           "Larynx",
@@ -2646,7 +3072,7 @@
           "Nasal chamber"
         ],
         "a": 1,
-        "e": "Larynx is known as the sound box.",
+        "e": "Correct answer: B. Larynx",
         "img": null
       },
       {
@@ -2658,7 +3084,7 @@
           "Haemophilia"
         ],
         "a": 0,
-        "e": "Down's syndrome results from extra chromosome 21.",
+        "e": "Correct answer: A. Down's syndrome",
         "img": null
       },
       {
@@ -2670,7 +3096,7 @@
           "Calcium carbonate"
         ],
         "a": 0,
-        "e": "Silica gel is used as support for chromatographic materials.",
+        "e": "Correct answer: A. Silica gel",
         "img": null
       },
       {
@@ -2682,7 +3108,7 @@
           "L/mol·s"
         ],
         "a": 1,
-        "e": "Unit of rate constant for first-order reaction is s⁻¹.",
+        "e": "Correct answer: B. s⁻¹",
         "img": null
       },
       {
@@ -2694,7 +3120,7 @@
           "Change in temperature to change in internal energy"
         ],
         "a": 1,
-        "e": "Heat capacity = heat supplied / change in temperature.",
+        "e": "Correct answer: B. Heat supplied to change in temperature",
         "img": null
       },
       {
@@ -2706,7 +3132,7 @@
           "Four"
         ],
         "a": 0,
-        "e": "One person sits to the right of K.",
+        "e": "Correct answer: A. One",
         "img": null
       },
       {
@@ -2718,11 +3144,11 @@
           "One"
         ],
         "a": 2,
-        "e": "ONAGERS → AEGNORS. Letters G, N remain unchanged = 2 letters.",
+        "e": "Correct answer: C. Two",
         "img": null
       },
       {
-        "q": "In a code language, 'SUMMER' is coded as PSLNGU and 'WINTER' is coded as TGMUGU. How will 'AUTUMN' be coded?",
+        "q": "In a code language, 'SUMMER' is coded as PSLNGU and 'WINTER' is coded as TGMUGU. How will 'AUTUMN' be coded in the same language?",
         "o": [
           "XQSLKB",
           "WPSLKA",
@@ -2730,11 +3156,11 @@
           "XSSVOQ"
         ],
         "a": 3,
-        "e": "Following the pattern, AUTUMN → XSSVOQ.",
+        "e": "Correct answer: D. XSSVOQ",
         "img": null
       },
       {
-        "q": "Complete the sentence: The movie, despite its star-studded cast, turned out to be ___ boring that I almost fell asleep halfway through.",
+        "q": "Complete the sentence by filling in the blank with the correct option. The movie, despite its star-studded cast, turned out to be ___ boring that I almost fell asleep halfway through.",
         "o": [
           "that",
           "so",
@@ -2742,7 +3168,7 @@
           "too"
         ],
         "a": 1,
-        "e": "Correct word is 'so'.",
+        "e": "Correct answer: B. so",
         "img": null
       },
       {
@@ -2754,11 +3180,11 @@
           "ignore the result"
         ],
         "a": 1,
-        "e": "“Face the music” = accept the consequences.",
+        "e": "Correct answer: B. accept the consequences",
         "img": null
       },
       {
-        "q": "कल पिताजी और माँ बाजार ....।",
+        "q": "मौजूद विकल्पों से रिक्त स्थान को इस तरह भरें कि वाक्य सार्थक ढंग से पूरा हो जाये। कल पिताजी और माँ बाजार ....।",
         "o": [
           "जाऊंगा",
           "जाएँगे",
@@ -2766,7 +3192,7 @@
           "जायेगी"
         ],
         "a": 1,
-        "e": "सही उत्तर है 'जाएँगे'।",
+        "e": "Correct answer: B. जाएँगे",
         "img": null
       },
       {
@@ -2778,7 +3204,7 @@
           "सुसील हैं"
         ],
         "a": 3,
-        "e": "शब्द 'सुसील' गलत है, सही है 'सुशील'।",
+        "e": "Correct answer: D. सुसील हैं — शुद्ध शब्द: सुशील",
         "img": null
       },
       {
@@ -2790,7 +3216,211 @@
           "निश्चित हो जाना"
         ],
         "a": 0,
-        "e": "‘घिग्घी बँधना’ का अर्थ है स्पष्ट बोल ना सकना।",
+        "e": "Correct answer: A. स्पष्ट बोल ना सकना",
+        "img": null
+      }
+    ]
+  },
+  "quiz8": {
+    "title": "Indian Geography — Monsoon",
+    "subtitle": "8 Verified Questions from GS ONE LINEAR Notes",
+    "questions": [
+      {
+        "q": "The word Monsoon is derived from which word?",
+        "o": [
+          "Mausim",
+          "Monos",
+          "Mistral",
+          "Nimbus"
+        ],
+        "a": 0,
+        "e": "Correct answer: A. Mausim",
+        "img": null
+      },
+      {
+        "q": "Approximately what percentage of India's annual rainfall is received from the southwest monsoon?",
+        "o": [
+          "25%",
+          "50%",
+          "75%",
+          "90%"
+        ],
+        "a": 2,
+        "e": "Correct answer: C. 75%",
+        "img": null
+      },
+      {
+        "q": "The hot and dry wind known as Loo is mainly experienced in:",
+        "o": [
+          "Southern India",
+          "Northern India",
+          "Northeastern India",
+          "Coastal Kerala"
+        ],
+        "a": 1,
+        "e": "Correct answer: B. Northern India",
+        "img": null
+      },
+      {
+        "q": "When does the southwest monsoon normally arrive in Kerala?",
+        "o": [
+          "1 May",
+          "15 May",
+          "1 July",
+          "1 June"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. 1 June",
+        "img": null
+      },
+      {
+        "q": "What is the general effect of El Niño on the Indian monsoon?",
+        "o": [
+          "Weakens the monsoon",
+          "Strengthens the monsoon",
+          "Causes snowfall throughout India",
+          "Has no effect"
+        ],
+        "a": 0,
+        "e": "Correct answer: A. Weakens the monsoon",
+        "img": null
+      },
+      {
+        "q": "Which convergence zone is associated with the monsoon trough?",
+        "o": [
+          "Polar Front",
+          "Intertropical Convergence Zone (ITCZ)",
+          "Subtropical High",
+          "Polar High"
+        ],
+        "a": 1,
+        "e": "Correct answer: B. Intertropical Convergence Zone (ITCZ)",
+        "img": null
+      },
+      {
+        "q": "Kalbaisakhi or Nor'westers are mainly associated with:",
+        "o": [
+          "Rajasthan",
+          "Punjab",
+          "Bengal",
+          "Gujarat"
+        ],
+        "a": 2,
+        "e": "Correct answer: C. Bengal",
+        "img": null
+      },
+      {
+        "q": "Blossom showers are particularly beneficial for which crop?",
+        "o": [
+          "Wheat",
+          "Rice",
+          "Cotton",
+          "Coffee"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. Coffee",
+        "img": null
+      }
+    ]
+  },
+  "quiz9": {
+    "title": "Defence & Space — Missiles of India",
+    "subtitle": "8 Verified Questions from GS ONE LINEAR Notes",
+    "questions": [
+      {
+        "q": "In which year was the Integrated Guided Missile Development Programme (IGMDP) launched?",
+        "o": [
+          "1975",
+          "1980",
+          "1983",
+          "1990"
+        ],
+        "a": 2,
+        "e": "Correct answer: C. 1983",
+        "img": null
+      },
+      {
+        "q": "BrahMos was jointly developed by which two countries?",
+        "o": [
+          "India and France",
+          "India and Russia",
+          "India and Israel",
+          "India and Japan"
+        ],
+        "a": 1,
+        "e": "Correct answer: B. India and Russia",
+        "img": null
+      },
+      {
+        "q": "Which mission was announced by India in March 2024?",
+        "o": [
+          "Mission Shakti",
+          "Mission Gaganyaan",
+          "Mission Chandrayaan",
+          "Mission Divyastra"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. Mission Divyastra",
+        "img": null
+      },
+      {
+        "q": "Who is popularly known as the Missile Woman of India?",
+        "o": [
+          "Tessy Thomas",
+          "Kalpana Chawla",
+          "Sunita Williams",
+          "Ritu Karidhal"
+        ],
+        "a": 0,
+        "e": "Correct answer: A. Tessy Thomas",
+        "img": null
+      },
+      {
+        "q": "From which country did India procure the S-400 system?",
+        "o": [
+          "France",
+          "Russia",
+          "Germany",
+          "Japan"
+        ],
+        "a": 1,
+        "e": "Correct answer: B. Russia",
+        "img": null
+      },
+      {
+        "q": "Which was the first missile developed under the IGMDP?",
+        "o": [
+          "Agni",
+          "Nag",
+          "Prithvi",
+          "Akash"
+        ],
+        "a": 2,
+        "e": "Correct answer: C. Prithvi",
+        "img": null
+      },
+      {
+        "q": "Who is popularly known as the Missile Man of India?",
+        "o": [
+          "Homi J. Bhabha",
+          "Vikram Sarabhai",
+          "C.V. Raman",
+          "Dr. A.P.J. Abdul Kalam"
+        ],
+        "a": 3,
+        "e": "Correct answer: D. Dr. A.P.J. Abdul Kalam",
+        "img": null
+      },
+      {
+        "q": "What is the full form of IGMDP?",
+        "o": [
+          "Integrated Guided Missile Development Programme",
+          "Indian General Military Development Programme",
+          "International Guided Missile Defence Programme",
+          "Integrated General Missile Defence Project"
+        ],
+        "a": 0,
+        "e": "Correct answer: A. Integrated Guided Missile Development Programme",
         "img": null
       }
     ]

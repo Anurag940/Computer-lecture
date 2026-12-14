@@ -1,250 +1,425 @@
 {
-  "title": "General Knowledge — Set 1",
-  "subtitle": "TEST GK 12.pdf — HP Achievers HPRCA PYQ",
+  "title": "General Knowledge — Set 1 (TEST GK 12)",
+  "subtitle": "35 Verified Questions from TEST GK 12.pdf",
   "questions": [
     {
-      "q": "Which milestone did Thailand's Kunlavut Vitidsarn achieve in June 2025?",
-      "o": ["Reached world No. 1 in men's singles badminton", "Won the All England Open", "Won Olympic gold in javelin", "Set a world record in mixed doubles"],
-      "a": 0,
-      "e": "On June 3, 2025, after winning the Singapore Open, Vitidsarn became the first Thai male badminton player to reach World No. 1 in men's singles.",
+      "q": "Which milestone did Thailand’s Kunlavut Vitidsarn achieve in June 2025?",
+      "o": [
+        "Became the first Thai to win the All England Open",
+        "Won Olympic gold in javelin",
+        "Set a world record in mixed doubles",
+        "Reached world No. 1 in men’s singles badminton"
+      ],
+      "a": 3,
+      "e": "Correct answer: D. Reached world No. 1 in men’s singles badminton",
       "img": null
     },
     {
       "q": "In Himachal Pradesh, the Modular Employable Skills (MES) scheme is related to:",
-      "o": ["Vocational training", "Agricultural subsidy", "Higher education", "Sports training"],
-      "a": 0,
-      "e": "MES is implemented under the central Skill Development Initiative Scheme through HP's Department of Technical Education.",
+      "o": [
+        "Agricultural subsidy",
+        "Higher education",
+        "Sports training",
+        "Vocational training"
+      ],
+      "a": 3,
+      "e": "Correct answer: D. Vocational training",
       "img": null
     },
     {
-      "q": "Nowadays, ______ focus of advertising is increasingly seen as a delicate topic.",
-      "o": ["the", "an", "a", "No article"],
-      "a": 0,
-      "e": "Use 'the' because 'focus' is made specific by 'of advertising'.",
+      "q": "Choose the correct article from the following options. Nowadays, ______ focus of advertising is increasingly seen as a delicate topic.",
+      "o": [
+        "an",
+        "the",
+        "no article",
+        "a"
+      ],
+      "a": 1,
+      "e": "Correct answer: B. the",
       "img": null
     },
     {
       "q": "What is the main source of income for banks?",
-      "o": ["The difference between interest charged on loans and interest paid on deposits", "Money received from the government", "Fees for issuing cheques", "Service charges for opening accounts"],
+      "o": [
+        "The difference between the interest charged on loans and the interest paid on deposits",
+        "The money they receive from the government",
+        "The fees they charge for issuing cheques",
+        "The service charges for opening accounts"
+      ],
       "a": 0,
-      "e": "Banks earn primarily through Net Interest Income (the spread).",
+      "e": "Correct answer: A. The difference between the interest charged on loans and the interest paid on deposits",
       "img": null
     },
     {
       "q": "'पलक लगना' मुहावरे का क्या अर्थ है?",
-      "o": ["नींद आ जाना", "बहुत तंग करना", "सहारा लेना", "शर्मिंदा होना"],
+      "o": [
+        "नींद आ जाना",
+        "बहुत तंग करना",
+        "सहारा लेना",
+        "शर्मिंदा होना"
+      ],
       "a": 0,
-      "e": "इस मुहावरे का अर्थ है नींद आ जाना।",
+      "e": "Correct answer: A. नींद आ जाना",
       "img": null
     },
     {
       "q": "Which reproductive part of flowers produces pollen?",
-      "o": ["Petal", "Pistil", "Sepal", "Stamen"],
+      "o": [
+        "Petal",
+        "Pistil",
+        "Sepal",
+        "Stamen"
+      ],
       "a": 3,
-      "e": "Stamen produces pollen.",
+      "e": "Correct answer: D. Stamen",
       "img": null
     },
     {
-      "q": "Which caused the Swadeshi movement across India in early 1900s?",
-      "o": ["Death of Bhagat Singh", "Revolt of 1857", "Assassination of Mahatma Gandhi", "Partition of Bengal"],
+      "q": "Which of the following caused the reactionary Swadeshi movement across India in the early 1900s?",
+      "o": [
+        "Death of Bhagat Singh",
+        "Revolt of 1857",
+        "Assassination of Mahatma Gandhi",
+        "Partition of Bengal"
+      ],
       "a": 3,
-      "e": "Partition of Bengal (1905) caused the Swadeshi movement.",
+      "e": "Correct answer: D. Partition of Bengal",
       "img": null
     },
     {
-      "q": "In a code language, 'SKIN' is coded as '6972' and 'DISK' as '9746'. What is the code for 'D'?",
-      "o": ["7", "4", "9", "6"],
+      "q": "In a certain code language, 'SKIN' is coded as '6972' and 'DISK' is coded as '9746'. What is the code for 'D' in that language?",
+      "o": [
+        "7",
+        "4",
+        "9",
+        "6"
+      ],
       "a": 1,
-      "e": "Common letters S,K,I match digits 6,9,7. Removing them from DISK (9746) leaves D = 4.",
+      "e": "Correct answer: B. 4",
       "img": null
     },
     {
-      "q": "Letter-symbol series: (Left) V \\ # E J * Y & X # W % € ) T & L # B I (Right). How many letters are immediately preceded by symbol and followed by symbol?",
-      "o": ["5", "4", "7", "6"],
+      "q": "Refer to the following letter and symbol series and answer the question. (Left) V \\ # E J * Y & X # W % € ) T & L # B I (Right) How many such letters are there, each of which is immediately preceded by a symbol and also immediately followed by a symbol?",
+      "o": [
+        "5",
+        "4",
+        "7",
+        "6"
+      ],
       "a": 0,
-      "e": "Letters between two symbols: Y (*Y&), X (&X#), W (#W%), T ()T&), L (&L#) — total 5.",
+      "e": "Correct answer: A. 5",
       "img": null
     },
     {
-      "q": "By accepting demands of employees he completed two tasks with one action.",
-      "o": ["kept his mouth shut and eyes open", "killed two birds with one stone", "kept the wolf from the door", "killed one to warn a hundred"],
+      "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence. By accepting the demands of the employees he completed two tasks with one action.",
+      "o": [
+        "kept his mouth shut and eyes open",
+        "killed two birds with one stone",
+        "kept the wolf from the door",
+        "killed one to warn a hundred"
+      ],
       "a": 1,
-      "e": "“Killed two birds with one stone” means achieving two goals with single action.",
+      "e": "Correct answer: B. killed two birds with one stone",
       "img": null
     },
     {
-      "q": "Which British system strengthened landlords' power and created social inequalities?",
-      "o": ["Subsidiary Alliance", "Ryotwari", "Zamindari", "Mahalwari"],
+      "q": "Which system introduced by the British strengthened the power of landlords and created new social inequalities?",
+      "o": [
+        "Subsidiary Alliance",
+        "Ryotwari",
+        "Zamindari",
+        "Mahalwari"
+      ],
       "a": 2,
-      "e": "Zamindari system strengthened landlords' power.",
+      "e": "Correct answer: C. Zamindari",
       "img": null
     },
     {
-      "q": "Who set a new Commonwealth Championship record from India in women's 48 kg in August 2025?",
-      "o": ["Mirabai Chanu", "Annu Rani", "Priteesmita Bhoi", "Dharmajyoti Dewghariya"],
+      "q": "Who set a new Commonwealth Championship record from India in the women's 48 kg category in August 2025?",
+      "o": [
+        "Mirabai Chanu",
+        "Annu Rani",
+        "Priteesmita Bhoi",
+        "Dharmajyoti Dewghariya"
+      ],
       "a": 0,
-      "e": "Mirabai Chanu set records in August 2025.",
+      "e": "Correct answer: A. Mirabai Chanu",
       "img": null
     },
     {
-      "q": "अपने स्वास्थ्य का ध्यान रखने के लिए मैं ............... ताजे फल खाता हूँ।",
-      "o": ["कदाचित्", "प्रतिदिन", "अलबत्ता", "इसलिए"],
+      "q": "सर्वोचित क्रिया-विशेषण शब्द से दिये गये वाक्य का रिक्त स्थान पूर्ण करें। अपने स्वास्थ्य का ध्यान रखने के लिए मैं ............... ताजे फल खाता हूँ।",
+      "o": [
+        "कदाचित्",
+        "प्रतिदिन",
+        "अलबत्ता",
+        "इसलिए"
+      ],
       "a": 1,
-      "e": "सही उत्तर है 'प्रतिदिन'।",
+      "e": "Correct answer: B. प्रतिदिन",
       "img": null
     },
     {
-      "q": "Each vowel in TEACHING changed to next letter, each consonant to previous. Second letter from left?",
-      "o": ["F", "E", "G", "B"],
+      "q": "Each vowel in the word TEACHING is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the letter immediately preceding it in the English alphabetical order. Which of the following letters will be second from the left in the new group of letters thus formed?",
+      "o": [
+        "F",
+        "E",
+        "G",
+        "B"
+      ],
       "a": 0,
-      "e": "T→S, E→F, A→B, C→B, H→G, I→J, N→M, G→F → S F B B G J M F. Second = F.",
+      "e": "Correct answer: A. F",
       "img": null
     },
     {
-      "q": "'खोदा पहाड़ निकली चुहिया' लोकोक्ति का सही अर्थ?",
-      "o": ["परिश्रम बहुत, लाभ बहुत ही थोड़ा", "अपनी सामर्थ्य से बढ़कर चाहना", "शत्रु का उपकार करना", "धीरज से काम करो"],
+      "q": "'खोदा पहाड़ निकली चुहिया' लोकोक्ति का सही अर्थ क्या होगा?",
+      "o": [
+        "परिश्रम बहुत, लाभ बहुत ही थोड़ा",
+        "अपनी सामर्थ्य से बढ़कर चाहना",
+        "शत्रु का उपकार करना",
+        "धीरज से काम करो"
+      ],
       "a": 0,
-      "e": "इस लोकोक्ति का अर्थ है परिश्रम बहुत और लाभ बहुत ही थोड़ा।",
+      "e": "Correct answer: A. परिश्रम बहुत, लाभ बहुत ही थोड़ा",
       "img": null
     },
     {
-      "q": "Ashna wore a __________ dress for school function, everyone appreciated.",
-      "o": ["stale", "stiff", "bright", "heavy"],
+      "q": "Select the most appropriate adjective to fill in the blank. Ashna wore a __________ dress for the school function, and everyone appreciated her choice.",
+      "o": [
+        "stale",
+        "stiff",
+        "bright",
+        "heavy"
+      ],
       "a": 2,
-      "e": "“Bright” fits festive school function.",
+      "e": "Correct answer: C. bright",
       "img": null
     },
     {
-      "q": "MQV : RVA :: RVA : WAF. Same pattern pair?",
-      "o": ["MCK : NDL", "RSW : STX", "GKP : LPU", "PFP : QGQ"],
+      "q": "Select the pair which follows the same pattern as that followed by the two pairs given below. MQV : RVA RVA : WAF",
+      "o": [
+        "MCK : NDL",
+        "RSW : STX",
+        "GKP : LPU",
+        "PFP : QGQ"
+      ],
       "a": 2,
-      "e": "Each letter shifts +5. GKP→LPU matches.",
+      "e": "Correct answer: C. GKP : LPU",
       "img": null
     },
     {
-      "q": "Which mobile app launched in MP in 2025 for human-elephant conflict?",
-      "o": ["Forest Watch", "Gaj Rakshak", "Project Elephant", "RakshaSetu"],
+      "q": "Which mobile application, launched in Madhya Pradesh in 2025, provides real-time tracking and alerts to help prevent human–elephant conflict?",
+      "o": [
+        "Forest Watch",
+        "Gaj Rakshak",
+        "Project Elephant",
+        "RakshaSetu"
+      ],
       "a": 1,
-      "e": "Gaj Rakshak, launched in 2025 in MP.",
+      "e": "Correct answer: B. Gaj Rakshak",
       "img": null
     },
     {
-      "q": "Sunderban delta formed by Ganga together with which river?",
-      "o": ["Luni", "Cauvery", "Brahmaputra", "Narmada"],
+      "q": "The Sunderban delta, located in the lower reaches of the Bengal region, is formed by the Ganga together with which other major river?",
+      "o": [
+        "Luni",
+        "Cauvery",
+        "Brahmaputra",
+        "Narmada"
+      ],
       "a": 2,
-      "e": "Sundarbans formed by Ganga, Brahmaputra, Meghna.",
+      "e": "Correct answer: C. Brahmaputra",
       "img": null
     },
     {
-      "q": "Lowest altitude region of Himachal Pradesh?",
-      "o": ["Dhauladhar Range", "Shivalik Range", "Pir Panjal Range", "Zanskar Range"],
+      "q": "Which is the lowest altitude region of Himachal Pradesh?",
+      "o": [
+        "Dhauladhar Range",
+        "Shivalik Range",
+        "Pir Panjal Range",
+        "Zanskar Range"
+      ],
       "a": 1,
-      "e": "Shivalik Range is lowest physiographic zone of HP.",
+      "e": "Correct answer: B. Shivalik Range",
       "img": null
     },
     {
-      "q": "Thoda dance of Himachal Pradesh mainly associated with?",
-      "o": ["Religious fasting", "Marriage rituals", "Harvesting", "Archery and martial tradition"],
+      "q": "With which activity is the Thoda dance of Himachal Pradesh mainly associated?",
+      "o": [
+        "Religious fasting",
+        "Marriage rituals",
+        "Harvesting",
+        "Archery and martial tradition"
+      ],
       "a": 3,
-      "e": "Thoda is martial art with wooden bows and arrows.",
+      "e": "Correct answer: D. Archery and martial tradition",
       "img": null
     },
     {
-      "q": "Property showing definite increase left to right across period?",
-      "o": ["Valency", "Metallic character", "Ionization energy", "Atomic radius"],
+      "q": "Across a period in the periodic table, which property shows a definite increase from left to right due to increasing effective nuclear charge?",
+      "o": [
+        "Valency",
+        "Metallic character",
+        "Ionization energy",
+        "Atomic radius"
+      ],
       "a": 2,
-      "e": "Ionization energy increases left to right.",
+      "e": "Correct answer: C. Ionization energy",
       "img": null
     },
     {
-      "q": "India's defence exports FY 2024-25 approximate value?",
-      "o": ["₹21,000 crore", "₹23,600 crore", "₹50,000 crore", "₹15,000 crore"],
+      "q": "During Financial Year 2024-25, India achieved a remarkable milestone in its defence sector. What was the approximate value of defence exports (including arms, ammunition, and military systems) recorded in that year?",
+      "o": [
+        "₹21,000 crore",
+        "₹23,600 crore",
+        "₹50,000 crore",
+        "₹15,000 crore"
+      ],
       "a": 1,
-      "e": "₹23,622 crore in FY 2024-25.",
+      "e": "Correct answer: B. ₹23,600 crore",
       "img": null
     },
     {
-      "q": "Party in uninterrupted power in West Bengal for 34 years?",
-      "o": ["CPI", "CPI-M", "CPI-ML", "INC"],
+      "q": "Which political party remained in uninterrupted power in West Bengal for 34 years?",
+      "o": [
+        "Communist Party of India (CPI)",
+        "Communist Party of India (CPI-M)",
+        "Communist Party of India (CPI-ML)",
+        "Indian National Congress (INC)"
+      ],
       "a": 1,
-      "e": "CPI-M governed West Bengal 1977-2011.",
+      "e": "Correct answer: B. Communist Party of India (CPI-M)",
       "img": null
     },
     {
-      "q": "Total seats in HP Legislative Assembly as of Feb 12, 2026?",
-      "o": ["90", "81", "60", "68"],
+      "q": "What is the total number of seats in the Himachal Pradesh Legislative Assembly as of February 12, 2026?",
+      "o": [
+        "90",
+        "81",
+        "60",
+        "68"
+      ],
       "a": 3,
-      "e": "HP Vidhan Sabha has 68 seats.",
+      "e": "Correct answer: D. 68",
       "img": null
     },
     {
-      "q": "'मोहन ... कलम ... बहुत सुंदर पत्र लिखा।' रिक्त स्थानों की पूर्ति उचित कारक से करें।",
-      "o": ["ने, से", "ने, को", "से, ने", "में, ने"],
+      "q": "\"मोहन ... कलम ... बहुत सुंदर पत्र लिखा।\" रिक्त स्थानों की पूर्ति उचित कारक से करें।",
+      "o": [
+        "ने, से",
+        "ने, को",
+        "से, ने",
+        "में, ने"
+      ],
       "a": 0,
-      "e": "सही कारक हैं 'ने' और 'से'।",
+      "e": "Correct answer: A. ने, से",
       "img": null
     },
     {
-      "q": "Action best demonstrating rehabilitation after major natural disaster?",
-      "o": ["Supplying basic food and drinking water", "Disregarding advice and acting alone", "Rebuilding homes and resettling families", "Moving residents to safety beforehand"],
+      "q": "Which of the following actions best demonstrates an effective response to rehabilitate communities after a major natural disaster?",
+      "o": [
+        "Supplying basic food and drinking water",
+        "Disregarding advice and acting alone",
+        "Rebuilding homes and resettling families",
+        "Moving residents to safety beforehand"
+      ],
       "a": 2,
-      "e": "Rehabilitation = rebuilding homes and resettling families.",
+      "e": "Correct answer: C. Rebuilding homes and resettling families",
       "img": null
     },
     {
-      "q": "Exam scheduling Q,R,S,T,U,V,W Mon-Sun. U-Tuesday, S after W, T before V, one between Q&W, two between S&V, R before T. V's day?",
-      "o": ["Saturday", "Wednesday", "Monday", "Sunday"],
+      "q": "Each of Q, R, S, T, U, V, and W has an exam on a different day of a week starting from Monday and ending on Sunday of the same week. U has an exam on Tuesday. S has an exam on the day immediately after W. T has an exam on the day immediately before V. Only one person has an exam between Q and W. Only two people have exams between S and V. R's exam is immediately before T. On which day does V have the exam?",
+      "o": [
+        "Saturday",
+        "Wednesday",
+        "Monday",
+        "Sunday"
+      ],
       "a": 3,
-      "e": "Schedule: Q-Mon, U-Tue, W-Wed, S-Thu, R-Fri, T-Sat, V-Sun. V = Sunday.",
+      "e": "Correct answer: D. Sunday",
       "img": null
     },
     {
-      "q": "'कोयले की दलाली में मुँह काला' लोकोक्ति का अर्थ?",
-      "o": ["गरज पर सबको झुकना पड़ता है।", "बिना बल प्रयोग के काम हो गया।", "अपना कर्म ही फल देता है।", "बुरों के संग से कलंक लगता है।"],
+      "q": "'कोयले की दलाली में मुँह काला' लोकोक्ति का सही अर्थ क्या होगा?",
+      "o": [
+        "गरज पर सबको झुकना पड़ता है।",
+        "बिना बल प्रयोग के काम हो गया।",
+        "अपना कर्म ही फल देता है।",
+        "बुरों के संग से कलंक लगता है।"
+      ],
       "a": 3,
-      "e": "इस लोकोक्ति का अर्थ है बुरों के संग से कलंक लगता है।",
+      "e": "Correct answer: D. बुरों के संग से कलंक लगता है।",
       "img": null
     },
     {
-      "q": "Secondary sector of Indian economy mainly includes?",
-      "o": ["Growing crops and raising livestock", "Providing services", "Manufacturing goods from raw materials", "Extracting raw materials"],
+      "q": "The secondary sector of the Indian economy mainly includes activities related to:",
+      "o": [
+        "Growing crops and raising livestock",
+        "Providing services to people and businesses",
+        "Manufacturing goods from raw materials",
+        "Extracting raw materials from nature"
+      ],
       "a": 2,
-      "e": "Secondary sector = manufacturing goods from raw materials.",
+      "e": "Correct answer: C. Manufacturing goods from raw materials",
       "img": null
     },
     {
-      "q": "Leena is too naive; believes everyone. One word substitute:",
-      "o": ["immature", "foolish", "incorrigible", "credulous"],
+      "q": "Substitute the highlighted phrase with one word. Leena is too naive to understand the implications of what was being said; rather, she is someone who easily believes everyone.",
+      "o": [
+        "immature",
+        "foolish",
+        "incorrigible",
+        "credulous"
+      ],
       "a": 3,
-      "e": "“Credulous” = believes too readily.",
+      "e": "Correct answer: D. credulous",
       "img": null
     },
     {
-      "q": "Inter-State Council established under which Article?",
-      "o": ["Article 263", "Article 265", "Article 264", "Article 262"],
+      "q": "Under which Article of the Constitution of India was the Inter-State Council established?",
+      "o": [
+        "Article 263",
+        "Article 265",
+        "Article 264",
+        "Article 262"
+      ],
       "a": 0,
-      "e": "Article 263 empowers President to establish Inter-State Council.",
+      "e": "Correct answer: A. Article 263",
       "img": null
     },
     {
-      "q": "Antonym of 'complacent' that delayed emergency preparations:",
-      "o": ["receptive", "skeptical", "proactive", "pragmatic"],
+      "q": "Choose the correct antonym of the underlined word. The agency criticised the complacent attitude that delayed emergency preparations.",
+      "o": [
+        "receptive",
+        "skeptical",
+        "proactive",
+        "pragmatic"
+      ],
       "a": 2,
-      "e": "“Proactive” = taking initiative in advance = antonym of complacent.",
+      "e": "Correct answer: C. proactive",
       "img": null
     },
     {
-      "q": "River primarily used for hydroelectric power in Himachal Pradesh?",
-      "o": ["Ganga", "Brahmaputra", "Narmada", "Satluj"],
+      "q": "Which of the following rivers is primarily used for hydroelectric power generation in Himachal Pradesh?",
+      "o": [
+        "Ganga",
+        "Brahmaputra",
+        "Narmada",
+        "Satluj"
+      ],
       "a": 3,
-      "e": "Satluj basin holds HP's highest hydropower potential.",
+      "e": "Correct answer: D. Satluj",
       "img": null
     },
     {
-      "q": "Magnetic inclination (dip) maximum (90°) at?",
-      "o": ["magnetic poles", "magnetic equator", "Tropic of Cancer", "Tropic of Capricorn"],
+      "q": "The magnetic inclination (or magnetic dip) is maximum (90°) at _______.",
+      "o": [
+        "magnetic poles",
+        "the magnetic equator",
+        "the Tropic of Capricorn",
+        "the Tropic of Cancer"
+      ],
       "a": 0,
-      "e": "At magnetic poles dip is 90° (maximum).",
+      "e": "Correct answer: A. magnetic poles",
       "img": null
     }
   ]
