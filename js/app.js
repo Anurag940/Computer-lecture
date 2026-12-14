@@ -131,16 +131,34 @@ function updateSoundVib(){
 function renderHome(){
   const list = document.getElementById('quiz-list');
   list.innerHTML = '';
-  Object.entries(QUIZZES).forEach(([id,q])=>{
-    const el = document.createElement('button');
-    el.className = 'quiz-btn';
-    el.innerHTML = `
-      <span class="count">${q.questions.length} Q</span>
-      <div class="quiz-title">${escapeHtml(q.title)}</div>
-      <span class="sub">${escapeHtml(q.subtitle||'')}</span>
-    `;
-    el.onclick = ()=>startQuiz(id);
-    list.appendChild(el);
+
+  // Group quizzes by section
+  const sections = {};
+  Object.entries(QUIZZES).forEach(([id, q])=>{
+    const sec = q.section || 'General';
+    if(!sections[sec]) sections[sec] = { title: q.section_title || sec, quizzes: [] };
+    sections[sec].quizzes.push([id, q]);
+  });
+
+  Object.entries(sections).forEach(([secKey, secData]) => {
+    // Section header
+    const sectionHeader = document.createElement('div');
+    sectionHeader.className = 'section-header';
+    sectionHeader.textContent = secData.title;
+    list.appendChild(sectionHeader);
+
+    // Quiz buttons for this section
+    secData.quizzes.forEach(([id, q]) => {
+      const el = document.createElement('button');
+      el.className = 'quiz-btn';
+      el.innerHTML = `
+        <span class="count">${q.questions.length} Q</span>
+        <div class="quiz-title">${escapeHtml(q.title)}</div>
+        <span class="sub">${escapeHtml(q.subtitle||'')}</span>
+      `;
+      el.onclick = ()=>startQuiz(id);
+      list.appendChild(el);
+    });
   });
   showSection('home');
   window.scrollTo(0,0);
@@ -262,7 +280,7 @@ function submitAnswer(){
     vibrate([60,20,60]);
   }
   const expl = document.getElementById('explainer');
-  expl.innerHTML = `<b class="t">${sel===correct?'Correct':'Incorrect'}</b> ${escapeHtml(q.e)}`;
+  expl.innerHTML = `<b class="t">${sel===correct?'Correct':'Incorrect'}</b> ${renderHtml(q.e)}`;
   expl.style.display = 'block';
   requestAnimationFrame(()=>expl.classList.add('show'));
   document.getElementById('next-btn').textContent = 'Next Question';

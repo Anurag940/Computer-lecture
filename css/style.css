@@ -151,6 +151,18 @@ body{
   box-shadow:var(--shadow);
 }
 
+/* ---------- Section Header ---------- */
+.section-header{
+  padding:16px 16px 8px 16px;
+  font-size:15px;
+  font-weight:800;
+  color:var(--accent);
+  letter-spacing:0.5px;
+  text-transform:uppercase;
+  border-bottom:1px solid var(--line);
+  margin-bottom:8px;
+}
+
 /* ---------- Home / Quiz Selector ---------- */
 .quiz-title{ font-size:20px; font-weight:800; margin:0 0 6px; letter-spacing:-0.3px; }
 .quiz-sub{ color:var(--muted); font-size:14px; margin:0 0 18px; }
