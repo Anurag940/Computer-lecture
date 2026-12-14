@@ -116,8 +116,7 @@
         "Open source",
         "Licensed",
         "Proprietary",
-        "More than one of the above",
-        "None of the above"
+        "More than one of the above"
       ],
       "a": 0,
       "e": "Open source software allows viewing, modifying and redistributing source code.",
@@ -585,8 +584,7 @@
         "Damage data",
         "Damage program",
         "Clone itself",
-        "More than one of the above",
-        "None of the above"
+        "More than one of the above"
       ],
       "a": 2,
       "e": "A computer virus has the essential ability to clone itself.",

@@ -2,8 +2,6 @@
   "quiz1": {
     "title": "General Knowledge — Set 1 (TEST GK 12)",
     "subtitle": "35 Verified Questions from TEST GK 12.pdf",
-    "section": "GK",
-    "section_title": "General Knowledge",
     "questions": [
       {
         "q": "Which milestone did Thailand’s Kunlavut Vitidsarn achieve in June 2025?",
@@ -425,13 +423,13 @@
         "e": "Correct answer: A. magnetic poles",
         "img": null
       }
-    ]
+    ],
+    "section": "GK",
+    "section_title": "General Knowledge"
   },
   "quiz2": {
     "title": "Ancient/Medieval History & Art & Culture",
     "subtitle": "Harappan, Mughal Architecture & Classical Dances",
-    "section": "GK",
-    "section_title": "General Knowledge",
     "questions": [
       {
         "q": "Which is the largest Harappan civilization site in India?",
@@ -865,13 +863,13 @@
         "e": "Correct answer: A. Sattriya",
         "img": null
       }
-    ]
+    ],
+    "section": "GK",
+    "section_title": "General Knowledge"
   },
   "quiz3": {
     "title": "Indian Polity, Economy & Environment",
     "subtitle": "Fundamental Rights, Judgments, Inflation, UNFCCC & Optics",
-    "section": "GK",
-    "section_title": "General Knowledge",
     "questions": [
       {
         "q": "Fundamental Rights are contained in which part of the Indian Constitution?",
@@ -1617,13 +1615,13 @@
         "e": "Correct answer: C. Theodore Maiman",
         "img": null
       }
-    ]
+    ],
+    "section": "GK",
+    "section_title": "General Knowledge"
   },
   "quiz4": {
     "title": "General Knowledge — Set 4 (TEST GK 11)",
     "subtitle": "35 Verified Questions from TEST GK 11.pdf",
-    "section": "GK",
-    "section_title": "General Knowledge",
     "questions": [
       {
         "q": "Who was the Governor of Himachal Pradesh on 25 January 1971 when it became a full state?",
@@ -2045,13 +2043,13 @@
         "e": "Correct answer: D. खा रही है।",
         "img": null
       }
-    ]
+    ],
+    "section": "GK",
+    "section_title": "General Knowledge"
   },
   "quiz5": {
     "title": "General Knowledge — Set 5 (TEST GK 13)",
     "subtitle": "35 Verified Questions from TEST GK 13.pdf",
-    "section": "GK",
-    "section_title": "General Knowledge",
     "questions": [
       {
         "q": "L, M, N, O, P और Q एक गोल मेज के परितः उसके केंद्र की ओर अभिमुख होकर बैठे हैं। O, L के दाएं तीसरे स्थान पर बैठा है। Q, M के बाएं ठीक पड़ोस में बैठा है। N, Q के बाएं दूसरे स्थान पर बैठा है। P, O के दाएं ठीक पड़ोस में बैठा है। P के दाएं दूसरे स्थान पर कौन बैठा है?",
@@ -2473,13 +2471,13 @@
         "e": "Correct answer: D. ने",
         "img": null
       }
-    ]
+    ],
+    "section": "GK",
+    "section_title": "General Knowledge"
   },
   "quiz6": {
     "title": "General Knowledge — Set 6 (TEST GK 14)",
     "subtitle": "34 Supplied Questions from TEST GK 14.pdf",
-    "section": "GK",
-    "section_title": "General Knowledge",
     "questions": [
       {
         "q": "Select the most appropriate option to substitute the underlined word from the given options. In the 17th century, tea gained popularity <u>from</u> Europe through explorers and traders.",
@@ -2889,13 +2887,13 @@
         "e": "Correct answer: C. सुरषित — शुद्ध शब्द: सुरक्षित",
         "img": null
       }
-    ]
+    ],
+    "section": "GK",
+    "section_title": "General Knowledge"
   },
   "quiz7": {
     "title": "General Knowledge — Set 7 (TEST GK 15)",
     "subtitle": "28 Supplied Questions from TEST GK 15.pdf",
-    "section": "GK",
-    "section_title": "General Knowledge",
     "questions": [
       {
         "q": "Which Article of the Indian Constitution deals with the Power of President to promulgate Ordinances during recess of Parliament, contained in Chapter III (legislative powers of the President)?",
@@ -3233,13 +3231,13 @@
         "e": "Correct answer: A. स्पष्ट बोल ना सकना",
         "img": null
       }
-    ]
+    ],
+    "section": "GK",
+    "section_title": "General Knowledge"
   },
   "quiz8": {
     "title": "Indian Geography — Monsoon",
     "subtitle": "8 Verified Questions from GS ONE LINEAR Notes",
-    "section": "GK",
-    "section_title": "General Knowledge",
     "questions": [
       {
         "q": "The word Monsoon is derived from which word?",
@@ -3337,13 +3335,13 @@
         "e": "Correct answer: D. Coffee",
         "img": null
       }
-    ]
+    ],
+    "section": "GK",
+    "section_title": "General Knowledge"
   },
   "quiz9": {
     "title": "Defence & Space — Missiles of India",
     "subtitle": "8 Verified Questions from GS ONE LINEAR Notes",
-    "section": "GK",
-    "section_title": "General Knowledge",
     "questions": [
       {
         "q": "In which year was the Integrated Guided Missile Development Programme (IGMDP) launched?",
@@ -3441,13 +3439,13 @@
         "e": "Correct answer: A. Integrated Guided Missile Development Programme",
         "img": null
       }
-    ]
+    ],
+    "section": "GK",
+    "section_title": "General Knowledge"
   },
   "quiz10": {
     "title": "Society, Law & Ethics — Set 10",
     "subtitle": "Cyber Law, IPR, E-Waste & Digital Security",
-    "section": "Computer",
-    "section_title": "Society, Law & Ethics",
     "questions": [
       {
         "q": "Which of the following is/are the open-source software(s)?\nI. PHP\nII. Apache",
@@ -3563,8 +3561,7 @@
           "Open source",
           "Licensed",
           "Proprietary",
-          "More than one of the above",
-          "None of the above"
+          "More than one of the above"
         ],
         "a": 0,
         "e": "Open source software allows viewing, modifying and redistributing source code.",
@@ -4032,8 +4029,7 @@
           "Damage data",
           "Damage program",
           "Clone itself",
-          "More than one of the above",
-          "None of the above"
+          "More than one of the above"
         ],
         "a": 2,
         "e": "A computer virus has the essential ability to clone itself.",
@@ -4241,6 +4237,112 @@
         ],
         "a": 0,
         "e": "The release of persistent organic pollutants (POPs) and toxic fumes like dioxins is the primary concern.",
+        "img": null
+      }
+    ],
+    "section": "Computer",
+    "section_title": "Society, Law & Ethics"
+  },
+  "quiz11": {
+    "title": "Computer Science — Linked List",
+    "subtitle": "Data Structures — Linked List Concepts",
+    "section": "Computer",
+    "section_title": "Computer Science",
+    "questions": [
+      {
+        "q": "Linked List is a _____ data structure.",
+        "o": [
+          "Linear",
+          "Non-linear",
+          "Virtual",
+          "Imaginary"
+        ],
+        "a": 0,
+        "e": "Linked List is a linear data structure.",
+        "img": null
+      },
+      {
+        "q": "If the recursive approach of linear search is used to search a key in a linked list of n elements, then what are the time and space complexities to search an element in a linked list?",
+        "o": [
+          "Time Complexity = O(n), Space Complexity = O(1)",
+          "Time Complexity = O(1), Space Complexity = O(1)",
+          "Time Complexity = O(1), Space Complexity = O(n)",
+          "Time Complexity = O(n), Space Complexity = O(n)"
+        ],
+        "a": 3,
+        "e": "Recursive linear search takes O(n) time and O(n) space due to recursion stack.",
+        "img": null
+      },
+      {
+        "q": "Which of the following is an advantage of the linked list over an array?",
+        "o": [
+          "A linked list takes less storage to store n elements as compared to an array.",
+          "A linked list takes less time to access the iᵗʰ element as compared to an array.",
+          "Inserting an element at the beginning of the linked list takes less time as compared to an array.",
+          "Inserting an element as the last element of the linked list takes less time as compared to an array."
+        ],
+        "a": 2,
+        "e": "Inserting at the beginning of a linked list is O(1) vs O(n) for an array due to shifting.",
+        "img": null
+      },
+      {
+        "q": "What is the value of ((Start → Next) → Next) → Info in the given list? Start → [125] → [140] → [128] → [130] → NULL",
+        "o": [
+          "125",
+          "140",
+          "128",
+          "130"
+        ],
+        "a": 2,
+        "e": "Start → Next = 140, → Next = 128, so Info = 128.",
+        "img": null
+      },
+      {
+        "q": "Consider a singly linked list containing n elements in which A is the address of the starting node of the linked list. If we first convert the linked list to an array, then sort the array elements, and then create a new linked list from the elements of the sorted array, what is the number of operations required to traverse the linked list and store its data values in an additional array before applying sorting?",
+        "o": [
+          "O(n log n)",
+          "O(log n)",
+          "O(n)",
+          "O(n²)"
+        ],
+        "a": 2,
+        "e": "Traversing n nodes and storing data values takes O(n) operations.",
+        "img": null
+      },
+      {
+        "q": "Which of the following statements is/are true?\nP: The size of a linked list can grow and shrink dynamically during runtime based on the operations performed.\nQ: Unlike arrays, linked lists allow for constant-time access to elements by index.\nR: The dynamic nature of linked lists means that memory for nodes is allocated only when necessary, leading to better space utilisation.",
+        "o": [
+          "P, Q, R",
+          "Only P and Q",
+          "Only P and R",
+          "Only P"
+        ],
+        "a": 2,
+        "e": "P is true (dynamic size). Q is false (linked list access is O(n)). R is true (dynamic allocation).",
+        "img": null
+      },
+      {
+        "q": "Consider the given memory representation of a singly linked list where Start points to the address of the starting node of the linked list, which is in memory location 0.\n\nMemory Location | Item Value | Pointer to Next Element\n0               | A          | 4\n1               | E          | 3\n2               | B          | NULL\n3               | X          | 2\n4               | C          | 1\n\nIf you traverse all the elements from the given linked list, then which of the following is the correct order?",
+        "o": [
+          "A, B, C, E, X",
+          "A, E, B, X, C",
+          "A, C, X, E, B",
+          "A, C, E, X, B"
+        ],
+        "a": 3,
+        "e": "Start at 0(A) → 4(C) → 1(E) → 3(X) → 2(B) → NULL. Order: A, C, E, X, B.",
+        "img": null
+      },
+      {
+        "q": "What is the primary advantage of a doubly linked list over a singly linked list?",
+        "o": [
+          "It has faster insertion and deletion operations.",
+          "It is easier to implement.",
+          "It uses less memory.",
+          "It allows traversal in both directions."
+        ],
+        "a": 3,
+        "e": "Doubly linked list has prev and next pointers, allowing bidirectional traversal.",
         "img": null
       }
     ]
