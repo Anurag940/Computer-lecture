@@ -240,12 +240,11 @@ body{
   white-space:pre-wrap;
 }
 .q-img{
-  width:100%;
-  max-height:240px;
-  object-fit:cover;
+  max-width:100%;
+  height:auto;
   border-radius:10px;
   border:1px solid var(--line);
-  background:#1a1a1a;
+  background:#ffffff;
   margin:0 0 14px;
   display:block;
 }
@@ -335,6 +334,8 @@ body{
   animation:slideUp 0.25s ease both;
 }
 .explainer.show{ display:block; }
+.explainer > div{ white-space:pre-line; }
+.explainer .q-img{ margin:12px 0 0; }
 .explainer b.t{
   color:var(--accent);
   text-transform:uppercase;

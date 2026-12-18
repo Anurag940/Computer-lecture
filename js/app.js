@@ -92,6 +92,9 @@ function escapeHtml(t){
 function renderHtml(t){
   return escapeHtml(t).replace(/&lt;u&gt;/g,'<u>').replace(/&lt;\/u&gt;/g,'</u>');
 }
+function renderImage(src, alt){
+  return src ? `<img src="${escapeHtml(src)}" class="q-img" alt="${escapeHtml(alt)}">` : '';
+}
 function optionLetter(index){
   return String.fromCharCode(65 + index);
 }
@@ -218,6 +221,10 @@ function startQuiz(id){
       a: ansPos,
       e: x.e||'',
       img: x.img||null,
+      imgAlt: x.imgAlt || 'Question diagram',
+      explanationImg: x.explanationImg,
+      explanationImgAlt: x.explanationImgAlt || 'Explanation diagram',
+      lang: x.lang || 'en',
       selected: null,
       submitted: false
     };
@@ -236,16 +243,13 @@ function renderQuestion(){
   const st = state;
   const q = st.questions[st.index];
   document.getElementById('q-progress').textContent = `Question ${st.index+1} of ${st.questions.length}`;
-  document.getElementById('q-text').innerHTML = renderHtml(q.q);
+  const questionText = document.getElementById('q-text');
+  questionText.lang = q.lang;
+  questionText.innerHTML = renderHtml(q.q);
   const imgWrap = document.getElementById('q-img-wrap');
-  if(q.img){
-    imgWrap.innerHTML = `<img src="${escapeHtml(q.img)}" class="q-img" alt="question image">`;
-    imgWrap.style.display = 'block';
-  } else {
-    imgWrap.style.display = 'none';
-    imgWrap.innerHTML = '';
-  }
+  imgWrap.innerHTML = renderImage(q.img, q.imgAlt);
   const optsWrap = document.getElementById('options');
+  optsWrap.lang = q.lang;
   optsWrap.innerHTML = '';
   q.o.forEach((opt,i)=>{
     const el = document.createElement('label');
@@ -302,7 +306,8 @@ function renderFeedback(q){
   const explanation = q.e.replace(/^Correct answer: [A-Z]\./, `Correct answer: ${optionLetter(q.a)}.`);
   const expl = document.getElementById('explainer');
   const verdict = q.selected === q.a ? 'Correct' : 'Incorrect';
-  expl.innerHTML = `<b class="t">${verdict}</b>${renderHtml(explanation)}`;
+  expl.innerHTML = `<b class="t">${verdict}</b>
+    <div lang="${escapeHtml(q.lang)}">${renderHtml(explanation)}${renderImage(q.explanationImg, q.explanationImgAlt)}</div>`;
   expl.classList.add('show');
   document.getElementById('next-btn').textContent =
     state.index === state.questions.length - 1 ? 'See Results' : 'Next Question';

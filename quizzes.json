@@ -4334,5 +4334,1112 @@
         "img": null
       }
     ]
+  },
+  "quiz12": {
+    "title": "General Knowledge - TEST GK 17",
+    "subtitle": "General knowledge, reasoning, English, and Hindi",
+    "section": "GK",
+    "section_title": "General Knowledge",
+    "questions": [
+      {
+        "q": "Which Constitutional Amendment inserted Part IX into the Constitution of India and gave constitutional status to Panchayati Raj institutions?",
+        "o": [
+          "73rd Amendment Act, 1992",
+          "52nd Amendment Act, 1985",
+          "86th Amendment Act, 2002",
+          "74th Amendment Act, 1992"
+        ],
+        "a": 0,
+        "e": "The 73rd Amendment added Part IX and the Eleventh Schedule, which deal with Panchayats.",
+        "img": null
+      },
+      {
+        "q": "Which change to industrial licensing did the New Industrial Policy of 1991 introduce?",
+        "o": [
+          "Abolition of industrial licensing for most industries",
+          "Extension of compulsory licensing to medium industries",
+          "Reintroduction of licensing for all private enterprises",
+          "Mandatory licensing for all foreign-invested industries"
+        ],
+        "a": 0,
+        "e": "The 1991 policy removed compulsory licensing for most industries, with exceptions for selected sectors.",
+        "img": null
+      },
+      {
+        "q": "Which of the following states practises the shifting cultivation known locally as jhum?",
+        "o": [
+          "Kerala",
+          "Nagaland",
+          "Punjab",
+          "Rajasthan"
+        ],
+        "a": 1,
+        "e": "Jhum is a form of shifting cultivation practised in Nagaland and other parts of Northeast India.",
+        "img": null
+      },
+      {
+        "q": "Where did Mahatma Gandhi conduct his first major experiment with satyagraha in India in 1917?",
+        "o": [
+          "Kheda in Gujarat",
+          "Bardoli in Gujarat",
+          "Champaran in Bihar",
+          "Ahmedabad in Gujarat"
+        ],
+        "a": 2,
+        "e": "Gandhi led the Champaran satyagraha in 1917 in support of indigo farmers.",
+        "img": null
+      },
+      {
+        "q": "Which protected area in Himachal Pradesh is an important habitat for the Western Tragopan (Jujurana)?",
+        "o": [
+          "Simbalbara Wildlife Sanctuary",
+          "Renuka Wildlife Sanctuary",
+          "Great Himalayan National Park",
+          "Pin Valley National Park"
+        ],
+        "a": 2,
+        "e": "The Western Tragopan inhabits the temperate forests of Great Himalayan National Park.",
+        "img": null
+      },
+      {
+        "q": "What subjects are most closely associated with the Kangra School of Painting in Himachal Pradesh?",
+        "o": [
+          "Military campaigns of hill rulers",
+          "Themes from the life of Radha and Krishna",
+          "Contemporary social issues",
+          "European Renaissance subjects"
+        ],
+        "a": 1,
+        "e": "Kangra paintings often depict Radha and Krishna, including scenes inspired by devotional poetry.",
+        "img": null
+      },
+      {
+        "q": "What administrative system was introduced in Kinnaur in December 1963 to strengthen district administration under the Deputy Commissioner?",
+        "o": [
+          "Panchayati Raj System",
+          "Single Line Administration",
+          "Two-Line Administration",
+          "Revenue Administration System"
+        ],
+        "a": 1,
+        "e": "Single Line Administration brought district departments under the coordination of the Deputy Commissioner.",
+        "img": null
+      },
+      {
+        "q": "Which Himachal Pradesh scheme was launched to promote self-employment, entrepreneurship, and livelihoods for local youth?",
+        "o": [
+          "Mukhyamantri Yuva Udyam Yojana",
+          "Rajiv Gandhi Swarozgaar Start-Up Yojana",
+          "Him Startup Promotion Scheme",
+          "Atmanirbhar Himachal Yojana"
+        ],
+        "a": 1,
+        "e": "The Rajiv Gandhi Swarozgaar Start-Up Yojana supports self-employment and enterprise among youth.",
+        "img": null
+      },
+      {
+        "q": "Who was appointed Festival Director of the 57th International Film Festival of India (IFFI) in Goa?",
+        "o": [
+          "Rajkumar Hirani",
+          "Sudha Murty",
+          "Anupam Kher",
+          "Ashutosh Gowariker"
+        ],
+        "a": 3,
+        "e": "The answer key identifies filmmaker Ashutosh Gowariker as the festival director.",
+        "img": null
+      },
+      {
+        "q": "Which international organization conferred the Agricola Medal on Indian Prime Minister Narendra Modi in May 2026?",
+        "o": [
+          "Food and Agriculture Organization",
+          "International Monetary Fund",
+          "World Trade Organization",
+          "Commonwealth Secretariat"
+        ],
+        "a": 0,
+        "e": "The Agricola Medal is awarded by the Food and Agriculture Organization of the United Nations.",
+        "img": null
+      },
+      {
+        "q": "What did the April 2026 Integrated Air Drop Test (IADT-02) for India's Gaganyaan programme primarily test by dropping a simulated crew module from a Chinook helicopter?",
+        "o": [
+          "Orbital docking technology",
+          "Parachute-assisted descent and recovery system",
+          "Crew escape during launch failure",
+          "Re-entry heat shield performance"
+        ],
+        "a": 1,
+        "e": "The drop tested the parachute sequence used to slow the crew module for recovery.",
+        "img": null
+      },
+      {
+        "q": "Where was the 16th BRICS Agriculture Ministers' Meeting held in 2026?",
+        "o": [
+          "New Delhi",
+          "Mumbai",
+          "Indore",
+          "Bengaluru"
+        ],
+        "a": 2,
+        "e": "The answer key identifies Indore as the host city.",
+        "img": null
+      },
+      {
+        "q": "Which group of viruses is mainly responsible for the common cold in humans?",
+        "o": [
+          "Rhinoviruses",
+          "Plasmodium",
+          "Entamoeba histolytica",
+          "Anopheles mosquito"
+        ],
+        "a": 0,
+        "e": "Rhinoviruses are a common cause of the common cold.",
+        "img": null
+      },
+      {
+        "q": "Which of the following conditions is classified as an infectious disease?",
+        "o": [
+          "Scurvy",
+          "Tuberculosis",
+          "Hypertension",
+          "Diabetes"
+        ],
+        "a": 1,
+        "e": "Tuberculosis is an infectious disease caused by bacteria.",
+        "img": null
+      },
+      {
+        "q": "The black coating commonly seen on silver articles is an example of what process?",
+        "o": [
+          "Corrosion",
+          "Galvanisation",
+          "Alloying",
+          "Crystallisation"
+        ],
+        "a": 0,
+        "e": "Silver tarnish is a form of corrosion that produces a dark layer of silver sulfide.",
+        "img": null
+      },
+      {
+        "q": "Which of the following is an example of heat transfer by conduction?",
+        "o": [
+          "Butter melting on bread in a microwave oven",
+          "Warm air circulating in a room heated by a radiator",
+          "A metal spoon becoming hot when placed in a pot of boiling water",
+          "Your face feeling warm while standing in sunlight"
+        ],
+        "a": 2,
+        "e": "Heat travels through the metal spoon by conduction.",
+        "img": null
+      },
+      {
+        "q": "A student ranks 22nd from the top and 67th from the bottom of the class. How many students are in the class?",
+        "o": [
+          "86",
+          "87",
+          "88",
+          "89"
+        ],
+        "a": 2,
+        "e": "Add the two ranks and subtract 1 because both ranks include the same student: 22 + 67 - 1 = 88.",
+        "img": null
+      },
+      {
+        "q": "Look at this series from left to right:\nW E @ G H # K L $ C Z % M & A S D * B N S Y\nIf you remove all the letters, which symbol is fifth from the right?",
+        "o": [
+          "@",
+          "#",
+          "$",
+          "%"
+        ],
+        "a": 1,
+        "e": "The remaining symbols are @, #, $, %, &, *. Counting from the right gives # in fifth place.",
+        "img": null
+      },
+      {
+        "q": "A is the mother of B, and B is the sister of C. C is the mother of E, and D is the father of E. How is E related to A?",
+        "o": [
+          "Daughter's son",
+          "Daughter's husband",
+          "Son",
+          "Father"
+        ],
+        "a": 0,
+        "e": "E is the son of A's daughter C.",
+        "img": null
+      },
+      {
+        "q": "ET11 maps to GY121, and PS6 maps to RX36. Using the same rule, what does MR14 map to?",
+        "o": [
+          "QY196",
+          "PX136",
+          "OW196",
+          "RY136"
+        ],
+        "a": 2,
+        "e": "Advance the first letter by two and the second by five, then square the number: M -> O, R -> W, and 14^2 = 196.",
+        "img": null
+      },
+      {
+        "q": "What is the total area of Himachal Pradesh in square kilometres?",
+        "o": [
+          "50,700",
+          "55,673",
+          "52,100",
+          "57,000"
+        ],
+        "a": 1,
+        "e": "Himachal Pradesh covers 55,673 square kilometres.",
+        "img": null
+      },
+      {
+        "q": "Which activity is an example of cultural tourism in Himachal Pradesh?",
+        "o": [
+          "River rafting",
+          "Bird watching",
+          "Traditional dance forms and attire",
+          "Snow trekking"
+        ],
+        "a": 2,
+        "e": "Traditional dances and clothing are part of the state's cultural heritage.",
+        "img": null
+      },
+      {
+        "q": "What is the scientific name of the pink rhododendron, the state flower of Himachal Pradesh?",
+        "o": [
+          "Rhododendron dalhousiae",
+          "Rhododendron anthopogon",
+          "Rhododendron arboreum",
+          "Rhododendron campanulatum"
+        ],
+        "a": 3,
+        "e": "The keyed species is Rhododendron campanulatum.",
+        "img": null
+      },
+      {
+        "q": "Which approach best promotes inclusive growth by addressing regional income inequality in Himachal Pradesh?",
+        "o": [
+          "Supporting small and medium firms in weaker regions",
+          "Reducing the budget for social sector schemes",
+          "Focusing on urban infrastructure projects",
+          "Prioritizing high-tech industrial zones"
+        ],
+        "a": 0,
+        "e": "Supporting firms in weaker regions can create jobs and broaden economic opportunity there.",
+        "img": null
+      },
+      {
+        "q": "Choose the corrected sentence.\nThe task was <u>very unique</u> and unlike anything we had attempted before.",
+        "o": [
+          "The task was unique and unlike anything we had attempted before.",
+          "The task was much unique and unlike anything before.",
+          "The task was very much unique from the earlier ones.",
+          "The task was a most unique and unlike anything before."
+        ],
+        "a": 0,
+        "e": "In this usage, unique means one of a kind and needs no modifier.",
+        "img": null
+      },
+      {
+        "q": "Choose the word that best replaces the underlined word.\nShe tried her best to <u>suppress</u> her anger at the ugly outbursts of her partner.",
+        "o": [
+          "venerable",
+          "quell",
+          "bleak",
+          "erratic"
+        ],
+        "a": 1,
+        "e": "To quell anger is to subdue or suppress it.",
+        "img": null
+      },
+      {
+        "q": "The opening clause is fixed. Rearrange the remaining segments into a coherent sentence.\nAlthough the new experimental medicine showed promising results ...\n(P) in early clinical trials for treating chronic pain,\n(Q) it will require a much larger and more diverse patient group\n(R) before it can be considered a viable commercial option.\n(S) to confirm its long-term safety and efficacy",
+        "o": [
+          "Q R S P",
+          "R S P Q",
+          "Q S R P",
+          "P Q S R"
+        ],
+        "a": 3,
+        "e": "P completes the opening clause, Q starts the main clause, S gives the purpose, and R states the condition.",
+        "img": null
+      },
+      {
+        "q": "Which segment has the grammatical error?\nSheetal was exciting about the super-hit concert of her favourite artist last week in Delhi.",
+        "o": [
+          "Sheetal was exciting about",
+          "the super-hit concert",
+          "of her favourite artist",
+          "last week in Delhi."
+        ],
+        "a": 0,
+        "e": "Use \"excited\" for how Sheetal felt. \"Exciting\" would describe something causing excitement.",
+        "img": null
+      },
+      {
+        "q": "Choose the antonym of the underlined word.\nThe instructions were intentionally <u>lucid</u>, with diagrams so everyone could understand the process.",
+        "o": [
+          "vague",
+          "clear",
+          "wild",
+          "brief"
+        ],
+        "a": 0,
+        "e": "Lucid means clear and easy to understand. Vague means unclear.",
+        "img": null
+      },
+      {
+        "q": "Choose the idiom that best replaces the underlined phrase.\nShe continued talking and <u>did not pay attention</u> to what I said.",
+        "o": [
+          "beat around the bush",
+          "turned a blind eye",
+          "hit the nail on the head",
+          "kept an eye on"
+        ],
+        "a": 1,
+        "e": "To turn a blind eye is to deliberately ignore something.",
+        "img": null
+      },
+      {
+        "q": "रेखांकित वाक्यांश के लिए सार्थक शब्द क्या है?\nसड़क पर <u>तेज गति से जाने वाला</u> ट्रक लोगों के लिए खतरा बन गया।",
+        "o": [
+          "द्रुतगामी",
+          "रक्तरंजित",
+          "संश्लेषण",
+          "सव्यसाची"
+        ],
+        "a": 0,
+        "e": "द्रुतगामी का अर्थ है तेज गति से जाने वाला।",
+        "img": null,
+        "lang": "hi"
+      },
+      {
+        "q": "निम्नलिखित में से किस वाक्य में कारक संबंधी अशुद्धि है?",
+        "o": [
+          "उसने मेरे लिए किताब खरीदी।",
+          "दूध से मक्खन निकाला गया।",
+          "पेड़ को शाखाएँ हिल रही हैं।",
+          "वह खेत में काम कर रहा है।"
+        ],
+        "a": 2,
+        "e": "शाखाएँ पेड़ की हैं। सही वाक्य है, \"पेड़ की शाखाएँ हिल रही हैं।\"",
+        "img": null,
+        "lang": "hi"
+      },
+      {
+        "q": "\"मुकेश ने मिठाई और पानी खाया।\" इस वाक्य का शुद्ध रूप क्या होगा?",
+        "o": [
+          "मुकेश ने मिठाई और पानी खाए।",
+          "मुकेश ने मिठाई खाई और पानी पिया।",
+          "मुकेश ने मिठाई और पानी पिया।",
+          "मुकेश मिठाई और पानी खाया।"
+        ],
+        "a": 1,
+        "e": "मिठाई के साथ \"खाई\" और पानी के साथ \"पिया\" का प्रयोग होगा।",
+        "img": null,
+        "lang": "hi"
+      },
+      {
+        "q": "निम्नलिखित वाक्य में प्रयुक्त मुहावरे का सही अर्थ क्या है?\nयात्रा शुरू करते ही बारिश आ गई, मानो <u>सिर मुँडाते ही ओले पड़ गए</u> हों।",
+        "o": [
+          "अच्छी बातें कहकर बहकाना",
+          "लाभदायक वस्तु का खो जाना",
+          "मरने-मारने पर उतारू होना",
+          "काम शुरू होते ही बाधा आना"
+        ],
+        "a": 3,
+        "e": "इस मुहावरे का अर्थ है कि कार्य आरंभ करते ही विघ्न आ गया।",
+        "img": null,
+        "lang": "hi"
+      },
+      {
+        "q": "रेखांकित शब्द का पर्यायवाची शब्द चुनिए।\n\"<u>नदी</u>, तुम निरंतर बहते हुए भी अपने पवित्र स्वरूप को कैसे बनाए रखती हो?\"",
+        "o": [
+          "आग",
+          "नीला",
+          "तटिनी",
+          "नितिन"
+        ],
+        "a": 2,
+        "e": "तटिनी, सरिता और तरंगिणी नदी के पर्यायवाची हैं।",
+        "img": null,
+        "lang": "hi"
+      }
+    ]
+  },
+  "quiz13": {
+    "title": "General Knowledge - TEST GK 18",
+    "subtitle": "General knowledge, reasoning, English, and Hindi",
+    "section": "GK",
+    "section_title": "General Knowledge",
+    "questions": [
+      {
+        "q": "What share of seats does the 106th Constitutional Amendment Act, 2023 provide for women in India's Lok Sabha and state legislative assemblies?",
+        "o": [
+          "One-half",
+          "One-fourth",
+          "One-third",
+          "One-fifth"
+        ],
+        "a": 2,
+        "e": "The amendment provides for approximately one-third of seats to be reserved for women.",
+        "img": null
+      },
+      {
+        "q": "Which combination formed the basic technology package of India's Green Revolution?",
+        "o": [
+          "HYV seeds, tractors, and pesticides",
+          "HYV seeds, irrigation, and fertilizers",
+          "Irrigation, labour, and pesticides",
+          "HYV seeds, threshers, and banks"
+        ],
+        "a": 1,
+        "e": "The package combined high-yielding varieties with reliable irrigation and chemical fertilizers.",
+        "img": null
+      },
+      {
+        "q": "Which of the following is the largest river basin in India?",
+        "o": [
+          "Godavari Basin",
+          "Brahmaputra Basin",
+          "Krishna Basin",
+          "Ganga Basin"
+        ],
+        "a": 3,
+        "e": "The Ganga Basin has the largest drainage area within India.",
+        "img": null
+      },
+      {
+        "q": "Which Himachal Pradesh department plays a key role in conserving the state's biodiversity?",
+        "o": [
+          "Tourism Department",
+          "Revenue Department",
+          "Forest Department",
+          "Agriculture Department"
+        ],
+        "a": 2,
+        "e": "The Forest Department manages forest and wildlife habitats.",
+        "img": null
+      },
+      {
+        "q": "Who is known as \"Pahari Gandhi\"?",
+        "o": [
+          "Dr. Y. S. Parmar",
+          "Baba Kanshi Ram",
+          "Padam Dev",
+          "Thakur Hazara Singh"
+        ],
+        "a": 1,
+        "e": "The title refers to freedom fighter and poet Baba Kanshi Ram.",
+        "img": null
+      },
+      {
+        "q": "Which bird is recognized as the state bird of Himachal Pradesh?",
+        "o": [
+          "Himalayan Griffon",
+          "Monal",
+          "Western Tragopan",
+          "Cheer Pheasant"
+        ],
+        "a": 2,
+        "e": "The Western Tragopan is also known locally as Jujurana.",
+        "img": null
+      },
+      {
+        "q": "According to the Himachal Pradesh Economic Survey 2025-26, which sector directly employs the largest share of workers in the state?",
+        "o": [
+          "Agriculture and allied activities",
+          "Manufacturing",
+          "Information technology",
+          "Mining"
+        ],
+        "a": 0,
+        "e": "The survey identifies agriculture and allied activities as the largest employment sector.",
+        "img": null
+      },
+      {
+        "q": "In which athletics event did Gurindervir Singh set a new national record in May 2026?",
+        "o": [
+          "200 m sprint",
+          "400 m sprint",
+          "100 m sprint",
+          "110 m hurdles"
+        ],
+        "a": 2,
+        "e": "The event identified by the answer key is the 100 m sprint.",
+        "img": null
+      },
+      {
+        "q": "Which Indian government initiative aims to make medicines more affordable by expanding access to generic drugs?",
+        "o": [
+          "Ayushman Bharat Digital Mission",
+          "National Health Mission",
+          "Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)",
+          "Pradhan Mantri Jan Arogya Yojana (PM-JAY)"
+        ],
+        "a": 2,
+        "e": "PMBJP distributes affordable generic medicines through Janaushadhi Kendras.",
+        "img": null
+      },
+      {
+        "q": "Why was the PSLV-N1 mission described as a milestone in India's space programme?",
+        "o": [
+          "It was the first PSLV configured for crew-support applications.",
+          "It was the first PSLV configured for autonomous orbital technology missions.",
+          "It was the first PSLV produced through a consortium led by HAL and L&T.",
+          "It was the first PSLV to carry a strategic communication payload."
+        ],
+        "a": 2,
+        "e": "The milestone concerns the manufacture of a PSLV through an Indian industry consortium.",
+        "img": null
+      },
+      {
+        "q": "What did World Health Day 2026 primarily emphasize under the theme \"Together for health. Stand with science\"?",
+        "o": [
+          "Building trust in science through evidence-based public health action",
+          "Reducing financial barriers by improving access to healthcare",
+          "Expanding healthcare capacity through trained personnel",
+          "Strengthening medicine access through efficient supply chains"
+        ],
+        "a": 0,
+        "e": "The theme calls for using scientific evidence and building public trust in health decisions.",
+        "img": null
+      },
+      {
+        "q": "Which bacterium causes typhoid fever in humans?",
+        "o": [
+          "Plasmodium vivax",
+          "Salmonella Typhi",
+          "Vibrio cholerae",
+          "Entamoeba histolytica"
+        ],
+        "a": 1,
+        "e": "Typhoid fever is caused by Salmonella enterica serovar Typhi.",
+        "img": null
+      },
+      {
+        "q": "Stacks of which structure in a chloroplast are called grana?",
+        "o": [
+          "Stroma",
+          "Stroma lamellae",
+          "Outer membrane",
+          "Thylakoids"
+        ],
+        "a": 3,
+        "e": "A granum is a stack of thylakoid membranes inside a chloroplast.",
+        "img": null
+      },
+      {
+        "q": "Why do elements in the same period of the periodic table have the same number of occupied electron shells in the usual introductory model?",
+        "o": [
+          "They have the same atomic mass.",
+          "They belong to the same group.",
+          "Their outermost electrons occupy the same principal shell.",
+          "They have the same number of valence electrons."
+        ],
+        "a": 2,
+        "e": "A period corresponds to a principal electron shell. Elements in a period can differ in their number of valence electrons.",
+        "img": null
+      },
+      {
+        "q": "What physical quantity is defined as the rate of change of velocity with time?",
+        "o": [
+          "Acceleration",
+          "Impulse",
+          "Force",
+          "Momentum"
+        ],
+        "a": 0,
+        "e": "Acceleration measures how quickly velocity changes.",
+        "img": null
+      },
+      {
+        "q": "C, D, J, K, L, M, and N each have an exam on a different day from Monday to Sunday.\nExactly three people have exams before J.\nD's exam is after C's and before L's.\nM's exam is after N's and before K's.\nN's exam is after J's.\nHow many people have exams between M and D?",
+        "o": [
+          "Four",
+          "Three",
+          "Two",
+          "One"
+        ],
+        "a": 1,
+        "e": "The order is C, D, L, J, N, M, K. L, J, and N are between D and M.",
+        "img": null
+      },
+      {
+        "q": "How many letters in JOINTURE stay in their original positions when the letters are sorted alphabetically?",
+        "o": [
+          "None",
+          "One",
+          "Two",
+          "Three"
+        ],
+        "a": 1,
+        "e": "The sorted letters are E, I, J, N, O, R, T, U. Only N remains in the fourth position.",
+        "img": null
+      },
+      {
+        "q": "In a code, EURO uses the digits 8264 and UNIT uses the digits 3587. The digits in each code can appear in any order. Which digit stands for U?",
+        "o": [
+          "8",
+          "2",
+          "3",
+          "7"
+        ],
+        "a": 0,
+        "e": "U is the only letter common to both words, and 8 is the only digit common to both codes.",
+        "img": null
+      },
+      {
+        "q": "Which letter cluster does not follow the same pattern as the other three? Treat the alphabet as circular, with A following Z.",
+        "o": [
+          "WUX",
+          "XUY",
+          "AXB",
+          "ROS"
+        ],
+        "a": 0,
+        "e": "In each of the other clusters, the second letter is three positions before the first, and the third is one position after the first. U is only two positions before W.",
+        "img": null
+      },
+      {
+        "q": "What are the alpine meadows of Himachal Pradesh called in the source material?",
+        "o": [
+          "Bugyals",
+          "Doons",
+          "Khadins",
+          "Bhabar"
+        ],
+        "a": 0,
+        "e": "Bugyals are high-altitude Himalayan meadows.",
+        "img": null
+      },
+      {
+        "q": "Which incentive is intended to increase tourist traffic in Himachal Pradesh?",
+        "o": [
+          "Higher prices for luxury services",
+          "Restrictions on travel days",
+          "Discounts on rail, road, and air fares",
+          "Fewer transport services"
+        ],
+        "a": 2,
+        "e": "Discounted fares reduce the cost of travelling to or within the state.",
+        "img": null
+      },
+      {
+        "q": "Which official heads an administrative division in Himachal Pradesh?",
+        "o": [
+          "Deputy Commissioner",
+          "Sub-Divisional Magistrate",
+          "Secretary",
+          "Divisional Commissioner"
+        ],
+        "a": 3,
+        "e": "A Divisional Commissioner heads a division. A Deputy Commissioner heads a district.",
+        "img": null
+      },
+      {
+        "q": "A microenterprise borrows 8 lakh rupees at 11% annual interest and receives a subsidy of 5 percentage points. What is its effective annual interest rate during the subsidy period?",
+        "o": [
+          "8%",
+          "16%",
+          "5%",
+          "6%"
+        ],
+        "a": 3,
+        "e": "Subtract the subsidy from the original annual rate: 11% - 5 percentage points = 6%.",
+        "img": null
+      },
+      {
+        "q": "Choose the word that completes the sentence.\nThis isn't your pen. It's _____.",
+        "o": [
+          "her",
+          "herself",
+          "hers",
+          "him"
+        ],
+        "a": 2,
+        "e": "\"Hers\" is a possessive pronoun and can stand alone in place of \"her pen\".",
+        "img": null
+      },
+      {
+        "q": "Which one word describes a person who speaks many languages?",
+        "o": [
+          "Orator",
+          "Narrator",
+          "Polyglot",
+          "Playwright"
+        ],
+        "a": 2,
+        "e": "A polyglot speaks or uses several languages.",
+        "img": null
+      },
+      {
+        "q": "Arrange the words to form a grammatical sentence.\nmust / below / not / of / age / the / years / eighteen / children / drive / the",
+        "o": [
+          "The children of years eighteen must drive the not age below.",
+          "Below the eighteen years children of the age must not drive.",
+          "The children below the age of eighteen years must not drive.",
+          "Not drive the children below the age of eighteen years must."
+        ],
+        "a": 2,
+        "e": "\"The children below the age of eighteen years\" is the subject, followed by \"must not drive\".",
+        "img": null
+      },
+      {
+        "q": "Which option rewrites this sentence in the simple future?\nThe flowers are dying without care.",
+        "o": [
+          "The flowers will be dying without care.",
+          "The flowers will die without care.",
+          "The flowers might die without care.",
+          "The flowers would die without care."
+        ],
+        "a": 1,
+        "e": "The simple future uses \"will\" followed by the base form \"die\".",
+        "img": null
+      },
+      {
+        "q": "Choose the antonym of <u>vigilant</u>.",
+        "o": [
+          "Watchful",
+          "Alert",
+          "Careless",
+          "Attentive"
+        ],
+        "a": 2,
+        "e": "A vigilant person is watchful and alert. A careless person fails to pay attention.",
+        "img": null
+      },
+      {
+        "q": "Choose the proverb that best replaces the underlined phrase.\nOn social media, everyone seems happy and fulfilled, but we know that <u>appearances can be misleading</u>.",
+        "o": [
+          "beauty is only skin deep",
+          "the grass is greener on the other side",
+          "all that glitters is not gold",
+          "every dog has its day"
+        ],
+        "a": 2,
+        "e": "\"All that glitters is not gold\" means that an attractive appearance can be misleading.",
+        "img": null
+      },
+      {
+        "q": "\"जो अचानक हो\" वाक्यांश के लिए प्रयुक्त होने वाला शब्द कौन-सा है?",
+        "o": [
+          "आकस्मिक",
+          "अनिवार्य",
+          "तात्कालिक",
+          "अन्यान्य"
+        ],
+        "a": 0,
+        "e": "आकस्मिक का अर्थ है अचानक या अप्रत्याशित रूप से होने वाला।",
+        "img": null,
+        "lang": "hi"
+      },
+      {
+        "q": "दिए गए विकल्पों में से कारक-चिह्न के प्रयोग की दृष्टि से शुद्ध वाक्य चुनिए।",
+        "o": [
+          "बादशाह ने संगमरमर से ताजमहल बनवाया।",
+          "बादशाह का संगमरमर ने ताजमहल बनवाया।",
+          "बादशाह ने संगमरमर के लिए ताजमहल बनवाया।",
+          "बादशाह से संगमरमर को ताजमहल बनवाया।"
+        ],
+        "a": 0,
+        "e": "\"ने\" कर्ता बादशाह के साथ और \"से\" निर्माण की सामग्री संगमरमर के साथ सही प्रयोग है।",
+        "img": null,
+        "lang": "hi"
+      },
+      {
+        "q": "दिए गए विकल्पों में से वचन की दृष्टि से बेमेल वाक्य चुनिए।",
+        "o": [
+          "भीड़ सड़क पर एकत्र हो गई।",
+          "सोना बहुत महँगा हो गया है।",
+          "वर्षा होने लगी हैं।",
+          "दूध उबल गया।"
+        ],
+        "a": 2,
+        "e": "\"वर्षा\" एकवचन है, इसलिए \"वर्षा होने लगी है\" सही है।",
+        "img": null,
+        "lang": "hi"
+      },
+      {
+        "q": "निम्नलिखित वाक्य के रेखांकित अंश से किस लोकोक्ति की अभिव्यंजना हो रही है?\n\"परीक्षा की तैयारी कर रहा था कि अचानक बुखार आ गया, <u>अचानक ये विपत्ति कहाँ से आ गई</u>?\"",
+        "o": [
+          "इधर कुआँ उधर खाई",
+          "आ बैल मुझे मार",
+          "इधर न उधर, यह बला किधर",
+          "खोदा पहाड़ निकली चुहिया"
+        ],
+        "a": 2,
+        "e": "\"इधर न उधर, यह बला किधर\" अचानक आई अनचाही मुसीबत को व्यक्त करता है।",
+        "img": null,
+        "lang": "hi"
+      },
+      {
+        "q": "निम्नलिखित वाक्य में रेखांकित शब्द का विलोम चुनिए।\n\"हमें <u>दूषित</u> भोजन खाने से बचना चाहिए।\"",
+        "o": [
+          "दानव",
+          "दूर",
+          "दूरदर्शी",
+          "स्वच्छ"
+        ],
+        "a": 3,
+        "e": "दूषित का अर्थ है गंदा या अशुद्ध। इसका विलोम स्वच्छ है।",
+        "img": null,
+        "lang": "hi"
+      }
+    ]
+  },
+  "quiz14": {
+    "title": "Computer Science - Data Structures",
+    "subtitle": "Linked lists, stacks, queues, trees, heaps, graphs, and hashing",
+    "section": "Computer",
+    "section_title": "Computer",
+    "questions": [
+      {
+        "q": "Which operation takes O(n) time in a singly linked list when only the head pointer is stored?",
+        "o": [
+          "Inserting at the beginning",
+          "Deleting the first node",
+          "Deleting the last node",
+          "Inserting after a node whose reference is given"
+        ],
+        "a": 2,
+        "e": "Deleting the last node requires walking the list to find its predecessor. The other operations update pointers directly in O(1) time.",
+        "img": null
+      },
+      {
+        "q": "What is the postfix form of this infix expression?\n(A + B) * C - (D - E) * (F + G)",
+        "o": [
+          "A B + C * D E - F G + * -",
+          "A B + C * D E - * F G + -",
+          "A B C + * D E - F G + * -",
+          "+ A B * C - D E * + F G -"
+        ],
+        "a": 0,
+        "e": "The two products become A B + C * and D E - F G + *. Append the final subtraction operator after both products.",
+        "img": null
+      },
+      {
+        "q": "What is the maximum number of nodes in a binary tree of height h, measured in edges?",
+        "o": [
+          "2^h - 1",
+          "2^(h + 1) - 1",
+          "2^h",
+          "2h - 1 + 1"
+        ],
+        "a": 1,
+        "e": "A perfect binary tree has 2^k nodes at level k. Adding the levels from 0 through h gives 2^(h + 1) - 1.",
+        "img": null
+      },
+      {
+        "q": "A binary search tree has this postorder traversal:\n1, 3, 2, 7, 9, 8, 5\nWhat is its preorder traversal?",
+        "o": [
+          "5, 2, 1, 3, 8, 7, 9",
+          "5, 1, 2, 3, 7, 8, 9",
+          "5, 8, 9, 7, 2, 3, 1",
+          "5, 2, 3, 1, 8, 9, 7"
+        ],
+        "a": 0,
+        "e": "The last value in postorder is the root, 5. Preorder visits the root, then the left subtree (2, 1, 3), then the right subtree (8, 7, 9).",
+        "img": null,
+        "explanationImg": "images/data-structures/bst-preorder.webp",
+        "explanationImgAlt": "Binary search tree with root 5. Node 2 has children 1 and 3, and node 8 has children 7 and 9."
+      },
+      {
+        "q": "What is the worst-case time complexity of finding the maximum element in a min-heap of n elements?",
+        "o": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n log n)"
+        ],
+        "a": 2,
+        "e": "The largest value can be at any leaf. A min-heap has a linear number of leaves, so finding the largest may require checking all of them.",
+        "img": null
+      },
+      {
+        "q": "How many leaf nodes does a full binary tree with n internal nodes have? Every internal node has exactly two children.",
+        "o": [
+          "n",
+          "n + 1",
+          "2n",
+          "n + 2"
+        ],
+        "a": 1,
+        "e": "There are 2n child edges. A tree with n internal nodes and L leaves has n + L - 1 edges, so L = n + 1.",
+        "img": null
+      },
+      {
+        "q": "What is the worst-case time complexity of searching for an element in an AVL tree of n nodes?",
+        "o": [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n log n)"
+        ],
+        "a": 1,
+        "e": "AVL balancing keeps the tree height logarithmic. The search follows a single path from the root.",
+        "img": null
+      },
+      {
+        "q": "Evaluate this postfix expression using a stack. Operands and operators are separated by spaces.\n12 4 / 5 3 * + 8 2 / -",
+        "o": [
+          "14",
+          "16",
+          "18",
+          "12"
+        ],
+        "a": 0,
+        "e": "Evaluate 12 / 4 = 3 and 5 * 3 = 15, then add them to obtain 18. Subtract 8 / 2 = 4 to get 14.",
+        "img": null,
+        "explanationImg": "images/data-structures/postfix-stack.webp",
+        "explanationImgAlt": "Stack operations for the postfix expression. The running results after the operators are 3, 15, 18, 4, and 14."
+      },
+      {
+        "q": "Which traversal visits the values of a binary search tree in ascending order?",
+        "o": [
+          "Preorder",
+          "Postorder",
+          "Inorder",
+          "Level order"
+        ],
+        "a": 2,
+        "e": "Inorder traversal visits the left subtree, the root, and then the right subtree. In a binary search tree, that is sorted order.",
+        "img": null,
+        "explanationImg": "images/data-structures/bst-inorder.webp",
+        "explanationImgAlt": "Example binary search tree with inorder traversal 2, 3, 4, 5, 8."
+      },
+      {
+        "q": "How is the balance factor of an AVL tree node defined here?",
+        "o": [
+          "Height(left) + Height(right)",
+          "Height(left) - Height(right)",
+          "Height(root) - Height(node)",
+          "Depth(left) - Depth(right)"
+        ],
+        "a": 1,
+        "e": "The convention used in this quiz subtracts the right subtree height from the left subtree height. An AVL node has balance factor -1, 0, or 1 under this convention.",
+        "img": null,
+        "explanationImg": "images/data-structures/avl-balance.webp",
+        "explanationImgAlt": "Root 30 has left child 20 and right child 40. Node 20 has a left child, 10, so the root has balance factor +1."
+      },
+      {
+        "q": "In an undirected simple graph with V vertices and E edges, what is the sum of the degrees of all vertices?",
+        "o": [
+          "E",
+          "2E",
+          "V + E",
+          "2V"
+        ],
+        "a": 1,
+        "e": "Each edge adds one to the degree of each of its two endpoints. All edges together contribute 2E.",
+        "img": null,
+        "explanationImg": "images/data-structures/graph-degrees.webp",
+        "explanationImgAlt": "A graph with three vertices and three edges. Each vertex has degree two."
+      },
+      {
+        "q": "Which data structure does breadth-first search (BFS) use to visit a graph level by level?",
+        "o": [
+          "Stack",
+          "Queue",
+          "Priority queue",
+          "Binary tree"
+        ],
+        "a": 1,
+        "e": "A first-in, first-out queue processes vertices in the order they are discovered.",
+        "img": null
+      },
+      {
+        "q": "A circular singly linked list stores only a pointer to its tail. What is the time complexity of inserting a new node at the head?",
+        "o": [
+          "O(1)",
+          "O(n)",
+          "O(log n)",
+          "O(n^2)"
+        ],
+        "a": 0,
+        "e": "The tail's next pointer identifies the head. Inserting at the head sets the new node's next pointer to the old head and updates the tail's next pointer.",
+        "img": "images/data-structures/circular-list.webp",
+        "imgAlt": "A circular list runs from head 10 to 20 to tail 30, with 30 pointing back to 10."
+      },
+      {
+        "q": "Which data structure is best suited to checking whether an expression has balanced parentheses?",
+        "o": [
+          "Queue",
+          "Stack",
+          "Linked list",
+          "Binary tree"
+        ],
+        "a": 1,
+        "e": "A stack matches each closing parenthesis with the most recent unmatched opening parenthesis.",
+        "img": null
+      },
+      {
+        "q": "In a 1-indexed min-heap, what is the parent index of a node at index i > 1?",
+        "o": [
+          "2i",
+          "2i + 1",
+          "floor(i / 2)",
+          "ceil(i / 2)"
+        ],
+        "a": 2,
+        "e": "In 1-based indexing, the children of node p have indexes 2p and 2p + 1. Integer division by two recovers the parent.",
+        "img": null,
+        "explanationImg": "images/data-structures/heap-parent-index.webp",
+        "explanationImgAlt": "In the one-based heap, the root at index 1 is the parent of both indexes 2 and 3."
+      },
+      {
+        "q": "An array represents a max-heap with n elements. After inserting one element, how many swaps are needed in the worst case to restore heap order?",
+        "o": [
+          "O(1)",
+          "O(n)",
+          "O(log n)",
+          "O(n^2)"
+        ],
+        "a": 2,
+        "e": "The new element can move up one level per swap. A heap has logarithmic height.",
+        "img": null
+      },
+      {
+        "q": "When the height of a tree is measured in edges and a one-node tree has height 0, what height is conventionally assigned to an empty binary tree?",
+        "o": [
+          "0",
+          "-1",
+          "1",
+          "Undefined"
+        ],
+        "a": 1,
+        "e": "Using -1 for an empty subtree lets the recurrence height = 1 + max(left height, right height) give a leaf height of 0.",
+        "img": null,
+        "explanationImg": "images/data-structures/binary-tree-height.webp",
+        "explanationImgAlt": "Comparison of an empty tree of height negative one and a single-node tree of height zero."
+      },
+      {
+        "q": "Which array represents the max-heap after removing the root from this heap?\n[50, 30, 40, 10, 20, 35]",
+        "o": [
+          "[40, 30, 35, 10, 20]",
+          "[35, 30, 40, 10, 20]",
+          "[40, 35, 30, 10, 20]",
+          "[30, 20, 35, 10, 40]"
+        ],
+        "a": 0,
+        "e": "Replace the root 50 with the last element, 35. Swap 35 with its larger child, 40. The heap is now [40, 30, 35, 10, 20].",
+        "img": null,
+        "explanationImg": "images/data-structures/max-heap-after-deletion.webp",
+        "explanationImgAlt": "Resulting max-heap: root 40, children 30 and 35, and children 10 and 20 under node 30."
+      },
+      {
+        "q": "What does a hash table load factor greater than 1 mean for the number of entries and the collision-handling method?",
+        "o": [
+          "The hash table has empty slots available.",
+          "Entries outnumber slots, which separate chaining can accommodate.",
+          "Open addressing has failed.",
+          "The hash function is uniform."
+        ],
+        "a": 1,
+        "e": "Load factor is entries divided by slots. A value greater than 1 means entries outnumber slots. Separate chaining allows multiple entries in one bucket.",
+        "img": null
+      }
+    ]
   }
 }
